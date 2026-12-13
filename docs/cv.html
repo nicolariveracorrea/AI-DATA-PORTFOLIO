@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nicolás Rivera Correa — CV</title>
+  <meta name="description" content="CV de Nicolás Rivera Correa, ingeniería de datos e IA. Python, SQL, Oracle, PySpark, dbt, Docker." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cv.css" />
+</head>
+<body>
+  <div class="cv-actions" aria-hidden="true">
+    <a class="button" href="assets/cv.pdf" download>Descargar PDF</a>
+    <a class="button ghost" href="index.html">Volver al portafolio</a>
+  </div>
+
+  <main class="page">
+    <header class="top">
+      <div class="identity">
+        <div class="mark">NR</div>
+        <div>
+          <h1>Nicolás Rivera Correa</h1>
+          <p class="role">Data &amp; AI Engineering · Junior Data Engineer</p>
+        </div>
+      </div>
+      <address>
+        <span>Cali, Colombia</span>
+        <a href="mailto:nicolas.rivera_cor@uao.edu.co">nicolas.rivera_cor@uao.edu.co</a>
+        <a href="tel:+573188385367">+57 318 838 5367</a>
+        <span class="links">
+          <a href="https://github.com/nicolariveracorrea">github.com/nicolariveracorrea</a>
+          <a href="https://www.linkedin.com/in/nicolas-rivera-correa-26a06a314/">linkedin.com/in/nicolas-rivera-correa</a>
+        </span>
+      </address>
+    </header>
+
+    <section class="summary">
+      <h2>Perfil</h2>
+      <p>
+        Estudiante de Ingeniería de Datos e IA con experiencia práctica en ETL, SQL/PLSQL,
+        Python y desarrollo web. Construyo pipelines verificables, modelos aplicados y
+        tableros operativos; me enfoco en calidad de datos, reconciliación y documentación
+        honesta de resultados.
+      </p>
+    </section>
+
+    <section aria-labelledby="experience-title">
+      <h2 id="experience-title">Experiencia</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div>
+            <h3>Desarrollador Web <span>· Fundación FUNCAPAZE</span></h3>
+            <p class="place">Cali, Colombia · Remoto</p>
+          </div>
+          <p class="date">Jul 2026 — Actualidad</p>
+        </div>
+        <ul>
+          <li>Desarrollo de módulo de reservas con Django, HTML y JavaScript, incluyendo vistas, formularios y persistencia en base de datos.</li>
+          <li>Automatización de tareas de operación y despliegue local con Bash/Linux; documentación de flujos para el equipo.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div>
+            <h3>Colaborador Técnico <span>· Observatorio de Salud Territorial del Perú</span></h3>
+            <p class="place">Investigación doctoral · Perú</p>
+          </div>
+          <p class="date">2026</p>
+        </div>
+        <ul>
+          <li>Preparación y validación de un tablero con 3.600 registros mensuales, 25 departamentos y cobertura 2014–2025 (mortalidad, calidad del aire y acceso al agua).</li>
+          <li>Validación de archivos CSV/Excel con FastAPI y evaluación de modelos sobre 600 registros de prueba.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="projects-title">
+      <h2 id="projects-title">Proyectos seleccionados</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>NEXUS · Enterprise Data Integration &amp; Automation</h3>
+          <p class="stack">Oracle 23ai · PL/SQL · Bash · Docker · Node.js</p>
+        </div>
+        <p>
+          Plataforma ETL/ELT con 20 pasos orquestados, staging, 14 reglas de calidad,
+          dimensiones SCD2, hechos reconciliados y dashboard operativo.
+          <strong>Run real:</strong> 2.500 clientes CRM, 16.908 registros ERP y 31.447 filas POS;
+          42.492 hechos cargados, 0 fallas críticas y <em>VERIFICATION PASSED</em>.
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>AURORA · Banking Lakehouse</h3>
+          <p class="stack">PySpark · Parquet · SQL · Terraform</p>
+        </div>
+        <p>
+          Lakehouse medallion (bronze/silver/gold) sobre 24.960 transacciones sintéticas:
+          480 duplicados y 480 inválidos aislados, 24.000 filas válidas en Parquet,
+          18 reglas de calidad y 3 tablas gold. 37 tests; Terraform validado sin desplegar AWS.
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>SENTINEL · Fraud Detection</h3>
+          <p class="stack">Python · XGBoost · Kafka · FastAPI</p>
+        </div>
+        <p>
+          Detección de fraude con 30.000 transacciones sintéticas (543 fraudes), split temporal,
+          umbral por costo y API de scoring. ROC-AUC 0,932 y PR-AUC 0,383 en test;
+          66 tests + 1 skip e integración Kafka real. Stack completo no ejecutado por límite de disco.
+        </p>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>ODYSSEY · Analytics Engineering</h3>
+          <p class="stack">dbt · DuckDB · SQL · Power BI</p>
+        </div>
+        <p>
+          Modelo analítico con 6.500 pedidos y 13.266 líneas; 13 modelos SQL, 115 tests dbt
+          y exportación de 6 CSV con manifiesto SHA-256 para Power BI. BigQuery y `.pbix`
+          documentados, no ejecutados.
+        </p>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills-title" class="skills">
+      <h2 id="skills-title">Habilidades técnicas</h2>
+      <dl>
+        <div><dt>Datos</dt><dd>Python, SQL, PL/SQL, Bash, PySpark, pandas, Airflow, Kafka, dbt, Parquet</dd></div>
+        <div><dt>Bases de datos</dt><dd>Oracle 23ai, PostgreSQL, MySQL, DuckDB, BigQuery</dd></div>
+        <div><dt>IA / ML</dt><dd>scikit-learn, XGBoost, TensorFlow, MLflow, LangChain, pgvector</dd></div>
+        <div><dt>Backend / Cloud</dt><dd>FastAPI, Django, Docker, Git, Linux, Terraform, Prometheus, Grafana</dd></div>
+        <div><dt>BI</dt><dd>DAX, Power BI, modelos estrella, storytelling de datos</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="education-title" class="education">
+      <div>
+        <h2 id="education-title">Educación</h2>
+        <p><strong>Ingeniería de Datos e Inteligencia Artificial</strong><br />
+          Universidad Autónoma de Occidente · 2024 — en curso</p>
+      </div>
+      <div>
+        <h2>Idiomas</h2>
+        <p>Español nativo · Inglés B2</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Proyectos independientes con datos sintéticos. Cloud y herramientas licenciadas se documentan como no ejecutadas cuando corresponde.</p>
+      <p>Portafolio: <a href="https://nicolariveracorrea.github.io/AI-DATA-PORTFOLIO/">nicolariveracorrea.github.io/AI-DATA-PORTFOLIO</a></p>
+    </footer>
+  </main>
+</body>
+</html>

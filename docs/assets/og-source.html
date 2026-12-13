@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nicolás Rivera Correa — Data & AI Engineer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+      color: #f7f4ff;
+      background:
+        radial-gradient(circle at 78% 42%, rgba(139, 92, 246, .28), transparent 34%),
+        radial-gradient(circle at 18% 12%, rgba(192, 132, 252, .16), transparent 32%),
+        #090811;
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      align-items: center;
+      padding: 50px 66px;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,.7) .7px, transparent .7px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(90deg, #000, transparent 75%);
+      opacity: .35;
+      pointer-events: none;
+    }
+    .copy { position: relative; z-index: 2; }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 30px; }
+    .mark {
+      width: 48px; height: 48px; border-radius: 14px;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, #a78bfa, #6d28d9);
+      box-shadow: 0 0 30px rgba(139, 92, 246, .55);
+      font-weight: 700; letter-spacing: -.05em; font-size: 18px;
+    }
+    .brand-text { font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: #cfc6e8; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid rgba(167,139,250,.3);
+      background: rgba(139,92,246,.09);
+      color: #d8ccff; border-radius: 999px;
+      padding: 8px 13px; font-size: 13px; letter-spacing: .12em;
+      text-transform: uppercase; margin-bottom: 22px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #a78bfa; box-shadow: 0 0 10px #a78bfa; }
+    h1 { font-size: 66px; line-height: .96; letter-spacing: -.065em; font-weight: 600; max-width: 620px; }
+    h1 em { font-style: normal; color: #b99cff; }
+    p { margin-top: 18px; max-width: 560px; color: #b8b0ca; font-size: 19px; line-height: 1.5; }
+    .stats { display: flex; gap: 34px; margin-top: 26px; }
+    .stat strong { display: block; font-size: 28px; letter-spacing: -.04em; color: #fff; }
+    .stat span { display: block; margin-top: 4px; font-size: 11px; letter-spacing: .13em; text-transform: uppercase; color: #8f86a3; }
+    .visual { position: relative; height: 460px; display: grid; place-items: center; z-index: 1; }
+    .orbit { position: absolute; border: 1px solid rgba(167,139,250,.23); border-radius: 50%; }
+    .orbit.one { width: 360px; height: 360px; }
+    .orbit.two { width: 474px; height: 474px; border-color: rgba(167,139,250,.14); }
+    .orbit.three { width: 300px; height: 300px; border-style: dashed; border-color: rgba(167,139,250,.16); }
+    .core {
+      position: relative; z-index: 2; width: 176px; height: 176px; border-radius: 50%;
+      display: grid; place-items: center; text-align: center;
+      background: radial-gradient(circle at 35% 25%, #d8c9ff, #8b5cf6 42%, #241046 78%);
+      box-shadow: 0 0 80px rgba(139,92,246,.45), inset 0 0 40px rgba(255,255,255,.18);
+    }
+    .core strong { font-size: 38px; letter-spacing: -.07em; }
+    .core span { display: block; margin-top: 3px; font-size: 9px; letter-spacing: .18em; color: #ede8ff; }
+    .chip {
+      position: absolute; z-index: 3; padding: 9px 13px; border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12); background: rgba(15,12,24,.82);
+      color: #ded7ef; font-size: 13px; box-shadow: 0 12px 30px rgba(0,0,0,.25);
+      backdrop-filter: blur(8px);
+    }
+    .p1 { top: 42px; left: 40px; }
+    .p2 { top: 95px; right: 12px; }
+    .p3 { bottom: 92px; left: 8px; }
+    .p4 { bottom: 38px; right: 38px; }
+  </style>
+</head>
+<body>
+  <div class="copy">
+    <div class="brand"><div class="mark">NR</div><div class="brand-text">Nicolás Rivera Correa</div></div>
+    <div class="eyebrow"><span class="dot"></span> Data &amp; AI Engineer · Cali, Colombia</div>
+    <h1>Datos complejos.<br /><em>Software que funciona.</em></h1>
+    <p>Pipelines de datos, modelos de machine learning y sistemas que llegan a producción.</p>
+    <div class="stats">
+      <div class="stat"><strong>09</strong><span>Proyectos</span></div>
+      <div class="stat"><strong>44k</strong><span>Hechos Oracle</span></div>
+      <div class="stat"><strong>80%+</strong><span>Cobertura IA</span></div>
+    </div>
+  </div>
+  <div class="visual">
+    <div class="orbit one"></div>
+    <div class="orbit two"></div>
+    <div class="orbit three"></div>
+    <div class="core"><div><strong>NR</strong><span>DATA · AI</span></div></div>
+    <div class="chip p1">Python</div>
+    <div class="chip p2">Spark</div>
+    <div class="chip p3">SQL</div>
+    <div class="chip p4">Docker</div>
+  </div>
+</body>
+</html>
