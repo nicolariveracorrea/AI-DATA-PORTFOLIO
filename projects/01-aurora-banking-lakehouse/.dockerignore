@@ -1,0 +1,13 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+.venv
+.pytest_cache
+.ruff_cache
+.terraform
+.tools
+data
+dist
+docs/evidence
+*.log

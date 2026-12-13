@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: orion-api-config
+data:
+  API_HOST: "0.0.0.0"
+  API_PORT: "8100"
+  LOG_LEVEL: "INFO"
+  MAX_BATCH_SIZE: "100"
+  MODEL_REGISTRY_NAME: "orion-churn"
+  MODEL_REGISTRY_ALIAS: "champion"
+  # Servidor MLflow accesible desde el cluster (ajustar host/puerto reales).
+  MLFLOW_TRACKING_URI: "http://mlflow.mlops.svc.cluster.local:5500"
+  MODEL_URI: "models:/orion-churn@champion"
+  # Sin volumen local de modelo en K8s: la fuente de verdad es el registry.
+  FALLBACK_MODEL_URI: ""

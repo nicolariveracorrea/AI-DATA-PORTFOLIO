@@ -1,0 +1,11 @@
+# Runtime: entrenamiento, registro y serving.
+# Versiones fijadas y probadas con Python 3.11 (scikit-learn 1.10 exige >=3.12).
+mlflow==3.18.1
+scikit-learn==1.9.1
+pandas==3.1.2
+numpy==2.4.6
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+joblib==1.6.0
+python-dotenv==1.2.4

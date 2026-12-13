@@ -1,0 +1,10 @@
+{
+  "job": "orders_etl",
+  "status": "success",
+  "last_success_timestamp": 1764992800,
+  "last_run_timestamp": 1764999400,
+  "duration_seconds": 12.75,
+  "rows_processed": 0,
+  "rows_processed_total": 910000,
+  "failures_total": 0
+}

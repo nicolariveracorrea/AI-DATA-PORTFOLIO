@@ -1,0 +1,251 @@
+product_id,product_name,category,subcategory,unit_cost,unit_price,launch_date,is_active
+PROD-001,Silk Crema One,Beauty,Haircare,17.66,57.88,2025-09-27,true
+PROD-002,Ritual Sérum Plus,Beauty,Haircare,5.04,13.55,2025-09-04,true
+PROD-003,Nova Teclado Lite,Electronics,Computing,341.36,561.17,2023-11-17,true
+PROD-004,Atelier Chaqueta Max,Fashion,Outerwear,73.50,140.53,2025-07-07,false
+PROD-005,Aura Juego de sábanas Max,Home,Decor,96.35,220.28,2025-06-09,true
+PROD-006,Aura Juego de sábanas Max,Home,Lighting,42.50,109.36,2022-02-23,true
+PROD-007,Peak Mancuernas Pro,Sports,Cycling,23.85,46.58,2022-10-03,true
+PROD-008,Terra Lámpara One,Home,Decor,84.49,210.85,2024-09-23,true
+PROD-009,Silk Paleta One,Beauty,Haircare,17.01,39.00,2025-09-15,true
+PROD-010,Glow Crema Pro,Beauty,Fragrance,20.21,54.28,2022-04-09,true
+PROD-011,Trail Zapatillas Plus,Sports,Outdoor,63.27,105.60,2022-01-21,true
+PROD-012,Ritual Champú Lite,Beauty,Makeup,23.17,56.46,2022-02-12,true
+PROD-013,Botanic Sérum Max,Beauty,Fragrance,20.32,57.98,2025-07-27,true
+PROD-014,Pure Aceite One,Beauty,Makeup,12.75,31.02,2023-05-08,true
+PROD-015,Pulse Teclado Plus,Electronics,Computing,324.32,599.77,2024-04-07,true
+PROD-016,Pure Champú One,Beauty,Fragrance,23.61,82.34,2023-06-06,true
+PROD-017,Nova Altavoz Plus,Electronics,Smart Home,494.02,893.07,2022-02-13,true
+PROD-018,Echo Monitor One,Electronics,Audio,98.99,156.24,2025-06-01,true
+PROD-019,Flex Mochila Pro,Sports,Fitness,184.04,301.45,2022-08-10,true
+PROD-020,Glow Sérum Plus,Beauty,Haircare,20.48,49.37,2024-08-05,true
+PROD-021,Glow Crema One,Beauty,Skincare,19.05,47.44,2023-10-04,false
+PROD-022,Peak Mancuernas Max,Sports,Fitness,65.86,122.04,2025-09-30,true
+PROD-023,Echo Auriculares Pro,Electronics,Computing,563.04,847.32,2024-06-11,true
+PROD-024,Pure Aceite Max,Beauty,Haircare,3.39,11.21,2023-12-19,true
+PROD-025,Nova Monitor Lite,Electronics,Wearables,38.66,67.04,2023-01-14,true
+PROD-026,Flex Mochila One,Sports,Outdoor,175.36,283.89,2024-07-18,true
+PROD-027,Botanic Champú Plus,Beauty,Skincare,33.29,90.49,2024-05-06,true
+PROD-028,Linen Pantalón One,Fashion,Footwear,54.45,130.08,2022-10-13,true
+PROD-029,Vertex Monitor Max,Electronics,Computing,455.72,790.63,2022-04-10,true
+PROD-030,Trail Mochila Plus,Sports,Cycling,147.37,264.71,2022-04-03,true
+PROD-031,Flux Altavoz Pro,Electronics,Audio,503.27,833.83,2022-03-31,true
+PROD-032,Peak Botella One,Sports,Cycling,17.41,38.58,2025-10-31,true
+PROD-033,Lumen Lámpara Pro,Home,Lighting,61.17,128.67,2022-05-05,true
+PROD-034,Nordic Juego de sábanas Pro,Home,Kitchen,14.88,28.98,2024-06-02,true
+PROD-035,Botanic Crema Max,Beauty,Fragrance,28.06,94.07,2023-08-09,true
+PROD-036,Botanic Sérum Plus,Beauty,Haircare,17.23,46.70,2024-12-24,true
+PROD-037,Casa Jarrón Pro,Home,Bedroom,71.65,153.82,2022-08-08,true
+PROD-038,Ritual Perfume Pro,Beauty,Fragrance,28.49,69.04,2024-09-30,true
+PROD-039,Pulse Auriculares One,Electronics,Wearables,53.69,97.53,2023-04-02,true
+PROD-040,Botanic Paleta Max,Beauty,Skincare,22.17,53.28,2025-01-21,true
+PROD-041,Vertex Reloj inteligente Plus,Electronics,Smart Home,411.74,730.82,2025-09-13,true
+PROD-042,Silk Aceite Lite,Beauty,Fragrance,21.32,56.68,2024-03-13,true
+PROD-043,Ritual Paleta One,Beauty,Haircare,29.83,68.22,2025-05-09,true
+PROD-044,Flex Bicicleta de interior Plus,Sports,Outdoor,21.63,37.33,2022-09-02,true
+PROD-045,Aero Mancuernas Max,Sports,Cycling,93.38,160.96,2022-02-13,true
+PROD-046,Glow Crema Pro,Beauty,Skincare,11.75,30.66,2023-11-05,true
+PROD-047,Flux Monitor One,Electronics,Wearables,223.03,329.66,2022-09-04,true
+PROD-048,Terra Cafetera Plus,Home,Lighting,67.81,129.95,2022-10-29,true
+PROD-049,Pulse Monitor One,Electronics,Computing,75.90,127.84,2024-03-29,true
+PROD-050,Aero Zapatillas Lite,Sports,Cycling,136.22,223.41,2023-04-23,true
+PROD-051,Terra Cafetera One,Home,Bedroom,27.86,49.99,2024-11-05,true
+PROD-052,Pulse Cámara Lite,Electronics,Smart Home,346.12,658.54,2025-03-27,true
+PROD-053,Nordic Sartén One,Home,Kitchen,101.86,193.39,2022-09-28,true
+PROD-054,Vertex Altavoz Plus,Electronics,Computing,539.54,834.99,2024-03-21,true
+PROD-055,Lumen Manta One,Home,Bedroom,126.80,260.59,2025-03-01,true
+PROD-056,Flex Mancuernas One,Sports,Cycling,68.61,129.03,2025-06-10,true
+PROD-057,Trail Mancuernas One,Sports,Fitness,193.33,332.13,2022-11-12,true
+PROD-058,Nordic Sartén Lite,Home,Bedroom,52.28,125.15,2022-02-09,true
+PROD-059,Echo Teclado One,Electronics,Computing,458.09,679.63,2022-04-10,true
+PROD-060,Flux Auriculares One,Electronics,Smart Home,55.97,98.71,2025-10-08,true
+PROD-061,Mono Chaqueta Plus,Fashion,Accessories,67.51,154.54,2023-06-17,true
+PROD-062,Lumen Manta Lite,Home,Lighting,122.53,235.67,2023-07-26,true
+PROD-063,Linen Pantalón Pro,Fashion,Basics,39.70,106.87,2023-08-08,true
+PROD-064,Silk Aceite Pro,Beauty,Skincare,4.54,12.33,2023-12-29,true
+PROD-065,Botanic Paleta Pro,Beauty,Skincare,23.46,74.39,2022-09-28,true
+PROD-066,Echo Auriculares Max,Electronics,Smart Home,191.38,357.22,2025-06-04,true
+PROD-067,Flex Mochila Pro,Sports,Outdoor,46.98,91.66,2022-05-01,true
+PROD-068,Motion Esterilla Max,Sports,Cycling,162.13,300.90,2024-12-23,true
+PROD-069,Flux Monitor Pro,Electronics,Wearables,138.27,209.42,2023-06-16,true
+PROD-070,Casa Sartén Max,Home,Lighting,22.97,56.10,2022-05-16,true
+PROD-071,Ritual Perfume Max,Beauty,Makeup,11.48,33.83,2023-11-15,true
+PROD-072,Vertex Cámara Max,Electronics,Wearables,152.89,236.09,2025-03-07,true
+PROD-073,Nordic Cafetera Plus,Home,Bedroom,20.93,45.68,2023-09-10,false
+PROD-074,Trail Mancuernas Max,Sports,Fitness,81.56,171.10,2022-03-26,true
+PROD-075,Flux Auriculares Max,Electronics,Wearables,465.56,881.93,2025-03-19,false
+PROD-076,Aurora Cámara Pro,Electronics,Audio,153.16,233.61,2025-10-23,true
+PROD-077,Trail Bicicleta de interior Plus,Sports,Running,50.32,99.64,2023-07-10,true
+PROD-078,Vertex Teclado Plus,Electronics,Smart Home,334.04,580.91,2023-08-13,false
+PROD-079,Motion Mancuernas Plus,Sports,Fitness,139.47,257.30,2023-12-10,true
+PROD-080,Ritual Sérum Plus,Beauty,Makeup,32.84,75.35,2025-09-07,true
+PROD-081,Echo Reloj inteligente One,Electronics,Smart Home,236.49,433.80,2022-09-09,true
+PROD-082,Pure Champú Plus,Beauty,Haircare,7.95,22.12,2024-05-06,true
+PROD-083,Terra Sartén One,Home,Bedroom,17.50,43.23,2022-07-08,true
+PROD-084,Aurora Altavoz Max,Electronics,Smart Home,159.49,252.33,2022-03-13,false
+PROD-085,Silk Crema Max,Beauty,Haircare,6.64,18.64,2024-08-16,true
+PROD-086,Glow Champú Lite,Beauty,Makeup,8.95,26.50,2024-03-19,true
+PROD-087,Pulse Teclado Pro,Electronics,Smart Home,228.16,343.41,2025-06-03,true
+PROD-088,Peak Mancuernas Plus,Sports,Running,49.01,87.39,2022-12-27,true
+PROD-089,Lumen Juego de sábanas Max,Home,Lighting,69.82,134.74,2025-05-11,true
+PROD-090,Lumen Jarrón Lite,Home,Lighting,91.94,212.99,2023-09-12,true
+PROD-091,Lumen Manta Max,Home,Decor,17.56,31.85,2025-09-07,true
+PROD-092,Peak Bicicleta de interior Plus,Sports,Cycling,108.53,182.37,2022-01-11,true
+PROD-093,Flux Monitor Plus,Electronics,Audio,534.28,806.51,2024-10-09,true
+PROD-094,Silk Paleta Pro,Beauty,Skincare,14.50,43.94,2024-12-10,true
+PROD-095,Pulse Cámara Lite,Electronics,Audio,424.74,652.14,2024-04-14,true
+PROD-096,Pure Sérum Plus,Beauty,Haircare,8.29,25.54,2025-03-31,true
+PROD-097,Lumen Lámpara Lite,Home,Lighting,94.68,175.24,2023-03-06,true
+PROD-098,Silk Perfume Max,Beauty,Makeup,29.62,83.09,2024-10-31,true
+PROD-099,Pulse Monitor Plus,Electronics,Wearables,254.81,434.74,2023-05-07,true
+PROD-100,Flux Altavoz One,Electronics,Audio,479.36,885.68,2024-08-22,true
+PROD-101,Flux Auriculares One,Electronics,Audio,416.41,724.02,2022-08-14,true
+PROD-102,Nordic Manta Plus,Home,Lighting,11.03,27.69,2024-08-27,true
+PROD-103,Flux Monitor Lite,Electronics,Audio,275.15,454.16,2023-07-18,true
+PROD-104,Nova Reloj inteligente Pro,Electronics,Wearables,258.68,397.43,2023-01-04,true
+PROD-105,Flux Reloj inteligente Plus,Electronics,Smart Home,421.01,682.82,2022-07-11,true
+PROD-106,Botanic Champú Max,Beauty,Haircare,8.29,20.86,2024-02-16,true
+PROD-107,Lumen Jarrón Lite,Home,Kitchen,55.71,99.60,2025-02-12,true
+PROD-108,Nova Altavoz Max,Electronics,Smart Home,66.73,123.09,2022-05-12,true
+PROD-109,Vertex Cámara One,Electronics,Wearables,183.45,305.12,2025-10-21,true
+PROD-110,Nova Reloj inteligente Lite,Electronics,Audio,119.74,185.32,2022-05-04,true
+PROD-111,Nordic Sartén One,Home,Bedroom,52.78,131.02,2023-03-30,true
+PROD-112,Glow Champú Max,Beauty,Haircare,5.12,12.15,2022-10-01,true
+PROD-113,Ritual Crema Max,Beauty,Fragrance,6.49,16.63,2022-01-12,false
+PROD-114,Botanic Aceite Pro,Beauty,Skincare,31.24,86.13,2024-04-03,true
+PROD-115,Nordic Sartén Plus,Home,Bedroom,55.03,100.69,2022-02-02,true
+PROD-116,Ritual Perfume One,Beauty,Skincare,22.08,63.19,2025-10-03,true
+PROD-117,Terra Cafetera One,Home,Lighting,138.49,250.68,2022-06-05,true
+PROD-118,Motion Zapatillas Max,Sports,Running,92.37,176.28,2024-08-18,true
+PROD-119,Casa Sartén Max,Home,Kitchen,20.00,46.30,2025-02-06,true
+PROD-120,Lumen Jarrón Plus,Home,Bedroom,68.59,160.19,2023-08-25,true
+PROD-121,Linen Zapatillas Pro,Fashion,Accessories,90.39,177.81,2025-10-10,true
+PROD-122,Pulse Altavoz Pro,Electronics,Audio,455.87,798.81,2023-03-10,true
+PROD-123,Peak Bicicleta de interior Lite,Sports,Running,144.31,285.25,2025-02-12,true
+PROD-124,Terra Lámpara Plus,Home,Bedroom,13.72,27.02,2023-08-27,true
+PROD-125,Aura Sartén Max,Home,Kitchen,74.40,155.79,2022-06-09,true
+PROD-126,Lumen Jarrón Max,Home,Kitchen,57.55,115.09,2022-11-08,true
+PROD-127,Echo Altavoz One,Electronics,Computing,440.16,824.64,2023-01-09,false
+PROD-128,Lumen Lámpara Lite,Home,Decor,61.43,125.42,2025-05-29,true
+PROD-129,Ritual Paleta One,Beauty,Fragrance,9.36,28.98,2023-06-28,true
+PROD-130,Atelier Camiseta Plus,Fashion,Outerwear,43.33,80.18,2025-06-14,true
+PROD-131,Nova Auriculares Max,Electronics,Wearables,215.54,335.96,2024-01-10,false
+PROD-132,Mono Chaqueta Pro,Fashion,Footwear,14.51,40.20,2023-04-26,true
+PROD-133,Botanic Champú Pro,Beauty,Skincare,13.38,37.70,2024-04-09,true
+PROD-134,Flex Botella Pro,Sports,Cycling,177.69,307.89,2022-02-03,true
+PROD-135,Casa Juego de sábanas Pro,Home,Decor,56.59,107.90,2024-05-18,true
+PROD-136,Echo Monitor One,Electronics,Audio,45.28,76.39,2022-12-25,true
+PROD-137,Lumen Sartén One,Home,Decor,66.39,161.84,2022-11-02,true
+PROD-138,Linen Bolso One,Fashion,Outerwear,44.96,119.66,2025-09-29,true
+PROD-139,Nova Reloj inteligente Plus,Electronics,Smart Home,432.71,665.39,2022-03-06,true
+PROD-140,Ritual Paleta Plus,Beauty,Skincare,31.57,88.99,2023-02-21,true
+PROD-141,Botanic Crema Plus,Beauty,Makeup,21.46,66.23,2025-10-08,true
+PROD-142,Echo Teclado Pro,Electronics,Computing,168.34,320.34,2025-02-20,true
+PROD-143,Vertex Altavoz One,Electronics,Wearables,369.71,606.11,2024-04-22,true
+PROD-144,Vertex Teclado One,Electronics,Computing,464.58,817.76,2025-05-30,true
+PROD-145,Pulse Teclado One,Electronics,Wearables,271.84,513.96,2024-12-17,true
+PROD-146,Trail Zapatillas Pro,Sports,Running,57.90,107.77,2024-12-27,true
+PROD-147,Casa Lámpara Lite,Home,Lighting,81.88,206.65,2024-10-31,true
+PROD-148,Flex Mochila Plus,Sports,Fitness,70.68,135.12,2023-04-23,true
+PROD-149,Aura Sartén Plus,Home,Decor,28.09,60.77,2023-08-15,true
+PROD-150,Savile Bufanda Pro,Fashion,Outerwear,56.94,141.96,2024-11-06,true
+PROD-151,Vertex Teclado Pro,Electronics,Smart Home,158.84,241.81,2024-11-06,true
+PROD-152,Pulse Teclado Max,Electronics,Computing,32.36,61.59,2025-07-22,true
+PROD-153,Lumen Sartén Max,Home,Bedroom,88.28,192.16,2023-07-18,true
+PROD-154,Lumen Jarrón Max,Home,Lighting,10.35,24.43,2024-07-16,true
+PROD-155,Aurora Cámara One,Electronics,Computing,51.90,83.99,2024-11-23,true
+PROD-156,Glow Crema Plus,Beauty,Haircare,25.96,64.53,2023-08-08,true
+PROD-157,Flex Bicicleta de interior Pro,Sports,Fitness,162.68,339.73,2023-08-12,true
+PROD-158,Savile Pantalón Pro,Fashion,Footwear,61.14,169.21,2023-12-06,true
+PROD-159,Aurora Teclado Plus,Electronics,Audio,381.26,726.93,2022-02-19,true
+PROD-160,Lumen Juego de sábanas One,Home,Lighting,29.11,70.03,2025-04-13,true
+PROD-161,Vertex Monitor Plus,Electronics,Audio,55.67,86.16,2024-06-27,true
+PROD-162,Trail Mancuernas Max,Sports,Cycling,125.16,231.26,2023-11-23,true
+PROD-163,Echo Teclado Plus,Electronics,Smart Home,33.44,64.24,2023-07-06,true
+PROD-164,Nova Teclado Lite,Electronics,Computing,170.01,306.09,2022-07-20,true
+PROD-165,Silk Champú One,Beauty,Makeup,12.45,42.15,2022-02-08,true
+PROD-166,Nova Monitor Pro,Electronics,Smart Home,125.82,222.81,2023-04-01,true
+PROD-167,Mono Pantalón Max,Fashion,Accessories,26.39,66.09,2022-10-30,true
+PROD-168,Atelier Chaqueta Lite,Fashion,Basics,29.22,55.42,2022-04-20,true
+PROD-169,Trail Mancuernas Lite,Sports,Cycling,161.43,331.30,2022-11-18,true
+PROD-170,Motion Esterilla Lite,Sports,Running,184.14,331.16,2024-02-03,true
+PROD-171,Casa Jarrón One,Home,Bedroom,29.93,73.56,2024-04-09,true
+PROD-172,Motion Bicicleta de interior Lite,Sports,Running,53.85,102.18,2024-09-16,true
+PROD-173,Nordic Juego de sábanas One,Home,Bedroom,107.30,198.26,2024-02-21,true
+PROD-174,Silk Sérum Pro,Beauty,Fragrance,21.24,64.01,2023-10-02,true
+PROD-175,Motion Mancuernas Max,Sports,Cycling,142.84,259.72,2024-01-07,true
+PROD-176,Flex Mochila Lite,Sports,Fitness,18.36,34.01,2022-09-06,true
+PROD-177,Nova Reloj inteligente Pro,Electronics,Wearables,319.97,492.19,2023-10-09,true
+PROD-178,Nordic Lámpara Lite,Home,Bedroom,16.59,34.94,2023-03-31,true
+PROD-179,Linen Zapatillas Plus,Fashion,Basics,75.46,172.44,2023-02-05,true
+PROD-180,Urban Chaqueta Pro,Fashion,Footwear,44.47,103.12,2025-07-20,true
+PROD-181,Glow Paleta Plus,Beauty,Skincare,35.75,83.63,2025-05-15,true
+PROD-182,Peak Mochila Max,Sports,Fitness,143.91,288.77,2024-07-24,true
+PROD-183,Echo Reloj inteligente Plus,Electronics,Computing,344.99,508.08,2023-12-26,true
+PROD-184,Pure Crema Plus,Beauty,Makeup,18.20,49.51,2025-10-29,true
+PROD-185,Trail Zapatillas One,Sports,Fitness,75.21,147.59,2022-07-18,true
+PROD-186,Aura Sartén Pro,Home,Bedroom,96.52,240.55,2022-08-14,true
+PROD-187,Casa Lámpara Max,Home,Kitchen,71.56,146.27,2025-06-03,true
+PROD-188,Aero Esterilla Pro,Sports,Running,20.59,39.04,2025-04-21,true
+PROD-189,Nordic Sartén Pro,Home,Lighting,43.48,101.70,2025-01-19,true
+PROD-190,Terra Manta Lite,Home,Lighting,44.08,84.73,2024-04-29,true
+PROD-191,Flex Zapatillas One,Sports,Outdoor,131.22,235.63,2025-03-04,true
+PROD-192,Silk Paleta Max,Beauty,Haircare,22.54,72.55,2022-05-10,true
+PROD-193,Mono Bolso Lite,Fashion,Basics,26.78,74.95,2025-08-20,true
+PROD-194,Terra Juego de sábanas Max,Home,Decor,15.94,34.41,2024-05-25,true
+PROD-195,Mono Bolso Lite,Fashion,Basics,56.00,118.82,2023-04-24,true
+PROD-196,Aurora Auriculares Max,Electronics,Audio,68.56,131.80,2022-10-19,true
+PROD-197,Aura Lámpara Pro,Home,Lighting,100.21,208.28,2022-03-30,true
+PROD-198,Pulse Auriculares Plus,Electronics,Audio,391.61,735.88,2025-03-05,true
+PROD-199,Flux Cámara One,Electronics,Audio,487.61,746.13,2022-01-24,true
+PROD-200,Motion Botella Lite,Sports,Cycling,143.62,252.07,2025-05-09,true
+PROD-201,Glow Sérum Lite,Beauty,Haircare,27.00,79.01,2023-02-09,true
+PROD-202,Ritual Aceite Plus,Beauty,Haircare,18.30,41.43,2022-10-20,true
+PROD-203,Flex Mancuernas Lite,Sports,Fitness,70.70,120.06,2024-04-07,true
+PROD-204,Atelier Bolso Max,Fashion,Basics,64.64,184.57,2023-10-15,true
+PROD-205,Atelier Camiseta Lite,Fashion,Footwear,35.94,83.74,2024-01-17,true
+PROD-206,Nordic Lámpara Lite,Home,Lighting,139.60,257.57,2022-05-02,true
+PROD-207,Pulse Teclado Pro,Electronics,Wearables,475.64,899.93,2022-08-16,true
+PROD-208,Pure Perfume Lite,Beauty,Fragrance,13.61,34.86,2025-05-28,true
+PROD-209,Echo Reloj inteligente Lite,Electronics,Wearables,299.32,557.48,2023-09-06,true
+PROD-210,Silk Perfume Plus,Beauty,Haircare,20.44,64.12,2024-11-09,true
+PROD-211,Echo Monitor Lite,Electronics,Audio,546.92,805.47,2024-10-28,true
+PROD-212,Vertex Auriculares Max,Electronics,Audio,522.78,810.45,2024-06-13,true
+PROD-213,Aurora Auriculares Max,Electronics,Smart Home,316.89,468.12,2022-07-23,true
+PROD-214,Peak Mochila Plus,Sports,Running,66.56,127.77,2024-02-09,true
+PROD-215,Lumen Cafetera One,Home,Bedroom,15.85,32.57,2024-12-18,true
+PROD-216,Lumen Jarrón Pro,Home,Decor,29.62,57.39,2022-10-29,true
+PROD-217,Botanic Perfume Plus,Beauty,Makeup,13.57,47.56,2023-05-14,true
+PROD-218,Urban Bolso Plus,Fashion,Footwear,64.33,163.79,2022-06-22,true
+PROD-219,Glow Sérum Pro,Beauty,Skincare,12.00,36.96,2022-11-19,true
+PROD-220,Motion Botella Plus,Sports,Outdoor,51.36,96.91,2022-09-12,true
+PROD-221,Glow Sérum Pro,Beauty,Skincare,27.06,63.48,2025-03-12,true
+PROD-222,Motion Mochila Plus,Sports,Cycling,166.04,304.70,2025-01-03,true
+PROD-223,Botanic Aceite Plus,Beauty,Haircare,31.46,91.40,2025-05-19,true
+PROD-224,Ritual Paleta One,Beauty,Haircare,18.54,48.46,2022-10-26,true
+PROD-225,Pulse Teclado Pro,Electronics,Computing,231.69,369.28,2023-12-29,true
+PROD-226,Ritual Perfume Pro,Beauty,Skincare,14.43,33.99,2025-08-01,true
+PROD-227,Pure Sérum Plus,Beauty,Makeup,24.44,56.28,2024-12-23,true
+PROD-228,Motion Zapatillas Plus,Sports,Outdoor,14.72,31.31,2025-01-05,true
+PROD-229,Motion Mancuernas Pro,Sports,Outdoor,111.56,207.84,2023-03-02,true
+PROD-230,Lumen Cafetera Lite,Home,Kitchen,92.86,218.65,2022-03-01,true
+PROD-231,Pure Paleta One,Beauty,Fragrance,34.27,83.90,2023-11-06,true
+PROD-232,Vertex Teclado Max,Electronics,Computing,68.44,109.18,2024-11-20,true
+PROD-233,Trail Botella Pro,Sports,Running,154.08,305.69,2023-09-30,true
+PROD-234,Lumen Manta Lite,Home,Bedroom,14.80,38.59,2024-04-19,true
+PROD-235,Trail Mancuernas Pro,Sports,Running,149.81,317.80,2024-05-14,true
+PROD-236,Ritual Perfume Lite,Beauty,Skincare,4.86,14.74,2024-04-16,true
+PROD-237,Terra Cafetera Pro,Home,Kitchen,28.30,65.48,2024-02-16,true
+PROD-238,Nordic Cafetera Max,Home,Bedroom,95.97,211.56,2024-07-02,true
+PROD-239,Nordic Lámpara Lite,Home,Bedroom,68.16,158.19,2023-06-05,true
+PROD-240,Silk Perfume Plus,Beauty,Skincare,34.25,86.61,2024-07-21,true
+PROD-241,Aurora Monitor Plus,Electronics,Wearables,352.71,583.39,2023-03-11,true
+PROD-242,Echo Cámara One,Electronics,Smart Home,401.73,740.38,2024-08-19,true
+PROD-243,Terra Manta Plus,Home,Decor,97.15,170.72,2023-09-04,true
+PROD-244,Peak Mochila Plus,Sports,Outdoor,43.58,74.25,2023-10-27,true
+PROD-245,Aero Zapatillas Max,Sports,Fitness,182.29,340.36,2024-09-12,true
+PROD-246,Flex Bicicleta de interior Lite,Sports,Outdoor,146.05,264.49,2022-12-08,true
+PROD-247,Silk Paleta Pro,Beauty,Fragrance,8.10,19.73,2023-10-27,true
+PROD-248,Silk Crema Plus,Beauty,Skincare,38.90,92.78,2024-07-08,true
+PROD-249,Trail Esterilla Pro,Sports,Running,67.73,128.93,2022-06-13,true
+PROD-250,Aero Zapatillas Lite,Sports,Fitness,13.21,21.69,2025-02-12,true

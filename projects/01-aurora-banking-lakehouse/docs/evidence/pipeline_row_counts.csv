@@ -1,0 +1,6 @@
+dataset,row_count
+silver_transactions,24000
+silver_quarantine,480
+gold_daily_branch_kpis,3046
+gold_customer_balance_daily,21584
+gold_merchant_risk,120

@@ -1,0 +1,135 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Clientes normalizados desde el seed raw. Una fila por customer_id."
+    columns:
+      - name: customer_id
+        description: "Clave natural del cliente."
+        data_tests:
+          - unique
+          - not_null
+      - name: email
+        description: "Email ficticio normalizado a minúsculas. En BigQuery se etiqueta como PII."
+        data_tests:
+          - unique
+          - not_null
+      - name: segment
+        description: "Segmento comercial del cliente."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Consumer", "Corporate", "Home Office"]
+      - name: country
+        description: "País ISO-3166 alfa-2 del cliente."
+        data_tests:
+          - not_null
+      - name: signup_date
+        description: "Fecha de alta del cliente."
+        data_tests:
+          - not_null
+
+  - name: stg_products
+    description: "Catálogo normalizado. Una fila por product_id."
+    columns:
+      - name: product_id
+        description: "Clave natural del producto."
+        data_tests:
+          - unique
+          - not_null
+      - name: category
+        description: "Categoría comercial de primer nivel."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Electronics", "Home", "Sports", "Beauty", "Fashion"]
+      - name: unit_cost
+        description: "Coste estándar unitario en EUR."
+        data_tests:
+          - not_null
+      - name: unit_price
+        description: "Precio de catálogo unitario en EUR."
+        data_tests:
+          - not_null
+
+  - name: stg_orders
+    description: "Cabecera de pedidos. Una fila por order_id; incluye todos los estados."
+    columns:
+      - name: order_id
+        description: "Clave natural del pedido."
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Cliente que realizó el pedido."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: order_status
+        description: "Estado del pedido. Solo completed entra en ventas netas."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["completed", "pending", "cancelled", "refunded"]
+      - name: channel
+        description: "Canal de compra."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["web", "mobile", "store"]
+      - name: order_date
+        description: "Fecha del pedido."
+        data_tests:
+          - not_null
+
+  - name: stg_order_lines
+    description: "Líneas de pedido. Una fila por order_line_id."
+    columns:
+      - name: order_line_id
+        description: "Clave natural de la línea."
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: "Pedido al que pertenece la línea."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_orders')
+                field: order_id
+      - name: product_id
+        description: "Producto vendido."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+      - name: quantity
+        description: "Unidades vendidas; siempre positivo."
+        data_tests:
+          - not_null
+      - name: discount_pct
+        description: "Descuento aplicado como fracción (0.10 = 10%)."
+
+  - name: stg_dates
+    description: "Calendario continuo 2024-01-01 a 2026-12-31. Una fila por fecha."
+    columns:
+      - name: date_day
+        description: "Fecha natural."
+        data_tests:
+          - unique
+          - not_null
+      - name: date_key
+        description: "Clave entera YYYYMMDD."
+        data_tests:
+          - unique
+          - not_null
+      - name: year_month
+        description: "Mes en formato YYYY-MM."
+        data_tests:
+          - not_null

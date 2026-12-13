@@ -1,0 +1,220 @@
+// =============================================================================
+// ODYSSEY · Medidas DAX
+// =============================================================================
+// Modelo: DimCustomers, DimProducts, DimDates, FctVentas (estrella) +
+// MartIngresos y MartRentabilidad (agregados mensuales independientes).
+//
+// Convenciones:
+// - Importes en EUR, 2 decimales.
+// - Porcentajes como fracción (0,4247 = 42,47%); aplicar formato %.
+// - [Ingresos Netos] = producto sin IVA ni envío.
+// - [Total Facturado] (solo MartIngresos) = neto + IVA + envío.
+// - La tabla DimDates debe estar marcada como tabla de fechas.
+// =============================================================================
+
+
+// -----------------------------------------------------------------------------
+// Ventas · tabla FctVentas
+// -----------------------------------------------------------------------------
+Ingresos Netos =
+SUM ( FctVentas[net_amount] )
+
+Ingresos Brutos =
+SUM ( FctVentas[gross_amount] )
+
+Descuentos =
+SUM ( FctVentas[discount_amount] )
+
+Impuestos =
+SUM ( FctVentas[tax_amount] )
+
+COGS =
+SUM ( FctVentas[cost_amount] )
+
+Margen Bruto =
+[Ingresos Netos] - [COGS]
+
+Margen % =
+DIVIDE ( [Margen Bruto], [Ingresos Netos] )
+
+Descuento % =
+DIVIDE ( [Descuentos], [Ingresos Brutos] )
+
+Unidades =
+SUM ( FctVentas[quantity] )
+
+Pedidos =
+DISTINCTCOUNT ( FctVentas[order_id] )
+
+Clientes con Compra =
+DISTINCTCOUNT ( FctVentas[customer_id] )
+
+Ticket Medio =
+DIVIDE ( [Ingresos Netos], [Pedidos] )
+
+Ingresos por Cliente =
+DIVIDE ( [Ingresos Netos], [Clientes con Compra] )
+
+Precio Medio =
+DIVIDE ( [Ingresos Netos], [Unidades] )
+
+Margen por Unidad =
+DIVIDE ( [Margen Bruto], [Unidades] )
+
+Pedidos por Cliente =
+DIVIDE ( [Pedidos], [Clientes con Compra] )
+
+Días con Ventas =
+DISTINCTCOUNT ( FctVentas[order_date] )
+
+Pedidos por Día =
+DIVIDE ( [Pedidos], [Días con Ventas] )
+
+Participación Ingresos % =
+DIVIDE (
+    [Ingresos Netos],
+    CALCULATE ( [Ingresos Netos], ALLSELECTED ( FctVentas ) )
+)
+
+Ranking Categorías =
+RANKX (
+    ALLSELECTED ( FctVentas[category] ),
+    [Ingresos Netos],
+    ,
+    DESC,
+    DENSE
+)
+
+
+// -----------------------------------------------------------------------------
+// Inteligencia de tiempo · requiere DimDates marcada como tabla de fechas
+// -----------------------------------------------------------------------------
+Ingresos Netos LY =
+CALCULATE (
+    [Ingresos Netos],
+    SAMEPERIODLASTYEAR ( DimDates[date_day] )
+)
+
+Crecimiento YoY % =
+DIVIDE ( [Ingresos Netos] - [Ingresos Netos LY], [Ingresos Netos LY] )
+
+Ingresos YTD =
+TOTALYTD ( [Ingresos Netos], DimDates[date_day] )
+
+Ingresos YTD LY =
+CALCULATE (
+    [Ingresos YTD],
+    SAMEPERIODLASTYEAR ( DimDates[date_day] )
+)
+
+Crecimiento YTD % =
+DIVIDE ( [Ingresos YTD] - [Ingresos YTD LY], [Ingresos YTD LY] )
+
+Ingresos Últimos 30 Días =
+VAR FechaMax = MAX ( FctVentas[order_date] )
+VAR FechaInicio = FechaMax - 30
+RETURN
+    CALCULATE (
+        [Ingresos Netos],
+        DimDates[date_day] > FechaInicio,
+        DimDates[date_day] <= FechaMax
+    )
+
+
+// -----------------------------------------------------------------------------
+// Clientes · tabla DimCustomers
+// -----------------------------------------------------------------------------
+Clientes Registrados =
+COUNTROWS ( DimCustomers )
+
+Clientes Activos =
+CALCULATE (
+    COUNTROWS ( DimCustomers ),
+    DimCustomers[is_active] = TRUE ()
+)
+
+Tasa de Clientes Activos =
+DIVIDE ( [Clientes Activos], [Clientes Registrados] )
+
+Tasa de Compra =
+DIVIDE ( [Clientes con Compra], [Clientes Registrados] )
+
+Clientes Corporativos =
+CALCULATE (
+    COUNTROWS ( DimCustomers ),
+    DimCustomers[segment] = "Corporate"
+)
+
+Ingresos por Segmento % =
+DIVIDE (
+    [Ingresos Netos],
+    CALCULATE ( [Ingresos Netos], ALLSELECTED ( FctVentas[segment] ) )
+)
+
+
+// -----------------------------------------------------------------------------
+// Mart mensual de ingresos · MartIngresos (agregado mes × canal)
+// Usar en páginas mensuales; no relacionar con DimDates.
+// -----------------------------------------------------------------------------
+Total Facturado (Mart) =
+SUM ( MartIngresos[total_revenue] )
+
+Ingresos Netos (Mart) =
+SUM ( MartIngresos[net_revenue] )
+
+Envío (Mart) =
+SUM ( MartIngresos[shipping_revenue] )
+
+Pedidos (Mart) =
+SUM ( MartIngresos[orders] )
+
+Ticket Medio (Mart) =
+DIVIDE ( [Total Facturado (Mart)], [Pedidos (Mart)] )
+
+Descuento % (Mart) =
+DIVIDE (
+    SUM ( MartIngresos[discount_amount] ),
+    SUM ( MartIngresos[gross_revenue] )
+)
+
+Crecimiento MoM % (Mart) =
+VAR FechaMes = MAX ( MartIngresos[month_start_date] )
+VAR Actual = SUM ( MartIngresos[net_revenue] )
+VAR Anterior =
+    CALCULATE (
+        SUM ( MartIngresos[net_revenue] ),
+        FILTER (
+            ALL ( MartIngresos[month_start_date] ),
+            MartIngresos[month_start_date] = EDATE ( FechaMes, -1 )
+        )
+    )
+RETURN
+    DIVIDE ( Actual - Anterior, Anterior )
+
+
+// -----------------------------------------------------------------------------
+// Mart mensual de rentabilidad · MartRentabilidad (agregado mes × categoría)
+// -----------------------------------------------------------------------------
+Margen Bruto (Mart) =
+SUM ( MartRentabilidad[gross_margin] )
+
+Ingresos Netos Categoría (Mart) =
+SUM ( MartRentabilidad[net_revenue] )
+
+Margen % (Mart) =
+DIVIDE ( [Margen Bruto (Mart)], [Ingresos Netos Categoría (Mart)] )
+
+COGS (Mart) =
+SUM ( MartRentabilidad[cogs] )
+
+Participación Categoría % (Mart) =
+DIVIDE (
+    SUM ( MartRentabilidad[net_revenue] ),
+    CALCULATE (
+        SUM ( MartRentabilidad[net_revenue] ),
+        ALLSELECTED ( MartRentabilidad[category] )
+    )
+)
+
+Ranking Categoría (Mart) =
+MIN ( MartRentabilidad[margin_rank] )

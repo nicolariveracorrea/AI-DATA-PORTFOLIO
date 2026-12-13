@@ -1,0 +1,13 @@
+reason,quarantined_transactions,pct_of_quarantine
+invalid_transaction_id,40,8.33
+invalid_status,40,8.33
+unknown_merchant_id,40,8.33
+missing_transaction_id,40,8.33
+invalid_event_timestamp,40,8.33
+amount_above_limit,40,8.33
+invalid_channel,40,8.33
+event_in_future,40,8.33
+missing_account_id,40,8.33
+unknown_account_id,40,8.33
+non_positive_amount,40,8.33
+invalid_amount,40,8.33

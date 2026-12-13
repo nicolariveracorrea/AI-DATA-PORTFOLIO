@@ -1,0 +1,12 @@
+.venv/
+.venv*/
+.tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+models/
+powerbi/exports/
+*.keras
+.env
+.env.*

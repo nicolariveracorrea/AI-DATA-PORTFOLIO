@@ -1,0 +1,9 @@
+{
+  "snapshot_date": "2026-11-30",
+  "tables": {
+    "customer_balance_daily": 21584,
+    "daily_branch_kpis": 3046,
+    "merchant_risk": 120
+  },
+  "total_rows": 24750
+}

@@ -1,0 +1,29 @@
+# Perfiles de dbt para ODYSSEY.
+#
+# - dev: DuckDB local, sin credenciales. Es el target que usa `make build`.
+# - bigquery: definido por variables de entorno y NO ejecutado en este repo.
+#
+# Coloca este archivo en ~/.dbt/profiles.yml o exporta
+# DBT_PROFILES_DIR=<ruta>/odyssey (lo hace el Makefile).
+odyssey:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:
+      type: duckdb
+      path: "target/odyssey.duckdb"
+      schema: odyssey
+      threads: 4
+
+    bigquery:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID', 'odyssey-demo') }}"
+      dataset: "{{ env_var('BQ_DATASET', 'odyssey') }}"
+      location: "{{ env_var('BQ_LOCATION', 'US') }}"
+      threads: 4
+      priority: interactive
+      job_execution_timeout_seconds: 300
+      maximum_bytes_billed: "{{ env_var('BQ_MAX_BYTES_BILLED', '1000000000') | int }}"
+      # Para CI con service account, usa method: service-account y
+      # keyfile: "{{ env_var('GOOGLE_APPLICATION_CREDENTIALS') }}"
+      # Nunca versiones el JSON de la clave.

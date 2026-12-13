@@ -1,0 +1,16 @@
+# Copy to terraform.tfvars and adjust. Do not commit credentials.
+aws_region  = "us-east-1"
+project_name = "aurora"
+environment  = "dev"
+
+# Leave empty to derive aurora-<env>-<account-id>-<region>.
+bucket_name = ""
+
+glue_version         = "4.0"
+glue_worker_type     = "G.1X"
+glue_number_of_workers = 2
+as_of_date           = "2026-12-01"
+
+tags = {
+  Owner = "data-platform"
+}

@@ -1,0 +1,25 @@
+{
+  "columns": [
+    "transaction_id",
+    "customer_id",
+    "event_time",
+    "amount",
+    "hour",
+    "day_of_week",
+    "channel",
+    "country",
+    "merchant_category",
+    "velocity_24h",
+    "device_risk",
+    "is_cross_border",
+    "is_fraud"
+  ],
+  "end": "2025-12-31T23:51:54+00:00",
+  "fraud_count": 543,
+  "fraud_rate": 0.0181,
+  "rows": 30000,
+  "seed": 42,
+  "sha256_csv": "7214d8632fc210d322cf3fbcc147a4cf4cb93e3cb96f7c6887b4866e1b9c2e4b",
+  "sha256_parquet": "a34ccc654e8e587264acbe0c81f879841c12a6cd40bde23e2c304bf7d351f96d",
+  "start": "2025-01-01T00:03:59+00:00"
+}

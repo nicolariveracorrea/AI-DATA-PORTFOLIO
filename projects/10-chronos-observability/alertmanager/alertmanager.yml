@@ -1,0 +1,38 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: "noop"
+  group_by: ["alertname", "etl_job", "queue", "instance"]
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 4h
+  routes:
+    - matchers:
+        - severity="critical"
+      receiver: "noop"
+      group_wait: 10s
+      repeat_interval: 1h
+      continue: true
+
+# El receptor noop no envía notificaciones: deja las alertas visibles en la UI
+# de Alertmanager sin exigir credenciales. Para Slack/email/webhook, agregar
+# un receiver real y apuntar la ruta a ese nombre.
+receivers:
+  - name: "noop"
+    # webhook_configs:
+    #   - url: "https://example.invalid/chronos-alerts"
+    #     send_resolved: true
+
+inhibit_rules:
+  - source_matchers:
+      - alertname="ChronosHostDiskCritical"
+    target_matchers:
+      - alertname="ChronosHostDiskHigh"
+    equal: ["path"]
+
+  - source_matchers:
+      - alertname="ChronosTargetDown"
+    target_matchers:
+      - severity="warning"
+    equal: ["job"]

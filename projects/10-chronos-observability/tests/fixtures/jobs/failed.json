@@ -1,0 +1,10 @@
+{
+  "job": "billing_etl",
+  "status": "failed",
+  "last_success_timestamp": 1764990000,
+  "last_run_timestamp": 1764999500,
+  "duration_seconds": 12.75,
+  "rows_processed": 0,
+  "rows_processed_total": 910000,
+  "failures_total": 2
+}

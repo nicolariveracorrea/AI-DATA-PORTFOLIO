@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-12T23:40:48+00:00",
+  "source_database": "odyssey/target/odyssey.duckdb",
+  "dbt_target": "dev (DuckDB)",
+  "tables": {
+    "DimCustomers": {
+      "source": "odyssey_marts.dim_customers",
+      "file": "DimCustomers.csv",
+      "rows": 1000,
+      "columns": 9,
+      "bytes": 92626,
+      "sha256": "13f0513d28d74f9bc544de4a5f3e4fa4c31c0f45f5520ed0250e37cdd66cddf4"
+    },
+    "DimProducts": {
+      "source": "odyssey_marts.dim_products",
+      "file": "DimProducts.csv",
+      "rows": 250,
+      "columns": 9,
+      "bytes": 20043,
+      "sha256": "3d8edec602d219c634965d4495dbca3cf0a67ffc3bf5c57198f7996def47da25"
+    },
+    "DimDates": {
+      "source": "odyssey_marts.dim_dates",
+      "file": "DimDates.csv",
+      "rows": 1096,
+      "columns": 14,
+      "bytes": 88661,
+      "sha256": "8a5e28d846cf7294e6223865084b516679101d004260b1dcca511cb6ca156aae"
+    },
+    "FctVentas": {
+      "source": "odyssey_marts.fct_ventas",
+      "file": "FctVentas.csv",
+      "rows": 11616,
+      "columns": 29,
+      "bytes": 2418276,
+      "sha256": "293c751f279bbf9422b3fde3f9615d5e7a8160fb83aa01c2c42ffbd4e4df92a1"
+    },
+    "MartIngresos": {
+      "source": "odyssey_marts.mart_ingresos",
+      "file": "MartIngresos.csv",
+      "rows": 108,
+      "columns": 21,
+      "bytes": 16391,
+      "sha256": "25a9552902d3e359fd773d027f9a7fce552ff1abfbb4fb9e741645374f1f9235"
+    },
+    "MartRentabilidad": {
+      "source": "odyssey_marts.mart_rentabilidad",
+      "file": "MartRentabilidad.csv",
+      "rows": 180,
+      "columns": 14,
+      "bytes": 18267,
+      "sha256": "029c13974d95dd8ab9531173d3c31cdff112bcd4b884f9b7554c47933b234d1a"
+    }
+  }
+}

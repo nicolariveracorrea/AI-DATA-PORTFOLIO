@@ -1,0 +1,176 @@
+rule_files:
+  - ../rules/recording.yml
+  - ../rules/alerts.yml
+
+evaluation_interval: 1m
+
+tests:
+  - name: etl crítico stale dispara
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_freshness_seconds{etl_job="orders_cdc"}'
+        values: '3600x20'
+      - series: 'chronos_etl_freshness_sla_seconds{etl_job="orders_cdc"}'
+        values: '600x20'
+      - series: 'chronos_etl_job_critical{etl_job="orders_cdc"}'
+        values: '1x20'
+    alert_rule_test:
+      - eval_time: 6m
+        alertname: ChronosETLCriticalJobStale
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              team: data-platform
+              component: etl
+              runbook: docs/RUNBOOK.md#etl-stale
+              etl_job: orders_cdc
+            exp_annotations:
+              summary: "Job ETL crítico stale: orders_cdc"
+              description: "La frescura de orders_cdc lleva 1h 0m 0s superando su SLA. Revisar el último run, la fuente y el pipeline."
+
+  - name: etl no crítico stale dispara como warning
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_freshness_seconds{etl_job="marketing_export"}'
+        values: '7200x25'
+      - series: 'chronos_etl_freshness_sla_seconds{etl_job="marketing_export"}'
+        values: '3600x25'
+      - series: 'chronos_etl_job_critical{etl_job="marketing_export"}'
+        values: '0x25'
+    alert_rule_test:
+      - eval_time: 11m
+        alertname: ChronosETLJobStale
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+              team: data-platform
+              component: etl
+              runbook: docs/RUNBOOK.md#etl-stale
+              etl_job: marketing_export
+            exp_annotations:
+              summary: "Job ETL no crítico stale: marketing_export"
+              description: "marketing_export supera su SLA de frescura. No es crítico, pero puede degradar reportes aguas abajo."
+
+  - name: etl fresco no dispara stale
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_freshness_seconds{etl_job="orders_cdc"}'
+        values: '120x20'
+      - series: 'chronos_etl_freshness_sla_seconds{etl_job="orders_cdc"}'
+        values: '1800x20'
+      - series: 'chronos_etl_job_critical{etl_job="orders_cdc"}'
+        values: '1x20'
+    alert_rule_test:
+      - eval_time: 15m
+        alertname: ChronosETLCriticalJobStale
+        exp_alerts: []
+
+  - name: alta tasa de fallos ETL dispara
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_failures_total{etl_job="billing_reconcile"}'
+        values: '0+1x20'
+    alert_rule_test:
+      - eval_time: 10m
+        alertname: ChronosETLHighFailureRate
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+              team: data-platform
+              component: etl
+              runbook: docs/RUNBOOK.md#etl-high-failure-rate
+              etl_job: billing_reconcile
+            exp_annotations:
+              summary: "Alta tasa de fallos ETL: billing_reconcile"
+              description: "billing_reconcile acumuló al menos 3 fallos nuevos en la última hora. Revisar logs del job y dependencias."
+
+  - name: estado ETL inválido dispara
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_state_valid'
+        values: '0x20'
+    alert_rule_test:
+      - eval_time: 6m
+        alertname: ChronosETLStateInvalid
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              team: data-platform
+              component: observability
+              runbook: docs/RUNBOOK.md#estado-invalido
+            exp_annotations:
+              summary: "Estado ETL inválido o ausente en el exporter"
+              description: "El exporter no puede leer/validar el JSON generado por el healthcheck. Los paneles ETL no son confiables."
+
+  - name: cola con backlog dispara
+    interval: 1m
+    input_series:
+      - series: 'chronos_queue_lagging{queue="orders_pending"}'
+        values: '1x25'
+    alert_rule_test:
+      - eval_time: 11m
+        alertname: ChronosQueueBacklog
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+              team: data-platform
+              component: queues
+              runbook: docs/RUNBOOK.md#queue-backlog
+              queue: orders_pending
+            exp_annotations:
+              summary: "Backlog de cola: orders_pending"
+              description: "La cola orders_pending tiene elementos más antiguos que su umbral configurado."
+
+  - name: recording de frescura y ratio SLO
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_freshness_seconds{etl_job="orders_cdc"}'
+        values: '120x20'
+      - series: 'chronos_etl_freshness_sla_seconds{etl_job="orders_cdc"}'
+        values: '600x20'
+    promql_expr_test:
+      - expr: etl_job:chronos_etl_freshness_seconds:max
+        eval_time: 10m
+        exp_samples:
+          - labels: '{__name__="etl_job:chronos_etl_freshness_seconds:max", etl_job="orders_cdc", component="etl"}'
+            value: 120
+      - expr: etl_job:chronos_etl_fresh_ratio_1h
+        eval_time: 10m
+        exp_samples:
+          - labels: '{__name__="etl_job:chronos_etl_fresh_ratio_1h", etl_job="orders_cdc", component="etl"}'
+            value: 1
+
+  - name: ratio SLO en cero cuando siempre está stale
+    interval: 1m
+    input_series:
+      - series: 'chronos_etl_freshness_seconds{etl_job="billing_reconcile"}'
+        values: '7200x20'
+      - series: 'chronos_etl_freshness_sla_seconds{etl_job="billing_reconcile"}'
+        values: '3600x20'
+    promql_expr_test:
+      - expr: etl_job:chronos_etl_fresh_ratio_1h
+        eval_time: 10m
+        exp_samples:
+          - labels: '{__name__="etl_job:chronos_etl_fresh_ratio_1h", etl_job="billing_reconcile", component="etl"}'
+            value: 0
+
+  - name: recording de colas
+    interval: 1m
+    input_series:
+      - series: 'chronos_queue_depth{queue="orders_pending"}'
+        values: '3x10'
+      - series: 'chronos_queue_depth{queue="billing_pending"}'
+        values: '1x10'
+      - series: 'chronos_queue_oldest_item_age_seconds{queue="orders_pending"}'
+        values: '2700x10'
+    promql_expr_test:
+      - expr: chronos:queue_depth:sum
+        eval_time: 5m
+        exp_samples:
+          - labels: '{__name__="chronos:queue_depth:sum", component="queues"}'
+            value: 4
+      - expr: chronos:queue_oldest_item_age_seconds:max
+        eval_time: 5m
+        exp_samples:
+          - labels: '{__name__="chronos:queue_oldest_item_age_seconds:max", component="queues"}'
+            value: 2700

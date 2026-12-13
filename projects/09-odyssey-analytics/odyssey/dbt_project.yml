@@ -1,0 +1,72 @@
+name: "odyssey"
+version: "1.0.0"
+config-version: 2
+
+profile: "odyssey"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+  - "logs"
+
+models:
+  odyssey:
+    staging:
+      +materialized: view
+      +schema: staging
+      +meta:
+        layer: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+      +meta:
+        layer: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+      +meta:
+        layer: marts
+
+seeds:
+  odyssey:
+    +schema: raw
+    +quote_columns: false
+    raw_customers:
+      +column_types:
+        customer_id: STRING
+        signup_date: DATE
+        is_active: BOOLEAN
+    raw_products:
+      +column_types:
+        product_id: STRING
+        unit_cost: NUMERIC
+        unit_price: NUMERIC
+        launch_date: DATE
+        is_active: BOOLEAN
+    raw_orders:
+      +column_types:
+        order_id: STRING
+        customer_id: STRING
+        order_date: DATE
+        shipping_cost: NUMERIC
+    raw_order_lines:
+      +column_types:
+        order_line_id: STRING
+        order_id: STRING
+        product_id: STRING
+        unit_price: NUMERIC
+        discount_pct: NUMERIC
+        tax_pct: NUMERIC
+    raw_dates:
+      +column_types:
+        date_day: DATE
+        month_start_date: DATE
+        is_weekend: BOOLEAN

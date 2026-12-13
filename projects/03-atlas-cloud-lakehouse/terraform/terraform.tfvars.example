@@ -1,0 +1,35 @@
+# Copiar a terraform.tfvars o pasar con -var-file.
+# No contiene secretos: la contraseña de Redshift la gestiona AWS Secrets Manager.
+project_name = "atlas"
+environment  = "dev"
+aws_region   = "us-east-1"
+
+# Red privada; Redshift Serverless necesita 3 AZs (las elige el módulo network).
+vpc_cidr = "10.40.0.0/16"
+
+# S3: CMK propia por defecto. Poner false para SSE-S3 y ahorrar el coste de KMS.
+create_kms_key     = true
+raw_retention_days = 365
+curated_ia_days    = 90
+curated_glacier_days = 180
+force_destroy      = false
+
+# Glue: dos workers G.1X y workflow on-demand.
+glue_version            = "4.0"
+glue_worker_type        = "G.1X"
+glue_number_of_workers  = 2
+glue_job_timeout_minutes = 30
+crawler_schedule        = ""
+enable_workflow         = true
+
+# Redshift Serverless: capacidad base mínima y techo para controlar coste.
+redshift_admin_username  = "atlas_admin"
+redshift_database_name   = "atlas"
+redshift_base_capacity   = 8
+redshift_max_capacity    = 32
+enable_redshift_audit_logs = true
+
+tags = {
+  Owner      = "data-platform"
+  CostCenter = "portfolio-demo"
+}

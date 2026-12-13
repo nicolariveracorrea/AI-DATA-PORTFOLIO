@@ -1,0 +1,311 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: >
+      Dimensión de clientes con clave subrogada determinista. Incluye clientes
+      sin pedidos para analizar cobertura y activación. Una fila por cliente.
+    meta:
+      grain: customer
+      owner: analytics-engineering
+    columns:
+      - name: customer_key
+        description: "Clave subrogada BIGINT generada por row_number sobre customer_id."
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Clave natural del cliente."
+        data_tests:
+          - unique
+          - not_null
+      - name: email
+        description: "Email ficticio. Dato PII: restringido en BigQuery con policy tag."
+        data_tests:
+          - unique
+          - not_null
+      - name: segment
+        description: "Segmento comercial."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Consumer", "Corporate", "Home Office"]
+      - name: country
+        description: "País ISO-3166 alfa-2."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["ES", "MX", "AR", "CO", "CL", "PE"]
+      - name: is_active
+        description: "Alta vigente en el CRM de origen."
+
+  - name: dim_products
+    description: >
+      Dimensión de producto con clave subrogada. El coste estándar es la base
+      del margen; no se modela histórico de costes (limitación documentada).
+      Una fila por producto.
+    meta:
+      grain: product
+      owner: analytics-engineering
+    columns:
+      - name: product_key
+        description: "Clave subrogada determinista del producto."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_id
+        description: "Clave natural del producto."
+        data_tests:
+          - unique
+          - not_null
+      - name: category
+        description: "Categoría de primer nivel."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Electronics", "Home", "Sports", "Beauty", "Fashion"]
+      - name: unit_cost
+        description: "Coste estándar unitario en EUR."
+        data_tests:
+          - not_null
+      - name: unit_price
+        description: "Precio de catálogo unitario en EUR."
+        data_tests:
+          - not_null
+
+  - name: dim_dates
+    description: >
+      Calendario continuo 2024-01-01 a 2026-12-31. Marcar como tabla de fechas
+      en Power BI. Una fila por día.
+    meta:
+      grain: date
+      owner: analytics-engineering
+    columns:
+      - name: date_key
+        description: "Clave YYYYMMDD."
+        data_tests:
+          - unique
+          - not_null
+      - name: date_day
+        description: "Fecha natural."
+        data_tests:
+          - unique
+          - not_null
+      - name: year_month
+        description: "Mes YYYY-MM; ordenar por month_start_date en BI."
+        data_tests:
+          - not_null
+
+  - name: fct_ventas
+    description: >
+      Tabla de hechos de ventas a granularidad de línea de pedido. Solo incluye
+      pedidos completed. No incluye envío ni pedidos pendientes/cancelados/
+      reembolsados; el envío se agrega en mart_ingresos. Una fila por línea.
+    meta:
+      grain: order_line
+      owner: analytics-engineering
+    columns:
+      - name: order_line_id
+        description: "Clave natural única de la línea."
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: "Pedido completado al que pertenece la línea."
+        data_tests:
+          - not_null
+      - name: order_date
+        description: "Fecha del pedido; partición en BigQuery."
+        data_tests:
+          - not_null
+      - name: date_key
+        description: "Fecha del pedido en el calendario."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_dates')
+                field: date_key
+      - name: customer_key
+        description: "Clave subrogada del cliente."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customers')
+                field: customer_key
+      - name: product_key
+        description: "Clave subrogada del producto."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_key
+      - name: order_status
+        description: "Estado; por definición siempre completed."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["completed"]
+      - name: channel
+        description: "Canal de compra."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["web", "mobile", "store"]
+      - name: country
+        description: "País del cliente, desnormalizado para RLS y filtros de BI."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["ES", "MX", "AR", "CO", "CL", "PE"]
+      - name: segment
+        description: "Segmento del cliente, desnormalizado para BI."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Consumer", "Corporate", "Home Office"]
+      - name: quantity
+        description: "Unidades vendidas."
+        data_tests:
+          - not_null
+      - name: gross_amount
+        description: "Importe bruto antes de descuento."
+        data_tests:
+          - not_null
+      - name: net_amount
+        description: "Ingreso neto antes de impuestos."
+        data_tests:
+          - not_null
+      - name: tax_amount
+        description: "IVA repercutido."
+        data_tests:
+          - not_null
+      - name: cost_amount
+        description: "COGS con coste estándar."
+        data_tests:
+          - not_null
+      - name: gross_margin
+        description: "Margen bruto = net_amount - cost_amount."
+        data_tests:
+          - not_null
+      - name: margin_pct
+        description: "Margen bruto / ingreso neto (fracción)."
+        data_tests:
+          - not_null
+
+  - name: mart_ingresos
+    description: >
+      Mart mensual de ingresos por canal. Granularidad mes × canal. Incluye
+      envío y total facturado; los pedidos son la unidad de conteo. Solo
+      pedidos completed. Una fila por year_month + channel.
+    meta:
+      grain: month_channel
+      owner: analytics-engineering
+    columns:
+      - name: ingresos_key
+        description: "Clave sintética year_month-channel."
+        data_tests:
+          - unique
+          - not_null
+      - name: year_month
+        description: "Mes YYYY-MM."
+        data_tests:
+          - not_null
+      - name: month_start_date
+        description: "Primer día del mes; partición en BigQuery."
+        data_tests:
+          - not_null
+      - name: channel
+        description: "Canal de compra."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["web", "mobile", "store"]
+      - name: orders
+        description: "Pedidos completados en el mes y canal."
+        data_tests:
+          - not_null
+      - name: net_revenue
+        description: "Ingresos netos de producto, sin IVA ni envío."
+        data_tests:
+          - not_null
+      - name: total_revenue
+        description: "Ingresos netos + IVA + envío."
+        data_tests:
+          - not_null
+      - name: avg_order_value
+        description: "Total facturado / pedidos."
+        data_tests:
+          - not_null
+
+  - name: mart_rentabilidad
+    description: >
+      Mart mensual de rentabilidad por categoría. Granularidad mes × categoría.
+      Usa coste estándar actual, no coste histórico. Una fila por year_month +
+      category.
+    meta:
+      grain: month_category
+      owner: analytics-engineering
+    columns:
+      - name: rentabilidad_key
+        description: "Clave sintética year_month-category."
+        data_tests:
+          - unique
+          - not_null
+      - name: year_month
+        description: "Mes YYYY-MM."
+        data_tests:
+          - not_null
+      - name: month_start_date
+        description: "Primer día del mes; partición en BigQuery."
+        data_tests:
+          - not_null
+      - name: category
+        description: "Categoría de producto."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Electronics", "Home", "Sports", "Beauty", "Fashion"]
+      - name: net_revenue
+        description: "Ingresos netos de la categoría."
+        data_tests:
+          - not_null
+      - name: cogs
+        description: "Coste de ventas con coste estándar."
+        data_tests:
+          - not_null
+      - name: gross_margin
+        description: "Margen bruto en EUR."
+        data_tests:
+          - not_null
+      - name: margin_pct
+        description: "Margen bruto / ingresos netos."
+        data_tests:
+          - not_null
+      - name: margin_rank
+        description: "Ranking de margen dentro del mes (1 = mayor margen)."
+        data_tests:
+          - not_null
+
+exposures:
+  - name: odyssey_powerbi
+    label: "ODYSSEY · Dashboard comercial y rentabilidad"
+    type: dashboard
+    maturity: high
+    description: >
+      Modelo estrella importado en Power BI desde los CSV de powerbi/exports.
+      Consume dims, fct_ventas, mart_ingresos y mart_rentabilidad. El .pbix no
+      se versiona; se construye siguiendo powerbi/model.md.
+    depends_on:
+      - ref('dim_customers')
+      - ref('dim_products')
+      - ref('dim_dates')
+      - ref('fct_ventas')
+      - ref('mart_ingresos')
+      - ref('mart_rentabilidad')
+    owner:
+      name: "Equipo Analytics ODYSSEY"
+      email: "analytics@example.com"

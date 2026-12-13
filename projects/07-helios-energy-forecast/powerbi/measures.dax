@@ -1,0 +1,61 @@
+// HELIOS — medidas DAX para el star schema exportado
+// Tablas: fact_consumption, dim_date, dim_region, forecast
+// Relaciones esperadas (ver powerbi/README.md):
+//   fact_consumption[date_key]   -> dim_date[date_key]
+//   fact_consumption[region_key] -> dim_region[region_key]
+//   forecast[date_key]           -> dim_date[date_key]
+//   forecast[region_key]         -> dim_region[region_key]
+
+Consumo Total kWh = SUM ( fact_consumption[consumption_kwh] )
+
+Consumo Promedio Horario kWh = AVERAGE ( fact_consumption[consumption_kwh] )
+
+Pico Horario kWh = MAX ( fact_consumption[consumption_kwh] )
+
+Horas con Datos = DISTINCTCOUNT ( fact_consumption[timestamp] )
+
+Días con Datos = DISTINCTCOUNT ( fact_consumption[date_key] )
+
+Temperatura Promedio °C = AVERAGE ( fact_consumption[temperature_c] )
+
+Participación Región % =
+DIVIDE (
+    [Consumo Total kWh],
+    CALCULATE ( [Consumo Total kWh], REMOVEFILTERS ( dim_region ) ),
+    0
+)
+
+Ranking Región por Consumo =
+RANKX (
+    ALL ( dim_region[region_name] ),
+    [Consumo Total kWh],
+    ,
+    DESC
+)
+
+Forecast 7 Días kWh = SUM ( forecast[forecast_kwh] )
+
+Forecast Promedio Horario kWh = AVERAGE ( forecast[forecast_kwh] )
+
+Horas Forecast = DISTINCTCOUNT ( forecast[timestamp] )
+
+Cobertura Forecast % = DIVIDE ( [Horas Forecast], 168, 0 )
+
+Fuente Forecast = SELECTEDVALUE ( forecast[forecast_source], "sin datos" )
+
+// Compara los próximos 7 días pronosticados contra los últimos 7 días
+// observados. Es una referencia de magnitud, no una validación del modelo:
+// las métricas MAE/RMSE/MAPE reales viven en models/metrics.json.
+Consumo Últimos 7 Días kWh =
+VAR UltimoTimestamp = MAX ( fact_consumption[timestamp] )
+RETURN
+    CALCULATE (
+        [Consumo Total kWh],
+        DATESINPERIOD ( dim_date[date], UltimoTimestamp, -7, DAY )
+    )
+
+Variación Forecast vs Última Semana % =
+DIVIDE (
+    [Forecast 7 Días kWh] - [Consumo Últimos 7 Días kWh],
+    [Consumo Últimos 7 Días kWh]
+)

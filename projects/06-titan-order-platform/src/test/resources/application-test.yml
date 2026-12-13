@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:titan_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  rabbitmq:
+    listener:
+      simple:
+        auto-startup: false
+
+titan:
+  inventory:
+    reconcile-on-startup: false
+  outbox:
+    scheduling-enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.portfolio.titan: INFO
+    org.hibernate: WARN
+    org.springframework: WARN

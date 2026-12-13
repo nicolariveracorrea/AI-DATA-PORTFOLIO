@@ -1,0 +1,100 @@
+{
+  "as_of": "2026-12-01",
+  "duration_seconds": 58.95,
+  "finished_at": "2026-12-12T23:36:13.203601+00:00",
+  "generation": {
+    "base_rows": 24000,
+    "duplicate_rows": 480,
+    "invalid_rows": 480,
+    "output_dir": "data/raw",
+    "rows_requested": 24000,
+    "total_rows": 24960,
+    "unique_transaction_ids": 24440,
+    "valid_transaction_ids": 24000
+  },
+  "ingest_date": "2026-12-12",
+  "input_dir": "data/raw",
+  "master": "local[*]",
+  "rows_requested": 24000,
+  "run_id": "20261212T233514Z",
+  "seed": 42,
+  "stage": "all",
+  "stages": {
+    "bronze": {
+      "ingest_date": "2026-12-12",
+      "ingested_at": "2026-12-12T23:35:19+00:00",
+      "raw_copy_dir": "data/warehouse/bronze/_raw",
+      "rows": {
+        "accounts": 1200,
+        "branches": 25,
+        "merchants": 120,
+        "transactions": 24960
+      },
+      "total_rows": 26305
+    },
+    "gold": {
+      "snapshot_date": "2026-11-30",
+      "tables": {
+        "customer_balance_daily": 21584,
+        "daily_branch_kpis": 3046,
+        "merchant_risk": 120
+      },
+      "total_rows": 24750
+    },
+    "silver": {
+      "as_of": "2026-12-01",
+      "deduplicated_count": 24480,
+      "duplicate_rows_removed": 480,
+      "quarantine_count": 480,
+      "quarantine_rate": 0.019231,
+      "raw_count": 24960,
+      "reasons": {
+        "amount_above_limit": 40,
+        "event_in_future": 40,
+        "invalid_amount": 40,
+        "invalid_channel": 40,
+        "invalid_event_timestamp": 40,
+        "invalid_status": 40,
+        "invalid_transaction_id": 40,
+        "missing_account_id": 40,
+        "missing_transaction_id": 40,
+        "non_positive_amount": 40,
+        "unknown_account_id": 40,
+        "unknown_merchant_id": 40
+      },
+      "valid_count": 24000
+    },
+    "sql": {
+      "output_dir": "data/warehouse/analytics",
+      "queries": [
+        {
+          "output": "data/warehouse/analytics/01_branch_performance",
+          "query": "01_branch_performance",
+          "rows": 40
+        },
+        {
+          "output": "data/warehouse/analytics/02_customer_balance_trend",
+          "query": "02_customer_balance_trend",
+          "rows": 20
+        },
+        {
+          "output": "data/warehouse/analytics/03_merchant_risk_top",
+          "query": "03_merchant_risk_top",
+          "rows": 20
+        },
+        {
+          "output": "data/warehouse/analytics/04_quality_quarantine_breakdown",
+          "query": "04_quality_quarantine_breakdown",
+          "rows": 12
+        },
+        {
+          "output": "data/warehouse/analytics/05_pipeline_row_counts",
+          "query": "05_pipeline_row_counts",
+          "rows": 5
+        }
+      ]
+    }
+  },
+  "started_at": "2026-12-12T23:35:14.254956+00:00",
+  "warehouse": "data/warehouse"
+}

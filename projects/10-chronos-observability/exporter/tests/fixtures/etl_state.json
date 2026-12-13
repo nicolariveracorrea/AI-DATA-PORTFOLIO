@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "generated_at": 1765000000,
+  "generated_at_iso": "2025-12-06T04:26:40Z",
+  "mode": "apply",
+  "generator": {
+    "name": "etl_healthcheck.sh",
+    "version": "1.0.0",
+    "host": "fixture-host",
+    "duration_ms": 1250,
+    "exit_code": 2,
+    "config": "config/etl_jobs.json"
+  },
+  "summary": {
+    "jobs_total": 3,
+    "healthy": 1,
+    "unhealthy": 2,
+    "critical_unhealthy": 1,
+    "queues_total": 2,
+    "queues_lagging": 0
+  },
+  "jobs": [
+    {
+      "name": "orders_cdc",
+      "status": "ok",
+      "healthy": true,
+      "state_valid": true,
+      "critical": true,
+      "last_status": "success",
+      "last_success_timestamp": 1764999880,
+      "last_run_timestamp": 1764999950,
+      "duration_seconds": 42.5,
+      "rows_processed": 12450,
+      "rows_processed_total": 5340000,
+      "failures_total": 0,
+      "expected_interval_seconds": 900,
+      "freshness_sla_seconds": 1800,
+      "freshness_seconds": 120,
+      "source_file": "runtime/sources/orders_cdc.csv",
+      "source_present": true,
+      "source_age_seconds": 60,
+      "message": "ok"
+    },
+    {
+      "name": "billing_reconcile",
+      "status": "stale",
+      "healthy": false,
+      "state_valid": true,
+      "critical": true,
+      "last_status": "failed",
+      "last_success_timestamp": 1764992800,
+      "last_run_timestamp": 1764999400,
+      "duration_seconds": 12.75,
+      "rows_processed": 0,
+      "rows_processed_total": 910000,
+      "failures_total": 2,
+      "expected_interval_seconds": 1800,
+      "freshness_sla_seconds": 3600,
+      "freshness_seconds": 7200,
+      "source_file": "runtime/sources/billing_reconcile.csv",
+      "source_present": true,
+      "source_age_seconds": 7210,
+      "message": "freshness_sla_exceeded"
+    },
+    {
+      "name": "weird\"job\\name",
+      "status": "invalid",
+      "healthy": false,
+      "state_valid": false,
+      "critical": false,
+      "last_status": "unknown",
+      "last_success_timestamp": 0,
+      "last_run_timestamp": 0,
+      "duration_seconds": 0,
+      "rows_processed": 0,
+      "rows_processed_total": 0,
+      "failures_total": 0,
+      "expected_interval_seconds": 3600,
+      "freshness_sla_seconds": 7200,
+      "freshness_seconds": null,
+      "source_file": "",
+      "source_present": null,
+      "source_age_seconds": null,
+      "message": "state_file_invalid_json"
+    }
+  ],
+  "queues": [
+    {
+      "name": "orders_pending",
+      "path": "runtime/queue/orders_pending",
+      "present": true,
+      "depth": 3,
+      "oldest_item_age_seconds": 900,
+      "max_age_seconds": 1800,
+      "lagging": false
+    },
+    {
+      "name": "billing_pending",
+      "path": "runtime/queue/billing_pending",
+      "present": true,
+      "depth": 0,
+      "oldest_item_age_seconds": null,
+      "max_age_seconds": 3600,
+      "lagging": false
+    }
+  ]
+}

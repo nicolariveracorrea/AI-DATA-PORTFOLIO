@@ -1,0 +1,88 @@
+groups:
+  - name: chronos-recording-etl
+    interval: 30s
+    rules:
+      - record: etl_job:chronos_etl_freshness_seconds:max
+        expr: max by (etl_job) (chronos_etl_freshness_seconds)
+        labels:
+          component: etl
+
+      - record: etl_job:chronos_etl_freshness_sla_seconds:max
+        expr: max by (etl_job) (chronos_etl_freshness_sla_seconds)
+        labels:
+          component: etl
+
+      - record: etl_job:chronos_etl_job_critical:max
+        expr: max by (etl_job) (chronos_etl_job_critical)
+        labels:
+          component: etl
+
+      # Proporción de muestras de 1m dentro del SLA durante la última hora.
+      # Es la base del SLO de frescura documentado en docs/SLO.md.
+      - record: etl_job:chronos_etl_fresh_ratio_1h
+        expr: |
+          avg by (etl_job) (
+            avg_over_time(
+              (chronos_etl_freshness_seconds <= bool on(etl_job) chronos_etl_freshness_sla_seconds)
+              [1h:1m]
+            )
+          )
+        labels:
+          component: etl
+
+      - record: etl_job:chronos_etl_failures:increase_1h
+        expr: sum by (etl_job) (increase(chronos_etl_failures_total[1h]))
+        labels:
+          component: etl
+
+      - record: chronos:etl_jobs_unhealthy:sum
+        expr: sum(chronos_etl_jobs_unhealthy)
+        labels:
+          component: etl
+
+      - record: chronos:etl_jobs_critical_unhealthy:sum
+        expr: sum(chronos_etl_jobs_critical_unhealthy)
+        labels:
+          component: etl
+
+      - record: chronos:etl_freshness_slo:ratio_1h
+        expr: |
+          avg(
+            avg_over_time(
+              (chronos_etl_freshness_seconds <= bool on(etl_job) chronos_etl_freshness_sla_seconds)
+              [1h:1m]
+            )
+          )
+        labels:
+          component: etl
+
+  - name: chronos-recording-queues
+    interval: 30s
+    rules:
+      - record: chronos:queue_depth:sum
+        expr: sum(chronos_queue_depth)
+        labels:
+          component: queues
+
+      - record: chronos:queue_oldest_item_age_seconds:max
+        expr: max(chronos_queue_oldest_item_age_seconds)
+        labels:
+          component: queues
+
+      - record: chronos:queues_lagging:sum
+        expr: sum(chronos_queue_lagging)
+        labels:
+          component: queues
+
+  - name: chronos-recording-availability
+    interval: 30s
+    rules:
+      - record: slo:chronos_exporter_up:ratio_5m
+        expr: avg(avg_over_time(up{job="chronos-exporter"}[5m]))
+        labels:
+          component: availability
+
+      - record: slo:chronos_monitoring_stack_up:ratio_5m
+        expr: avg(avg_over_time(up{job=~"chronos-exporter|prometheus|alertmanager"}[5m]))
+        labels:
+          component: availability

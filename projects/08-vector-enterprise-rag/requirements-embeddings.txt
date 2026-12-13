@@ -1,0 +1,5 @@
+# Embeddings locales (384 dimensiones) sin OpenAI.
+# PyTorch se instala desde el índice CPU para evitar arrastrar CUDA (~GB).
+--extra-index-url https://download.pytorch.org/whl/cpu
+sentence-transformers==6.3.0
+torch==2.9.1+cpu

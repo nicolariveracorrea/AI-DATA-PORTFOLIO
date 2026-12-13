@@ -1,0 +1,1001 @@
+﻿customer_key,customer_id,full_name,email,country,city,segment,signup_date,is_active
+1,CUST-00001,Adrián Ramos,adrian.ramos@example.com,ES,Barcelona,Corporate,2026-10-05,True
+2,CUST-00002,Lucía Gómez,lucia.gomez@example.com,ES,Málaga,Consumer,2024-09-09,True
+3,CUST-00003,Marta Vázquez,marta.vazquez@example.com,AR,La Plata,Consumer,2024-08-09,True
+4,CUST-00004,Javier Ramos,javier.ramos@example.com,MX,Ciudad de México,Corporate,2024-11-30,True
+5,CUST-00005,Javier Molina,javier.molina@example.com,AR,Córdoba,Home Office,2025-10-29,True
+6,CUST-00006,Lucía Fernández,lucia.fernandez@example.com,CL,Santiago,Consumer,2023-09-17,True
+7,CUST-00007,Alba Marín,alba.marin@example.com,MX,Querétaro,Consumer,2023-08-03,True
+8,CUST-00008,Irene Morales,irene.morales@example.com,MX,Guadalajara,Consumer,2025-02-11,True
+9,CUST-00009,Raúl Torres,raul.torres@example.com,PE,Trujillo,Consumer,2023-09-26,True
+10,CUST-00010,Julia Delgado,julia.delgado@example.com,PE,Arequipa,Corporate,2024-02-15,True
+11,CUST-00011,Ana Ramírez,ana.ramirez@example.com,PE,Arequipa,Consumer,2024-07-17,True
+12,CUST-00012,Sergio Sánchez,sergio.sanchez@example.com,MX,Guadalajara,Consumer,2024-12-19,True
+13,CUST-00013,Julia Rubio,julia.rubio@example.com,CO,Cali,Consumer,2023-12-02,True
+14,CUST-00014,Mateo Vázquez,mateo.vazquez@example.com,AR,Rosario,Consumer,2023-12-31,True
+15,CUST-00015,Daniel Torres,daniel.torres@example.com,ES,Valencia,Corporate,2023-08-02,True
+16,CUST-00016,Sofía Gutiérrez,sofia.gutierrez@example.com,ES,Bilbao,Corporate,2023-10-19,True
+17,CUST-00017,Julia Ortega,julia.ortega@example.com,ES,Valencia,Corporate,2026-07-06,True
+18,CUST-00018,Iván Gil,ivan.gil@example.com,ES,Bilbao,Consumer,2025-09-03,True
+19,CUST-00019,Ana Romero,ana.romero@example.com,CL,Concepción,Home Office,2024-09-09,True
+20,CUST-00020,Marta López,marta.lopez@example.com,PE,Cusco,Consumer,2024-03-29,True
+21,CUST-00021,Andrés Gutiérrez,andres.gutierrez@example.com,ES,Zaragoza,Consumer,2023-09-03,True
+22,CUST-00022,Miguel Muñoz,miguel.munoz@example.com,ES,Málaga,Corporate,2024-11-21,True
+23,CUST-00023,Camila Castro,camila.castro@example.com,CL,Concepción,Consumer,2025-01-11,True
+24,CUST-00024,Bruno López,bruno.lopez@example.com,ES,Madrid,Consumer,2023-10-11,True
+25,CUST-00025,Daniel Ortega,daniel.ortega@example.com,ES,Bilbao,Consumer,2026-05-08,True
+26,CUST-00026,Mateo Molina,mateo.molina@example.com,MX,Monterrey,Consumer,2023-11-28,True
+27,CUST-00027,Álvaro Castro,alvaro.castro@example.com,ES,Bilbao,Home Office,2023-12-22,True
+28,CUST-00028,Lucía Díaz,lucia.diaz@example.com,MX,Ciudad de México,Consumer,2024-04-06,True
+29,CUST-00029,Hugo Gil,hugo.gil@example.com,CL,Santiago,Consumer,2024-02-22,True
+30,CUST-00030,Cristina Morales,cristina.morales@example.com,AR,Mendoza,Consumer,2023-09-27,True
+31,CUST-00031,Álvaro Sánchez,alvaro.sanchez@example.com,MX,Querétaro,Home Office,2023-12-22,True
+32,CUST-00032,Laura Ramírez,laura.ramirez@example.com,CL,Concepción,Consumer,2024-07-13,True
+33,CUST-00033,Daniel Domínguez,daniel.dominguez@example.com,CL,Santiago,Consumer,2023-08-11,True
+34,CUST-00034,Daniel Delgado,daniel.delgado@example.com,AR,La Plata,Corporate,2024-10-19,True
+35,CUST-00035,Adrián García,adrian.garcia@example.com,CO,Medellín,Consumer,2023-06-10,True
+36,CUST-00036,Nadia Delgado,nadia.delgado@example.com,CO,Barranquilla,Corporate,2023-06-07,True
+37,CUST-00037,Miguel Fernández,miguel.fernandez@example.com,CO,Cali,Consumer,2026-07-09,True
+38,CUST-00038,Óscar Ortega,oscar.ortega@example.com,ES,Madrid,Corporate,2024-10-28,True
+39,CUST-00039,Marta Suárez,marta.suarez@example.com,CO,Medellín,Consumer,2023-07-17,True
+40,CUST-00040,Elena López,elena.lopez@example.com,CO,Cali,Consumer,2023-10-28,True
+41,CUST-00041,Óscar Muñoz,oscar.munoz@example.com,ES,Sevilla,Corporate,2024-04-29,True
+42,CUST-00042,Ana García,ana.garcia@example.com,ES,Madrid,Consumer,2023-07-16,True
+43,CUST-00043,Cristina Sánchez,cristina.sanchez@example.com,AR,Mendoza,Corporate,2024-10-31,True
+44,CUST-00044,Julia Moreno,julia.moreno@example.com,MX,Ciudad de México,Corporate,2024-10-07,True
+45,CUST-00045,Mateo Suárez,mateo.suarez@example.com,MX,Ciudad de México,Consumer,2023-12-10,True
+46,CUST-00046,Raúl Ramos,raul.ramos@example.com,PE,Cusco,Consumer,2023-07-28,True
+47,CUST-00047,Adrián Martínez,adrian.martinez@example.com,MX,Guadalajara,Consumer,2024-01-30,True
+48,CUST-00048,Elena Castro,elena.castro@example.com,CO,Medellín,Corporate,2023-12-13,True
+49,CUST-00049,Rubén Sánchez,ruben.sanchez@example.com,PE,Trujillo,Consumer,2024-01-18,True
+50,CUST-00050,Alba Romero,alba.romero@example.com,PE,Lima,Consumer,2023-07-05,True
+51,CUST-00051,Cristina Molina,cristina.molina@example.com,ES,Barcelona,Consumer,2023-06-12,True
+52,CUST-00052,Marta Ortiz,marta.ortiz@example.com,ES,Zaragoza,Consumer,2023-08-23,True
+53,CUST-00053,Javier García,javier.garcia@example.com,CO,Cartagena,Consumer,2025-02-06,True
+54,CUST-00054,Cristina Romero,cristina.romero@example.com,ES,Barcelona,Home Office,2024-05-25,True
+55,CUST-00055,Jorge Marín,jorge.marin@example.com,CO,Barranquilla,Consumer,2023-06-03,True
+56,CUST-00056,Óscar Rubio,oscar.rubio@example.com,ES,Valencia,Consumer,2023-10-12,True
+57,CUST-00057,Diego Moreno,diego.moreno@example.com,CO,Barranquilla,Consumer,2023-07-01,True
+58,CUST-00058,Sofía Marín,sofia.marin@example.com,CO,Cali,Corporate,2023-06-13,False
+59,CUST-00059,Lucía Delgado,lucia.delgado@example.com,ES,Zaragoza,Consumer,2024-02-04,True
+60,CUST-00060,Daniel Marín,daniel.marin@example.com,ES,Barcelona,Consumer,2023-08-05,False
+61,CUST-00061,Irene Serrano,irene.serrano@example.com,AR,Córdoba,Consumer,2023-10-25,False
+62,CUST-00062,Álvaro Alonso,alvaro.alonso@example.com,PE,Lima,Home Office,2023-09-28,True
+63,CUST-00063,Andrés Morales,andres.morales@example.com,ES,Zaragoza,Consumer,2024-01-13,True
+64,CUST-00064,Bruno Molina,bruno.molina@example.com,CL,Concepción,Home Office,2026-02-10,True
+65,CUST-00065,Gonzalo Ortiz,gonzalo.ortiz@example.com,ES,Madrid,Corporate,2025-11-11,True
+66,CUST-00066,Teresa Sanz,teresa.sanz@example.com,ES,Bilbao,Consumer,2024-05-13,True
+67,CUST-00067,Marta Álvarez,marta.alvarez@example.com,CL,Concepción,Corporate,2024-05-22,True
+68,CUST-00068,Paula Martínez,paula.martinez@example.com,PE,Cusco,Consumer,2023-08-16,True
+69,CUST-00069,Noa Castro,noa.castro@example.com,PE,Trujillo,Consumer,2023-10-16,True
+70,CUST-00070,Álvaro Ramírez,alvaro.ramirez@example.com,CO,Bogotá,Consumer,2023-10-26,True
+71,CUST-00071,Ana Vázquez,ana.vazquez@example.com,ES,Barcelona,Consumer,2024-09-27,True
+72,CUST-00072,Miguel García,miguel.garcia@example.com,PE,Arequipa,Home Office,2023-06-03,True
+73,CUST-00073,Gonzalo Gómez,gonzalo.gomez@example.com,ES,Madrid,Consumer,2023-11-24,True
+74,CUST-00074,Cristina Díaz,cristina.diaz@example.com,ES,Bilbao,Consumer,2025-11-20,True
+75,CUST-00075,Mateo Ruiz,mateo.ruiz@example.com,CL,Antofagasta,Home Office,2026-05-19,True
+76,CUST-00076,Valeria Ramos,valeria.ramos@example.com,AR,Córdoba,Corporate,2024-07-15,True
+77,CUST-00077,Jorge Ortega,jorge.ortega@example.com,ES,Málaga,Corporate,2024-05-26,True
+78,CUST-00078,Mateo Molina,mateo.molina2@example.com,CL,Antofagasta,Home Office,2026-06-19,True
+79,CUST-00079,Julia Iglesias,julia.iglesias@example.com,ES,Madrid,Home Office,2024-08-18,True
+80,CUST-00080,Jorge Torres,jorge.torres@example.com,CL,Valparaíso,Consumer,2023-06-11,False
+81,CUST-00081,Jorge Navarro,jorge.navarro@example.com,MX,Monterrey,Home Office,2025-12-04,True
+82,CUST-00082,Julia Domínguez,julia.dominguez@example.com,ES,Sevilla,Corporate,2026-02-12,True
+83,CUST-00083,Carmen Fernández,carmen.fernandez@example.com,MX,Monterrey,Corporate,2025-07-17,True
+84,CUST-00084,Javier García,javier.garcia2@example.com,ES,Madrid,Corporate,2025-03-02,True
+85,CUST-00085,Nadia Suárez,nadia.suarez@example.com,ES,Málaga,Corporate,2023-08-24,True
+86,CUST-00086,Gonzalo Molina,gonzalo.molina@example.com,ES,Bilbao,Consumer,2023-07-16,True
+87,CUST-00087,Carmen Gil,carmen.gil@example.com,ES,Zaragoza,Consumer,2023-09-18,True
+88,CUST-00088,Camila Rubio,camila.rubio@example.com,ES,Sevilla,Consumer,2025-07-09,True
+89,CUST-00089,Teresa Ortega,teresa.ortega@example.com,AR,Rosario,Corporate,2024-11-03,True
+90,CUST-00090,Teresa Suárez,teresa.suarez@example.com,ES,Valencia,Consumer,2024-06-11,False
+91,CUST-00091,Lucía Ortega,lucia.ortega@example.com,ES,Zaragoza,Consumer,2023-07-03,True
+92,CUST-00092,Laura López,laura.lopez@example.com,AR,Buenos Aires,Consumer,2023-12-04,True
+93,CUST-00093,Martín Fernández,martin.fernandez@example.com,MX,Monterrey,Consumer,2024-01-10,True
+94,CUST-00094,Cristina Ramírez,cristina.ramirez@example.com,AR,Mendoza,Consumer,2024-09-30,True
+95,CUST-00095,Pablo Castro,pablo.castro@example.com,MX,Monterrey,Consumer,2026-08-24,True
+96,CUST-00096,Sergio Vázquez,sergio.vazquez@example.com,AR,Rosario,Consumer,2023-07-07,True
+97,CUST-00097,Bruno Ruiz,bruno.ruiz@example.com,CO,Barranquilla,Consumer,2025-01-21,True
+98,CUST-00098,Marta Molina,marta.molina@example.com,AR,Mendoza,Consumer,2025-02-17,True
+99,CUST-00099,Ana Ortega,ana.ortega@example.com,CO,Medellín,Consumer,2023-06-07,True
+100,CUST-00100,Noa Morales,noa.morales@example.com,AR,Rosario,Home Office,2025-04-20,True
+101,CUST-00101,Bruno Sánchez,bruno.sanchez@example.com,AR,Buenos Aires,Consumer,2024-07-29,True
+102,CUST-00102,Javier Martínez,javier.martinez@example.com,MX,Querétaro,Consumer,2024-02-14,True
+103,CUST-00103,Camila Sánchez,camila.sanchez@example.com,MX,Querétaro,Consumer,2024-03-31,True
+104,CUST-00104,Óscar Ramos,oscar.ramos@example.com,MX,Querétaro,Consumer,2024-01-29,True
+105,CUST-00105,Martín Romero,martin.romero@example.com,MX,Guadalajara,Corporate,2024-07-18,True
+106,CUST-00106,Bruno Ortega,bruno.ortega@example.com,ES,Zaragoza,Consumer,2023-12-21,True
+107,CUST-00107,Sara Moreno,sara.moreno@example.com,AR,Buenos Aires,Corporate,2026-07-21,True
+108,CUST-00108,Diego Torres,diego.torres@example.com,CO,Cartagena,Consumer,2025-01-08,True
+109,CUST-00109,Laura Fernández,laura.fernandez@example.com,MX,Ciudad de México,Consumer,2023-12-25,True
+110,CUST-00110,Sofía Rubio,sofia.rubio@example.com,AR,Rosario,Corporate,2024-07-21,True
+111,CUST-00111,Carmen Suárez,carmen.suarez@example.com,AR,Mendoza,Consumer,2026-10-26,True
+112,CUST-00112,Carlos Ramírez,carlos.ramirez@example.com,MX,Ciudad de México,Consumer,2025-07-04,True
+113,CUST-00113,Noa Muñoz,noa.munoz@example.com,AR,Buenos Aires,Corporate,2023-09-26,True
+114,CUST-00114,Noa Suárez,noa.suarez@example.com,AR,Rosario,Consumer,2023-07-19,True
+115,CUST-00115,Cristina Ramos,cristina.ramos@example.com,ES,Bilbao,Corporate,2024-02-29,False
+116,CUST-00116,Teresa Serrano,teresa.serrano@example.com,ES,Madrid,Consumer,2023-11-24,True
+117,CUST-00117,Ana Martínez,ana.martinez@example.com,PE,Lima,Consumer,2023-12-28,True
+118,CUST-00118,Raúl Ramírez,raul.ramirez@example.com,CO,Medellín,Consumer,2023-08-16,True
+119,CUST-00119,Marta Suárez,marta.suarez2@example.com,CO,Bogotá,Corporate,2023-11-07,True
+120,CUST-00120,Gonzalo Moreno,gonzalo.moreno@example.com,AR,Rosario,Corporate,2025-08-15,True
+121,CUST-00121,Marta Marín,marta.marin@example.com,PE,Cusco,Consumer,2023-06-04,True
+122,CUST-00122,Álvaro Alonso,alvaro.alonso2@example.com,CO,Bogotá,Home Office,2023-08-26,True
+123,CUST-00123,Jorge López,jorge.lopez@example.com,ES,Bilbao,Consumer,2023-08-05,True
+124,CUST-00124,Óscar Iglesias,oscar.iglesias@example.com,CO,Barranquilla,Consumer,2024-11-21,True
+125,CUST-00125,Teresa Gil,teresa.gil@example.com,ES,Barcelona,Consumer,2024-09-19,True
+126,CUST-00126,Ana Ortiz,ana.ortiz@example.com,AR,La Plata,Consumer,2025-03-30,True
+127,CUST-00127,Camila Romero,camila.romero@example.com,AR,Rosario,Corporate,2023-09-07,True
+128,CUST-00128,Rubén Medina,ruben.medina@example.com,ES,Zaragoza,Consumer,2023-06-01,True
+129,CUST-00129,Diego Vázquez,diego.vazquez@example.com,ES,Valencia,Consumer,2025-07-06,True
+130,CUST-00130,Javier Castro,javier.castro@example.com,ES,Bilbao,Consumer,2023-10-15,True
+131,CUST-00131,Bruno Ramírez,bruno.ramirez@example.com,MX,Querétaro,Consumer,2023-07-17,True
+132,CUST-00132,Julia Ortiz,julia.ortiz@example.com,ES,Madrid,Consumer,2024-09-04,False
+133,CUST-00133,Bruno Ruiz,bruno.ruiz2@example.com,ES,Málaga,Home Office,2024-02-17,True
+134,CUST-00134,Irene Delgado,irene.delgado@example.com,ES,Bilbao,Consumer,2026-04-14,True
+135,CUST-00135,Óscar Gutiérrez,oscar.gutierrez@example.com,MX,Guadalajara,Consumer,2024-03-19,False
+136,CUST-00136,Julia Medina,julia.medina@example.com,ES,Madrid,Consumer,2023-09-10,True
+137,CUST-00137,Irene Ruiz,irene.ruiz@example.com,MX,Querétaro,Consumer,2023-11-17,True
+138,CUST-00138,Teresa Sanz,teresa.sanz2@example.com,AR,Mendoza,Corporate,2024-11-15,True
+139,CUST-00139,Daniel Pérez,daniel.perez@example.com,MX,Monterrey,Consumer,2024-07-25,False
+140,CUST-00140,Diego Medina,diego.medina@example.com,ES,Sevilla,Consumer,2026-06-11,True
+141,CUST-00141,Laura Sánchez,laura.sanchez@example.com,CO,Cali,Consumer,2023-11-20,True
+142,CUST-00142,Lucía Ortiz,lucia.ortiz@example.com,ES,Sevilla,Home Office,2023-09-04,True
+143,CUST-00143,Sergio Fernández,sergio.fernandez@example.com,PE,Trujillo,Consumer,2023-08-11,True
+144,CUST-00144,Iván Muñoz,ivan.munoz@example.com,MX,Querétaro,Consumer,2025-01-12,True
+145,CUST-00145,Iván Medina,ivan.medina@example.com,MX,Ciudad de México,Consumer,2023-10-09,True
+146,CUST-00146,Nadia García,nadia.garcia@example.com,CO,Medellín,Consumer,2023-07-26,True
+147,CUST-00147,Sara Marín,sara.marin@example.com,MX,Querétaro,Consumer,2023-11-22,True
+148,CUST-00148,Jorge Fernández,jorge.fernandez@example.com,ES,Madrid,Home Office,2024-01-05,True
+149,CUST-00149,Bruno Morales,bruno.morales@example.com,CO,Medellín,Consumer,2024-10-04,True
+150,CUST-00150,Julia López,julia.lopez@example.com,ES,Sevilla,Home Office,2024-05-27,True
+151,CUST-00151,Paula Ramos,paula.ramos@example.com,ES,Bilbao,Corporate,2023-08-20,True
+152,CUST-00152,Valeria Muñoz,valeria.munoz@example.com,CO,Cali,Consumer,2023-07-01,True
+153,CUST-00153,Marta Ortiz,marta.ortiz2@example.com,AR,Córdoba,Consumer,2023-10-25,True
+154,CUST-00154,Álvaro Gómez,alvaro.gomez@example.com,PE,Trujillo,Home Office,2023-08-04,True
+155,CUST-00155,Raúl Martínez,raul.martinez@example.com,CL,Valparaíso,Corporate,2023-11-29,True
+156,CUST-00156,Marina Martínez,marina.martinez@example.com,MX,Puebla,Consumer,2025-09-29,True
+157,CUST-00157,Mateo Castro,mateo.castro@example.com,MX,Ciudad de México,Consumer,2024-10-25,False
+158,CUST-00158,Marta Pérez,marta.perez@example.com,CO,Barranquilla,Consumer,2023-09-26,True
+159,CUST-00159,Sara Marín,sara.marin2@example.com,ES,Sevilla,Consumer,2023-09-30,True
+160,CUST-00160,Hugo Marín,hugo.marin@example.com,MX,Ciudad de México,Home Office,2023-08-23,False
+161,CUST-00161,Elena Álvarez,elena.alvarez@example.com,ES,Madrid,Consumer,2023-10-21,True
+162,CUST-00162,Alba López,alba.lopez@example.com,CL,Valparaíso,Consumer,2023-10-28,True
+163,CUST-00163,Mateo Serrano,mateo.serrano@example.com,ES,Zaragoza,Home Office,2023-12-27,True
+164,CUST-00164,Mateo Sanz,mateo.sanz@example.com,ES,Bilbao,Home Office,2023-06-01,True
+165,CUST-00165,Pablo Gil,pablo.gil@example.com,CO,Bogotá,Home Office,2023-11-01,True
+166,CUST-00166,Andrés Serrano,andres.serrano@example.com,MX,Monterrey,Corporate,2023-08-04,False
+167,CUST-00167,Irene Sánchez,irene.sanchez@example.com,CL,Santiago,Consumer,2024-02-27,True
+168,CUST-00168,Rubén Sanz,ruben.sanz@example.com,ES,Madrid,Consumer,2023-08-24,True
+169,CUST-00169,Álvaro Domínguez,alvaro.dominguez@example.com,MX,Querétaro,Consumer,2023-11-18,True
+170,CUST-00170,Iván Gil,ivan.gil2@example.com,CL,Valparaíso,Corporate,2023-07-20,True
+171,CUST-00171,Andrés Morales,andres.morales2@example.com,MX,Guadalajara,Consumer,2023-12-21,True
+172,CUST-00172,Valeria Álvarez,valeria.alvarez@example.com,ES,Bilbao,Home Office,2024-04-28,True
+173,CUST-00173,Diego Alonso,diego.alonso@example.com,CO,Cartagena,Consumer,2023-08-08,True
+174,CUST-00174,Sara Marín,sara.marin3@example.com,ES,Zaragoza,Consumer,2023-06-17,True
+175,CUST-00175,Marta Iglesias,marta.iglesias@example.com,ES,Bilbao,Consumer,2024-07-06,True
+176,CUST-00176,Jorge Vázquez,jorge.vazquez@example.com,PE,Arequipa,Consumer,2023-10-25,True
+177,CUST-00177,Laura Alonso,laura.alonso@example.com,ES,Málaga,Corporate,2026-01-28,True
+178,CUST-00178,Alba Gutiérrez,alba.gutierrez@example.com,ES,Málaga,Consumer,2024-11-27,True
+179,CUST-00179,Carlos Serrano,carlos.serrano@example.com,MX,Puebla,Consumer,2024-07-08,True
+180,CUST-00180,Teresa Gil,teresa.gil2@example.com,ES,Málaga,Corporate,2025-10-14,True
+181,CUST-00181,Ana Ramos,ana.ramos@example.com,PE,Lima,Consumer,2023-08-28,True
+182,CUST-00182,Julia Díaz,julia.diaz@example.com,CO,Barranquilla,Consumer,2023-11-03,False
+183,CUST-00183,Pablo Moreno,pablo.moreno@example.com,PE,Cusco,Consumer,2023-11-14,True
+184,CUST-00184,Lucía Ruiz,lucia.ruiz@example.com,CO,Cali,Corporate,2024-01-09,True
+185,CUST-00185,Adrián Vázquez,adrian.vazquez@example.com,ES,Zaragoza,Consumer,2025-06-10,True
+186,CUST-00186,Bruno Romero,bruno.romero@example.com,ES,Zaragoza,Consumer,2023-12-06,True
+187,CUST-00187,Sara López,sara.lopez@example.com,ES,Barcelona,Consumer,2023-08-24,True
+188,CUST-00188,Carlos Marín,carlos.marin@example.com,MX,Monterrey,Consumer,2023-07-13,True
+189,CUST-00189,Raúl Moreno,raul.moreno@example.com,ES,Madrid,Corporate,2024-01-24,True
+190,CUST-00190,Rubén Navarro,ruben.navarro@example.com,MX,Puebla,Consumer,2023-08-17,True
+191,CUST-00191,Rubén Molina,ruben.molina@example.com,MX,Puebla,Consumer,2023-07-28,True
+192,CUST-00192,Teresa Ramos,teresa.ramos@example.com,CO,Barranquilla,Consumer,2023-09-24,True
+193,CUST-00193,Valeria Martínez,valeria.martinez@example.com,MX,Guadalajara,Corporate,2023-10-07,True
+194,CUST-00194,Sergio Vázquez,sergio.vazquez2@example.com,ES,Sevilla,Corporate,2023-09-29,True
+195,CUST-00195,Julia Díaz,julia.diaz2@example.com,ES,Madrid,Home Office,2023-11-22,True
+196,CUST-00196,Marta Gutiérrez,marta.gutierrez@example.com,MX,Querétaro,Consumer,2024-12-21,True
+197,CUST-00197,Bruno Sánchez,bruno.sanchez2@example.com,MX,Monterrey,Consumer,2023-11-10,True
+198,CUST-00198,Carlos Medina,carlos.medina@example.com,ES,Valencia,Consumer,2026-07-09,True
+199,CUST-00199,Andrés Marín,andres.marin@example.com,AR,Rosario,Consumer,2023-08-01,True
+200,CUST-00200,Miguel Suárez,miguel.suarez@example.com,MX,Guadalajara,Consumer,2024-06-06,True
+201,CUST-00201,Marina Alonso,marina.alonso@example.com,ES,Zaragoza,Consumer,2023-06-17,True
+202,CUST-00202,Alba Moreno,alba.moreno@example.com,AR,La Plata,Consumer,2026-07-04,True
+203,CUST-00203,Ana Torres,ana.torres@example.com,ES,Zaragoza,Consumer,2024-05-14,True
+204,CUST-00204,Marina Díaz,marina.diaz@example.com,ES,Sevilla,Home Office,2023-07-14,True
+205,CUST-00205,Jorge Fernández,jorge.fernandez2@example.com,MX,Guadalajara,Home Office,2024-06-04,False
+206,CUST-00206,Cristina Moreno,cristina.moreno@example.com,ES,Sevilla,Consumer,2025-08-28,True
+207,CUST-00207,Marina Alonso,marina.alonso2@example.com,AR,Buenos Aires,Home Office,2023-09-29,True
+208,CUST-00208,Elena Molina,elena.molina@example.com,ES,Barcelona,Corporate,2025-05-17,True
+209,CUST-00209,Bruno Sánchez,bruno.sanchez3@example.com,MX,Querétaro,Corporate,2024-10-17,True
+210,CUST-00210,Raúl Molina,raul.molina@example.com,ES,Zaragoza,Home Office,2023-11-24,True
+211,CUST-00211,Gonzalo Martínez,gonzalo.martinez@example.com,ES,Madrid,Home Office,2023-11-15,True
+212,CUST-00212,Noa Romero,noa.romero@example.com,AR,Córdoba,Consumer,2023-09-18,True
+213,CUST-00213,Pablo Álvarez,pablo.alvarez@example.com,MX,Guadalajara,Home Office,2024-03-21,True
+214,CUST-00214,Paula Marín,paula.marin@example.com,ES,Valencia,Consumer,2025-05-14,True
+215,CUST-00215,Miguel Navarro,miguel.navarro@example.com,AR,Buenos Aires,Consumer,2023-08-12,True
+216,CUST-00216,Clara Marín,clara.marin@example.com,CO,Cali,Consumer,2026-08-30,True
+217,CUST-00217,Clara Ramos,clara.ramos@example.com,ES,Madrid,Consumer,2023-11-20,True
+218,CUST-00218,Sara Gil,sara.gil@example.com,ES,Sevilla,Consumer,2024-03-26,True
+219,CUST-00219,Cristina Gutiérrez,cristina.gutierrez@example.com,PE,Trujillo,Home Office,2024-04-30,True
+220,CUST-00220,Marta Romero,marta.romero@example.com,ES,Zaragoza,Corporate,2023-08-20,True
+221,CUST-00221,Laura Domínguez,laura.dominguez@example.com,ES,Valencia,Consumer,2026-08-09,True
+222,CUST-00222,Mateo Sánchez,mateo.sanchez@example.com,PE,Cusco,Consumer,2023-12-07,True
+223,CUST-00223,Ana Ortega,ana.ortega2@example.com,AR,Córdoba,Corporate,2023-10-18,True
+224,CUST-00224,Elena Sanz,elena.sanz@example.com,AR,Rosario,Consumer,2023-10-14,True
+225,CUST-00225,Clara Marín,clara.marin2@example.com,ES,Barcelona,Corporate,2023-07-06,False
+226,CUST-00226,Diego Morales,diego.morales@example.com,ES,Sevilla,Consumer,2023-12-02,True
+227,CUST-00227,Miguel Gómez,miguel.gomez@example.com,ES,Valencia,Home Office,2023-09-25,True
+228,CUST-00228,Álvaro Ortega,alvaro.ortega@example.com,ES,Madrid,Home Office,2024-04-01,True
+229,CUST-00229,Marina Romero,marina.romero@example.com,ES,Barcelona,Consumer,2023-11-05,True
+230,CUST-00230,Paula Alonso,paula.alonso@example.com,AR,Córdoba,Corporate,2023-12-09,True
+231,CUST-00231,Hugo Romero,hugo.romero@example.com,CL,Santiago,Consumer,2024-06-02,True
+232,CUST-00232,Sara Vázquez,sara.vazquez@example.com,ES,Madrid,Corporate,2025-07-20,True
+233,CUST-00233,Nadia Díaz,nadia.diaz@example.com,AR,Mendoza,Consumer,2025-10-18,True
+234,CUST-00234,Bruno Ramos,bruno.ramos@example.com,MX,Guadalajara,Consumer,2023-06-17,True
+235,CUST-00235,Mateo Ortiz,mateo.ortiz@example.com,MX,Ciudad de México,Consumer,2023-07-28,True
+236,CUST-00236,Cristina Navarro,cristina.navarro@example.com,MX,Monterrey,Home Office,2023-09-05,True
+237,CUST-00237,Iván Ortiz,ivan.ortiz@example.com,ES,Zaragoza,Corporate,2024-09-30,True
+238,CUST-00238,Noa Gutiérrez,noa.gutierrez@example.com,CO,Medellín,Consumer,2023-07-27,True
+239,CUST-00239,Ana Medina,ana.medina@example.com,CO,Barranquilla,Consumer,2023-08-07,True
+240,CUST-00240,Sergio Álvarez,sergio.alvarez@example.com,AR,La Plata,Consumer,2023-10-21,True
+241,CUST-00241,Nadia López,nadia.lopez@example.com,CL,Valparaíso,Home Office,2026-06-19,True
+242,CUST-00242,Sara Ortiz,sara.ortiz@example.com,ES,Barcelona,Consumer,2024-12-20,False
+243,CUST-00243,Marina Delgado,marina.delgado@example.com,MX,Guadalajara,Consumer,2023-09-01,True
+244,CUST-00244,Cristina Rubio,cristina.rubio@example.com,PE,Lima,Consumer,2023-07-14,True
+245,CUST-00245,Sara Iglesias,sara.iglesias@example.com,ES,Zaragoza,Corporate,2023-07-18,True
+246,CUST-00246,Julia Pérez,julia.perez@example.com,MX,Guadalajara,Consumer,2025-09-08,True
+247,CUST-00247,Sara Blanco,sara.blanco@example.com,AR,Rosario,Consumer,2026-08-21,True
+248,CUST-00248,Nadia Suárez,nadia.suarez2@example.com,ES,Zaragoza,Home Office,2026-03-10,False
+249,CUST-00249,Martín López,martin.lopez@example.com,CL,Antofagasta,Consumer,2024-01-11,True
+250,CUST-00250,Jorge Díaz,jorge.diaz@example.com,MX,Puebla,Consumer,2024-05-18,True
+251,CUST-00251,Irene Romero,irene.romero@example.com,CO,Cartagena,Consumer,2025-01-19,True
+252,CUST-00252,Nadia Romero,nadia.romero@example.com,ES,Bilbao,Consumer,2024-04-19,True
+253,CUST-00253,Sergio Fernández,sergio.fernandez2@example.com,ES,Zaragoza,Consumer,2023-12-30,True
+254,CUST-00254,Pablo Alonso,pablo.alonso@example.com,AR,Mendoza,Consumer,2024-03-04,False
+255,CUST-00255,Diego Ortega,diego.ortega@example.com,MX,Monterrey,Consumer,2023-10-15,False
+256,CUST-00256,Miguel Morales,miguel.morales@example.com,AR,Córdoba,Consumer,2023-12-31,True
+257,CUST-00257,Mateo Gil,mateo.gil@example.com,MX,Puebla,Consumer,2024-05-01,True
+258,CUST-00258,Diego Molina,diego.molina@example.com,MX,Puebla,Corporate,2025-05-05,True
+259,CUST-00259,Hugo Moreno,hugo.moreno@example.com,CO,Medellín,Consumer,2023-08-24,True
+260,CUST-00260,Lucía Marín,lucia.marin@example.com,ES,Valencia,Corporate,2023-07-09,True
+261,CUST-00261,Gonzalo Morales,gonzalo.morales@example.com,PE,Cusco,Corporate,2023-12-13,True
+262,CUST-00262,Rubén Gil,ruben.gil@example.com,ES,Sevilla,Corporate,2024-09-18,True
+263,CUST-00263,Teresa Blanco,teresa.blanco@example.com,ES,Barcelona,Consumer,2023-09-19,False
+264,CUST-00264,Lucía Muñoz,lucia.munoz@example.com,MX,Ciudad de México,Corporate,2024-06-07,True
+265,CUST-00265,Mateo Moreno,mateo.moreno@example.com,ES,Barcelona,Consumer,2023-12-21,True
+266,CUST-00266,Daniel Ramírez,daniel.ramirez@example.com,AR,Rosario,Consumer,2023-11-09,True
+267,CUST-00267,Irene Muñoz,irene.munoz@example.com,CO,Cartagena,Consumer,2025-10-25,True
+268,CUST-00268,Álvaro Ortiz,alvaro.ortiz@example.com,CL,Concepción,Consumer,2023-09-06,True
+269,CUST-00269,Nadia Ortiz,nadia.ortiz@example.com,MX,Puebla,Corporate,2023-08-09,True
+270,CUST-00270,Lucía Ramírez,lucia.ramirez@example.com,CL,Antofagasta,Consumer,2023-11-28,True
+271,CUST-00271,Iván Ramos,ivan.ramos@example.com,AR,La Plata,Corporate,2024-07-11,True
+272,CUST-00272,Miguel Ortega,miguel.ortega@example.com,MX,Puebla,Consumer,2023-12-24,True
+273,CUST-00273,Adrián Serrano,adrian.serrano@example.com,AR,Buenos Aires,Consumer,2024-07-23,True
+274,CUST-00274,Irene Ruiz,irene.ruiz2@example.com,AR,Córdoba,Consumer,2024-07-15,True
+275,CUST-00275,Alba Ramírez,alba.ramirez@example.com,ES,Sevilla,Consumer,2026-01-28,True
+276,CUST-00276,Óscar Muñoz,oscar.munoz2@example.com,AR,Córdoba,Consumer,2023-10-25,True
+277,CUST-00277,Hugo Ruiz,hugo.ruiz@example.com,ES,Valencia,Corporate,2023-09-21,True
+278,CUST-00278,Diego Marín,diego.marin@example.com,ES,Málaga,Corporate,2023-09-14,True
+279,CUST-00279,Clara Iglesias,clara.iglesias@example.com,ES,Valencia,Consumer,2024-02-25,True
+280,CUST-00280,Daniel Muñoz,daniel.munoz@example.com,ES,Sevilla,Home Office,2024-06-05,True
+281,CUST-00281,Cristina Gutiérrez,cristina.gutierrez2@example.com,PE,Lima,Consumer,2025-06-29,True
+282,CUST-00282,Jorge Gil,jorge.gil@example.com,ES,Bilbao,Corporate,2025-01-11,True
+283,CUST-00283,Diego García,diego.garcia@example.com,ES,Barcelona,Consumer,2023-11-28,True
+284,CUST-00284,Paula Díaz,paula.diaz@example.com,MX,Guadalajara,Consumer,2026-05-30,True
+285,CUST-00285,Marta Ruiz,marta.ruiz@example.com,AR,La Plata,Consumer,2023-09-19,True
+286,CUST-00286,Sergio Ruiz,sergio.ruiz@example.com,CL,Valparaíso,Consumer,2024-07-15,True
+287,CUST-00287,Sofía Muñoz,sofia.munoz@example.com,ES,Madrid,Consumer,2024-11-10,True
+288,CUST-00288,Cristina Delgado,cristina.delgado@example.com,ES,Madrid,Consumer,2024-05-28,True
+289,CUST-00289,Miguel Torres,miguel.torres@example.com,CO,Cali,Home Office,2023-06-23,True
+290,CUST-00290,Marina Álvarez,marina.alvarez@example.com,ES,Zaragoza,Corporate,2024-11-18,True
+291,CUST-00291,Gonzalo Sánchez,gonzalo.sanchez@example.com,ES,Sevilla,Corporate,2025-01-21,True
+292,CUST-00292,Noa Álvarez,noa.alvarez@example.com,CL,Antofagasta,Consumer,2023-07-21,True
+293,CUST-00293,Sergio Gutiérrez,sergio.gutierrez@example.com,PE,Arequipa,Consumer,2023-08-07,True
+294,CUST-00294,Ana Pérez,ana.perez@example.com,ES,Sevilla,Corporate,2023-09-17,True
+295,CUST-00295,Paula Domínguez,paula.dominguez@example.com,ES,Madrid,Corporate,2023-11-07,True
+296,CUST-00296,Noa Medina,noa.medina@example.com,ES,Barcelona,Corporate,2024-08-21,True
+297,CUST-00297,Pablo Sánchez,pablo.sanchez@example.com,ES,Sevilla,Consumer,2023-09-01,True
+298,CUST-00298,Adrián Serrano,adrian.serrano2@example.com,ES,Zaragoza,Consumer,2023-09-11,True
+299,CUST-00299,Martín Gil,martin.gil@example.com,PE,Trujillo,Consumer,2023-09-13,True
+300,CUST-00300,Miguel Álvarez,miguel.alvarez@example.com,AR,Rosario,Consumer,2024-02-04,True
+301,CUST-00301,Sara Romero,sara.romero@example.com,MX,Guadalajara,Home Office,2024-09-21,True
+302,CUST-00302,Marta Gómez,marta.gomez@example.com,CL,Antofagasta,Consumer,2023-09-21,True
+303,CUST-00303,Martín Díaz,martin.diaz@example.com,ES,Bilbao,Consumer,2024-01-20,True
+304,CUST-00304,Clara Muñoz,clara.munoz@example.com,ES,Málaga,Home Office,2023-07-11,True
+305,CUST-00305,Carmen López,carmen.lopez@example.com,ES,Barcelona,Corporate,2023-12-13,True
+306,CUST-00306,Óscar Ramos,oscar.ramos2@example.com,ES,Valencia,Consumer,2023-10-31,True
+307,CUST-00307,Alba Iglesias,alba.iglesias@example.com,AR,Buenos Aires,Consumer,2025-10-01,True
+308,CUST-00308,Cristina Delgado,cristina.delgado2@example.com,ES,Bilbao,Corporate,2023-10-04,True
+309,CUST-00309,Carmen Álvarez,carmen.alvarez@example.com,MX,Guadalajara,Consumer,2025-03-10,True
+310,CUST-00310,Alba Marín,alba.marin2@example.com,AR,Mendoza,Corporate,2023-10-04,True
+311,CUST-00311,Marina Molina,marina.molina@example.com,ES,Madrid,Home Office,2023-08-29,True
+312,CUST-00312,Jorge Castro,jorge.castro@example.com,ES,Sevilla,Consumer,2023-09-16,True
+313,CUST-00313,Sara Álvarez,sara.alvarez@example.com,ES,Málaga,Consumer,2023-12-16,True
+314,CUST-00314,Iván Delgado,ivan.delgado@example.com,ES,Zaragoza,Consumer,2023-10-24,True
+315,CUST-00315,Irene Torres,irene.torres@example.com,MX,Querétaro,Corporate,2023-06-20,True
+316,CUST-00316,Marina Muñoz,marina.munoz@example.com,MX,Monterrey,Consumer,2026-09-10,True
+317,CUST-00317,Iván Rubio,ivan.rubio@example.com,PE,Trujillo,Consumer,2024-10-18,True
+318,CUST-00318,Clara Romero,clara.romero@example.com,ES,Bilbao,Consumer,2025-10-31,True
+319,CUST-00319,Pablo Ortiz,pablo.ortiz@example.com,ES,Valencia,Consumer,2025-06-08,True
+320,CUST-00320,Adrián Ramos,adrian.ramos2@example.com,ES,Bilbao,Consumer,2023-09-09,True
+321,CUST-00321,Laura Molina,laura.molina@example.com,CO,Cartagena,Consumer,2023-12-07,True
+322,CUST-00322,Paula Marín,paula.marin2@example.com,AR,Córdoba,Consumer,2024-07-08,True
+323,CUST-00323,Álvaro Martínez,alvaro.martinez@example.com,ES,Zaragoza,Consumer,2024-05-20,True
+324,CUST-00324,Javier Medina,javier.medina@example.com,ES,Málaga,Consumer,2023-12-27,True
+325,CUST-00325,Adrián Navarro,adrian.navarro@example.com,ES,Madrid,Consumer,2024-12-06,True
+326,CUST-00326,Sergio García,sergio.garcia@example.com,ES,Málaga,Home Office,2025-08-24,True
+327,CUST-00327,Cristina Morales,cristina.morales2@example.com,CO,Bogotá,Consumer,2024-07-29,True
+328,CUST-00328,Adrián Pérez,adrian.perez@example.com,CL,Concepción,Consumer,2023-07-15,True
+329,CUST-00329,Daniel Medina,daniel.medina@example.com,ES,Barcelona,Consumer,2023-08-24,True
+330,CUST-00330,Rubén Moreno,ruben.moreno@example.com,ES,Zaragoza,Consumer,2023-12-10,True
+331,CUST-00331,Jorge Medina,jorge.medina@example.com,ES,Madrid,Consumer,2024-08-06,True
+332,CUST-00332,Daniel Gil,daniel.gil@example.com,ES,Barcelona,Consumer,2024-04-06,True
+333,CUST-00333,Irene Alonso,irene.alonso@example.com,CO,Barranquilla,Consumer,2023-07-30,True
+334,CUST-00334,Javier Serrano,javier.serrano@example.com,ES,Barcelona,Consumer,2023-12-06,True
+335,CUST-00335,Alba Molina,alba.molina@example.com,CO,Cartagena,Consumer,2025-03-06,True
+336,CUST-00336,Iván López,ivan.lopez@example.com,ES,Madrid,Consumer,2024-07-04,True
+337,CUST-00337,Marina Gómez,marina.gomez@example.com,MX,Puebla,Consumer,2024-03-30,True
+338,CUST-00338,Irene Martínez,irene.martinez@example.com,CL,Concepción,Consumer,2023-12-01,True
+339,CUST-00339,Carmen Blanco,carmen.blanco@example.com,ES,Valencia,Consumer,2024-09-02,True
+340,CUST-00340,Sofía Romero,sofia.romero@example.com,ES,Barcelona,Consumer,2025-10-06,True
+341,CUST-00341,Cristina Moreno,cristina.moreno2@example.com,CO,Bogotá,Consumer,2024-07-17,True
+342,CUST-00342,Martín Romero,martin.romero2@example.com,ES,Bilbao,Consumer,2024-09-07,True
+343,CUST-00343,Hugo Sanz,hugo.sanz@example.com,MX,Querétaro,Consumer,2024-12-08,True
+344,CUST-00344,Gonzalo Molina,gonzalo.molina2@example.com,AR,Rosario,Corporate,2025-02-23,True
+345,CUST-00345,Daniel Molina,daniel.molina@example.com,CO,Cali,Consumer,2023-06-17,True
+346,CUST-00346,Bruno Iglesias,bruno.iglesias@example.com,ES,Málaga,Consumer,2025-06-13,True
+347,CUST-00347,Miguel Ramos,miguel.ramos@example.com,MX,Puebla,Consumer,2024-06-22,True
+348,CUST-00348,Marta Ortega,marta.ortega@example.com,CO,Cali,Corporate,2023-12-14,True
+349,CUST-00349,Carmen Ruiz,carmen.ruiz@example.com,CO,Medellín,Corporate,2025-01-31,True
+350,CUST-00350,Elena López,elena.lopez2@example.com,AR,Buenos Aires,Consumer,2023-08-14,True
+351,CUST-00351,Marina Domínguez,marina.dominguez@example.com,MX,Guadalajara,Consumer,2023-09-10,True
+352,CUST-00352,Jorge Ramírez,jorge.ramirez@example.com,MX,Guadalajara,Consumer,2023-08-06,True
+353,CUST-00353,Laura Suárez,laura.suarez@example.com,AR,Buenos Aires,Home Office,2023-06-06,False
+354,CUST-00354,Clara Molina,clara.molina@example.com,ES,Zaragoza,Corporate,2023-10-14,False
+355,CUST-00355,Camila Navarro,camila.navarro@example.com,ES,Barcelona,Consumer,2024-06-22,True
+356,CUST-00356,Sofía Martínez,sofia.martinez@example.com,ES,Bilbao,Consumer,2023-10-29,True
+357,CUST-00357,Noa Gil,noa.gil@example.com,MX,Puebla,Home Office,2023-10-21,True
+358,CUST-00358,Carlos Vázquez,carlos.vazquez@example.com,AR,Buenos Aires,Corporate,2024-02-23,True
+359,CUST-00359,Valeria Muñoz,valeria.munoz2@example.com,ES,Valencia,Consumer,2025-07-01,True
+360,CUST-00360,Miguel Blanco,miguel.blanco@example.com,CO,Bogotá,Consumer,2023-08-23,True
+361,CUST-00361,Bruno Torres,bruno.torres@example.com,ES,Valencia,Consumer,2023-10-03,True
+362,CUST-00362,Paula Sánchez,paula.sanchez@example.com,MX,Puebla,Consumer,2025-01-23,True
+363,CUST-00363,Julia Vázquez,julia.vazquez@example.com,ES,Bilbao,Corporate,2023-10-30,False
+364,CUST-00364,Jorge Ramos,jorge.ramos@example.com,CO,Cartagena,Consumer,2025-05-12,True
+365,CUST-00365,Iván Ramos,ivan.ramos2@example.com,AR,La Plata,Consumer,2023-11-04,True
+366,CUST-00366,Marta Blanco,marta.blanco@example.com,ES,Sevilla,Home Office,2026-08-01,True
+367,CUST-00367,Elena Ortiz,elena.ortiz@example.com,AR,Rosario,Home Office,2026-07-18,True
+368,CUST-00368,Sofía Vázquez,sofia.vazquez@example.com,ES,Zaragoza,Consumer,2023-11-01,True
+369,CUST-00369,Nadia Morales,nadia.morales@example.com,PE,Lima,Consumer,2024-03-01,True
+370,CUST-00370,Laura Ramírez,laura.ramirez2@example.com,ES,Zaragoza,Corporate,2025-06-29,True
+371,CUST-00371,Teresa Ortiz,teresa.ortiz@example.com,PE,Cusco,Consumer,2023-11-15,True
+372,CUST-00372,Óscar Martínez,oscar.martinez@example.com,ES,Málaga,Consumer,2026-09-06,True
+373,CUST-00373,Bruno Ramírez,bruno.ramirez2@example.com,ES,Málaga,Home Office,2024-12-11,False
+374,CUST-00374,Camila Álvarez,camila.alvarez@example.com,MX,Querétaro,Consumer,2026-05-05,True
+375,CUST-00375,Julia Alonso,julia.alonso@example.com,AR,La Plata,Corporate,2024-12-16,True
+376,CUST-00376,Elena Moreno,elena.moreno@example.com,ES,Valencia,Consumer,2024-04-17,True
+377,CUST-00377,Sofía Fernández,sofia.fernandez@example.com,CL,Antofagasta,Consumer,2025-02-17,True
+378,CUST-00378,Gonzalo Suárez,gonzalo.suarez@example.com,MX,Guadalajara,Corporate,2023-07-27,False
+379,CUST-00379,Valeria Fernández,valeria.fernandez@example.com,ES,Barcelona,Corporate,2024-06-22,True
+380,CUST-00380,Sergio Iglesias,sergio.iglesias@example.com,CO,Medellín,Consumer,2023-08-04,True
+381,CUST-00381,Paula López,paula.lopez@example.com,CL,Antofagasta,Consumer,2024-06-10,True
+382,CUST-00382,Noa Gutiérrez,noa.gutierrez2@example.com,CL,Antofagasta,Consumer,2024-07-21,True
+383,CUST-00383,Gonzalo Marín,gonzalo.marin@example.com,AR,Mendoza,Consumer,2025-02-14,True
+384,CUST-00384,Clara Martínez,clara.martinez@example.com,AR,Buenos Aires,Consumer,2025-07-27,True
+385,CUST-00385,Marta Álvarez,marta.alvarez2@example.com,AR,Mendoza,Consumer,2023-10-17,True
+386,CUST-00386,Lucía Sánchez,lucia.sanchez@example.com,ES,Madrid,Consumer,2024-03-19,True
+387,CUST-00387,Marta Delgado,marta.delgado@example.com,MX,Guadalajara,Home Office,2023-11-15,True
+388,CUST-00388,Noa Iglesias,noa.iglesias@example.com,AR,Mendoza,Corporate,2025-08-21,True
+389,CUST-00389,Rubén Álvarez,ruben.alvarez@example.com,MX,Monterrey,Consumer,2026-01-27,True
+390,CUST-00390,Marta Gutiérrez,marta.gutierrez2@example.com,ES,Bilbao,Home Office,2023-12-05,True
+391,CUST-00391,Martín Marín,martin.marin@example.com,ES,Barcelona,Consumer,2024-04-13,True
+392,CUST-00392,Carlos Pérez,carlos.perez@example.com,PE,Arequipa,Home Office,2023-09-28,True
+393,CUST-00393,Camila Martínez,camila.martinez@example.com,MX,Guadalajara,Consumer,2026-07-07,False
+394,CUST-00394,Irene Martínez,irene.martinez2@example.com,CL,Antofagasta,Corporate,2024-06-03,True
+395,CUST-00395,Mateo Delgado,mateo.delgado@example.com,ES,Sevilla,Corporate,2023-07-06,True
+396,CUST-00396,Jorge Díaz,jorge.diaz2@example.com,ES,Bilbao,Home Office,2023-08-18,True
+397,CUST-00397,Laura García,laura.garcia@example.com,ES,Valencia,Consumer,2023-12-14,True
+398,CUST-00398,Iván Ortiz,ivan.ortiz2@example.com,ES,Valencia,Corporate,2024-03-10,True
+399,CUST-00399,Julia Romero,julia.romero@example.com,PE,Cusco,Consumer,2023-06-09,True
+400,CUST-00400,Daniel Rubio,daniel.rubio@example.com,CL,Concepción,Corporate,2023-06-07,True
+401,CUST-00401,Teresa Rubio,teresa.rubio@example.com,ES,Madrid,Home Office,2025-04-22,True
+402,CUST-00402,Sergio López,sergio.lopez@example.com,ES,Valencia,Home Office,2024-10-15,False
+403,CUST-00403,Álvaro Ortiz,alvaro.ortiz2@example.com,ES,Málaga,Consumer,2023-08-28,True
+404,CUST-00404,Javier Marín,javier.marin@example.com,ES,Bilbao,Corporate,2024-07-29,True
+405,CUST-00405,Pablo Gutiérrez,pablo.gutierrez@example.com,PE,Cusco,Consumer,2026-10-04,True
+406,CUST-00406,Teresa Romero,teresa.romero@example.com,CL,Antofagasta,Consumer,2023-10-11,True
+407,CUST-00407,Alba Navarro,alba.navarro@example.com,CO,Cartagena,Consumer,2023-11-24,True
+408,CUST-00408,Teresa Martínez,teresa.martinez@example.com,CO,Barranquilla,Consumer,2025-02-08,True
+409,CUST-00409,Irene Vázquez,irene.vazquez@example.com,MX,Guadalajara,Consumer,2025-10-14,True
+410,CUST-00410,Lucía Ruiz,lucia.ruiz2@example.com,MX,Monterrey,Corporate,2024-08-12,True
+411,CUST-00411,Irene Morales,irene.morales2@example.com,ES,Sevilla,Consumer,2024-07-16,True
+412,CUST-00412,Sergio Martínez,sergio.martinez@example.com,CL,Santiago,Consumer,2023-12-02,False
+413,CUST-00413,Álvaro Ortiz,alvaro.ortiz3@example.com,MX,Querétaro,Consumer,2023-12-31,True
+414,CUST-00414,Alba Sánchez,alba.sanchez@example.com,MX,Guadalajara,Consumer,2023-10-09,True
+415,CUST-00415,Alba Delgado,alba.delgado@example.com,AR,Córdoba,Consumer,2024-08-08,True
+416,CUST-00416,Javier Medina,javier.medina2@example.com,ES,Bilbao,Corporate,2024-02-04,True
+417,CUST-00417,Raúl Álvarez,raul.alvarez@example.com,CO,Bogotá,Consumer,2023-06-21,True
+418,CUST-00418,Jorge Torres,jorge.torres2@example.com,CO,Bogotá,Corporate,2024-12-23,True
+419,CUST-00419,Diego Blanco,diego.blanco@example.com,CO,Cali,Consumer,2023-09-14,True
+420,CUST-00420,Mateo Gil,mateo.gil2@example.com,ES,Barcelona,Corporate,2024-12-21,False
+421,CUST-00421,Ana García,ana.garcia2@example.com,AR,Córdoba,Consumer,2023-09-04,True
+422,CUST-00422,Javier Blanco,javier.blanco@example.com,ES,Valencia,Consumer,2025-06-17,True
+423,CUST-00423,Álvaro Fernández,alvaro.fernandez@example.com,CO,Cali,Consumer,2024-01-23,True
+424,CUST-00424,Rubén Ruiz,ruben.ruiz@example.com,ES,Barcelona,Home Office,2026-05-14,True
+425,CUST-00425,Camila Ramos,camila.ramos@example.com,CO,Bogotá,Corporate,2023-06-15,True
+426,CUST-00426,Julia Díaz,julia.diaz3@example.com,CO,Medellín,Corporate,2024-11-05,True
+427,CUST-00427,Cristina Medina,cristina.medina@example.com,ES,Málaga,Home Office,2023-09-13,True
+428,CUST-00428,Lucía Ortiz,lucia.ortiz2@example.com,AR,Córdoba,Corporate,2025-04-20,True
+429,CUST-00429,Sara García,sara.garcia@example.com,MX,Ciudad de México,Consumer,2023-12-06,True
+430,CUST-00430,Daniel Álvarez,daniel.alvarez@example.com,ES,Bilbao,Consumer,2026-03-20,True
+431,CUST-00431,Rubén García,ruben.garcia@example.com,MX,Querétaro,Consumer,2023-11-09,True
+432,CUST-00432,Valeria Romero,valeria.romero@example.com,ES,Málaga,Consumer,2025-05-26,True
+433,CUST-00433,Gonzalo Morales,gonzalo.morales2@example.com,ES,Málaga,Consumer,2023-10-18,True
+434,CUST-00434,Sergio Pérez,sergio.perez@example.com,ES,Madrid,Consumer,2025-01-05,True
+435,CUST-00435,Gonzalo Alonso,gonzalo.alonso@example.com,ES,Zaragoza,Corporate,2024-06-29,True
+436,CUST-00436,Mateo Medina,mateo.medina@example.com,CL,Concepción,Corporate,2023-12-21,True
+437,CUST-00437,Laura Rubio,laura.rubio@example.com,ES,Valencia,Consumer,2024-03-14,True
+438,CUST-00438,Jorge Ruiz,jorge.ruiz@example.com,ES,Madrid,Consumer,2025-09-02,True
+439,CUST-00439,Raúl Vázquez,raul.vazquez@example.com,ES,Valencia,Consumer,2023-10-22,True
+440,CUST-00440,Paula Ruiz,paula.ruiz@example.com,CO,Cartagena,Corporate,2024-02-02,True
+441,CUST-00441,Valeria Romero,valeria.romero2@example.com,ES,Sevilla,Consumer,2025-03-27,True
+442,CUST-00442,Valeria Álvarez,valeria.alvarez2@example.com,ES,Málaga,Consumer,2023-08-27,False
+443,CUST-00443,Óscar Gil,oscar.gil@example.com,MX,Querétaro,Home Office,2023-08-15,True
+444,CUST-00444,Miguel Gil,miguel.gil@example.com,ES,Zaragoza,Consumer,2023-09-09,True
+445,CUST-00445,Sara Marín,sara.marin4@example.com,CO,Cartagena,Consumer,2023-07-09,True
+446,CUST-00446,Marta Pérez,marta.perez2@example.com,MX,Querétaro,Corporate,2023-11-10,True
+447,CUST-00447,Laura Romero,laura.romero@example.com,ES,Valencia,Consumer,2025-06-19,True
+448,CUST-00448,Clara Fernández,clara.fernandez@example.com,MX,Ciudad de México,Consumer,2023-09-23,True
+449,CUST-00449,Valeria García,valeria.garcia@example.com,AR,Mendoza,Consumer,2026-05-03,True
+450,CUST-00450,Hugo Medina,hugo.medina@example.com,ES,Málaga,Consumer,2023-11-27,True
+451,CUST-00451,Nadia Sánchez,nadia.sanchez@example.com,ES,Madrid,Consumer,2023-11-20,True
+452,CUST-00452,Raúl Moreno,raul.moreno2@example.com,ES,Madrid,Consumer,2023-09-28,True
+453,CUST-00453,Marina Domínguez,marina.dominguez2@example.com,AR,Buenos Aires,Consumer,2026-09-18,True
+454,CUST-00454,Noa Molina,noa.molina@example.com,MX,Guadalajara,Consumer,2023-09-24,True
+455,CUST-00455,Julia Ramos,julia.ramos@example.com,ES,Bilbao,Corporate,2025-07-07,True
+456,CUST-00456,Camila Ortiz,camila.ortiz@example.com,ES,Bilbao,Consumer,2023-12-20,True
+457,CUST-00457,Elena Sanz,elena.sanz2@example.com,AR,Rosario,Consumer,2024-04-29,True
+458,CUST-00458,Gonzalo Medina,gonzalo.medina@example.com,MX,Puebla,Home Office,2023-09-26,True
+459,CUST-00459,Mateo Torres,mateo.torres@example.com,PE,Lima,Consumer,2025-09-04,True
+460,CUST-00460,Cristina Alonso,cristina.alonso@example.com,PE,Cusco,Consumer,2024-10-20,True
+461,CUST-00461,Valeria Sanz,valeria.sanz@example.com,ES,Barcelona,Corporate,2025-09-03,True
+462,CUST-00462,Gonzalo Navarro,gonzalo.navarro@example.com,ES,Zaragoza,Consumer,2024-06-08,True
+463,CUST-00463,Hugo Morales,hugo.morales@example.com,ES,Zaragoza,Consumer,2026-02-18,True
+464,CUST-00464,Raúl Rubio,raul.rubio@example.com,MX,Guadalajara,Consumer,2023-10-03,True
+465,CUST-00465,Marina Sanz,marina.sanz@example.com,AR,Córdoba,Home Office,2023-07-17,True
+466,CUST-00466,Óscar Gutiérrez,oscar.gutierrez2@example.com,MX,Querétaro,Consumer,2023-07-24,True
+467,CUST-00467,Irene Sanz,irene.sanz@example.com,CL,Antofagasta,Consumer,2025-11-05,True
+468,CUST-00468,Martín Ortega,martin.ortega@example.com,CO,Medellín,Corporate,2023-12-06,True
+469,CUST-00469,Julia Navarro,julia.navarro@example.com,MX,Querétaro,Consumer,2024-07-08,True
+470,CUST-00470,Adrián Marín,adrian.marin@example.com,ES,Málaga,Consumer,2023-10-19,True
+471,CUST-00471,Paula Moreno,paula.moreno@example.com,ES,Zaragoza,Consumer,2023-08-03,True
+472,CUST-00472,Bruno Álvarez,bruno.alvarez@example.com,CL,Antofagasta,Consumer,2026-10-24,True
+473,CUST-00473,Cristina Moreno,cristina.moreno3@example.com,ES,Sevilla,Consumer,2025-10-15,True
+474,CUST-00474,Paula Sánchez,paula.sanchez2@example.com,AR,Buenos Aires,Consumer,2025-02-08,False
+475,CUST-00475,Álvaro Ramos,alvaro.ramos@example.com,ES,Bilbao,Consumer,2023-10-30,True
+476,CUST-00476,Óscar Molina,oscar.molina@example.com,CO,Medellín,Corporate,2023-11-29,True
+477,CUST-00477,Gonzalo Ramírez,gonzalo.ramirez@example.com,AR,Rosario,Home Office,2025-09-06,True
+478,CUST-00478,Jorge Fernández,jorge.fernandez3@example.com,MX,Ciudad de México,Consumer,2026-03-26,True
+479,CUST-00479,Laura Iglesias,laura.iglesias@example.com,CO,Cali,Consumer,2023-07-08,True
+480,CUST-00480,Paula Navarro,paula.navarro@example.com,MX,Puebla,Corporate,2023-07-31,True
+481,CUST-00481,Diego Ramos,diego.ramos@example.com,CL,Santiago,Consumer,2025-01-10,True
+482,CUST-00482,Noa García,noa.garcia@example.com,ES,Bilbao,Home Office,2025-03-03,True
+483,CUST-00483,Nadia Delgado,nadia.delgado2@example.com,ES,Málaga,Corporate,2025-04-24,True
+484,CUST-00484,Valeria Moreno,valeria.moreno@example.com,ES,Valencia,Consumer,2024-11-21,True
+485,CUST-00485,Pablo Ortega,pablo.ortega@example.com,CO,Cartagena,Corporate,2026-08-21,True
+486,CUST-00486,Rubén Álvarez,ruben.alvarez2@example.com,ES,Barcelona,Consumer,2023-12-06,True
+487,CUST-00487,Sofía Alonso,sofia.alonso@example.com,ES,Málaga,Consumer,2026-02-09,True
+488,CUST-00488,Paula López,paula.lopez2@example.com,MX,Querétaro,Consumer,2026-08-06,True
+489,CUST-00489,Gonzalo Rubio,gonzalo.rubio@example.com,ES,Barcelona,Consumer,2024-02-03,True
+490,CUST-00490,Gonzalo Ruiz,gonzalo.ruiz@example.com,AR,Mendoza,Consumer,2023-10-24,True
+491,CUST-00491,Raúl Ramírez,raul.ramirez2@example.com,MX,Guadalajara,Home Office,2023-12-24,True
+492,CUST-00492,Óscar Ramos,oscar.ramos3@example.com,CO,Cartagena,Consumer,2024-02-21,True
+493,CUST-00493,Irene Vázquez,irene.vazquez2@example.com,ES,Valencia,Consumer,2024-08-08,True
+494,CUST-00494,Sara Marín,sara.marin5@example.com,ES,Madrid,Consumer,2025-02-18,True
+495,CUST-00495,Adrián Suárez,adrian.suarez@example.com,ES,Zaragoza,Consumer,2023-11-30,True
+496,CUST-00496,Cristina Torres,cristina.torres@example.com,MX,Guadalajara,Consumer,2023-09-22,True
+497,CUST-00497,Daniel Gutiérrez,daniel.gutierrez@example.com,PE,Cusco,Consumer,2026-09-28,True
+498,CUST-00498,Gonzalo Ortiz,gonzalo.ortiz2@example.com,CO,Cali,Corporate,2026-07-13,True
+499,CUST-00499,Camila Gutiérrez,camila.gutierrez@example.com,ES,Madrid,Home Office,2024-01-15,True
+500,CUST-00500,Elena Ortiz,elena.ortiz2@example.com,PE,Lima,Consumer,2023-07-21,False
+501,CUST-00501,Carmen Ruiz,carmen.ruiz2@example.com,ES,Zaragoza,Home Office,2024-04-08,True
+502,CUST-00502,Rubén Marín,ruben.marin@example.com,CL,Antofagasta,Consumer,2023-08-09,True
+503,CUST-00503,Cristina Molina,cristina.molina2@example.com,ES,Málaga,Consumer,2025-06-22,True
+504,CUST-00504,Jorge Romero,jorge.romero@example.com,AR,Rosario,Consumer,2023-12-15,True
+505,CUST-00505,Carmen Blanco,carmen.blanco2@example.com,AR,Buenos Aires,Corporate,2024-07-17,False
+506,CUST-00506,Noa Rubio,noa.rubio@example.com,ES,Sevilla,Consumer,2024-07-14,True
+507,CUST-00507,Carmen Delgado,carmen.delgado@example.com,ES,Valencia,Consumer,2024-06-21,True
+508,CUST-00508,Bruno Rubio,bruno.rubio@example.com,ES,Valencia,Corporate,2024-09-30,True
+509,CUST-00509,Nadia Sanz,nadia.sanz@example.com,CL,Santiago,Consumer,2023-06-10,True
+510,CUST-00510,Teresa Navarro,teresa.navarro@example.com,ES,Valencia,Home Office,2026-04-21,True
+511,CUST-00511,Adrián Navarro,adrian.navarro2@example.com,AR,Buenos Aires,Consumer,2024-08-14,True
+512,CUST-00512,Rubén Díaz,ruben.diaz@example.com,ES,Barcelona,Corporate,2023-12-04,True
+513,CUST-00513,Pablo Rubio,pablo.rubio@example.com,ES,Barcelona,Corporate,2023-06-02,True
+514,CUST-00514,Laura Medina,laura.medina@example.com,CO,Bogotá,Consumer,2023-06-08,True
+515,CUST-00515,Noa Torres,noa.torres@example.com,ES,Barcelona,Consumer,2024-04-30,True
+516,CUST-00516,Sofía Navarro,sofia.navarro@example.com,ES,Bilbao,Consumer,2023-10-14,True
+517,CUST-00517,Clara Ramos,clara.ramos2@example.com,CL,Concepción,Consumer,2024-07-13,True
+518,CUST-00518,Ana Medina,ana.medina2@example.com,CO,Cartagena,Consumer,2026-10-19,True
+519,CUST-00519,Miguel Álvarez,miguel.alvarez2@example.com,CO,Barranquilla,Corporate,2024-01-21,True
+520,CUST-00520,Gonzalo Ortega,gonzalo.ortega@example.com,ES,Zaragoza,Home Office,2025-09-15,True
+521,CUST-00521,Carmen Fernández,carmen.fernandez2@example.com,MX,Guadalajara,Home Office,2023-09-05,True
+522,CUST-00522,Adrián Blanco,adrian.blanco@example.com,ES,Málaga,Consumer,2025-08-13,True
+523,CUST-00523,Julia Gómez,julia.gomez@example.com,MX,Ciudad de México,Consumer,2023-08-12,True
+524,CUST-00524,Álvaro Romero,alvaro.romero@example.com,MX,Puebla,Consumer,2025-01-10,True
+525,CUST-00525,Raúl Ruiz,raul.ruiz@example.com,ES,Barcelona,Consumer,2023-10-17,True
+526,CUST-00526,Marina Vázquez,marina.vazquez@example.com,ES,Barcelona,Consumer,2023-12-14,True
+527,CUST-00527,Javier Sánchez,javier.sanchez@example.com,ES,Valencia,Consumer,2025-08-22,True
+528,CUST-00528,Cristina Muñoz,cristina.munoz@example.com,ES,Bilbao,Corporate,2023-07-26,True
+529,CUST-00529,Sofía Moreno,sofia.moreno@example.com,CO,Bogotá,Consumer,2023-11-30,True
+530,CUST-00530,Marta Blanco,marta.blanco2@example.com,CL,Valparaíso,Consumer,2023-06-20,True
+531,CUST-00531,Martín Ortega,martin.ortega2@example.com,ES,Bilbao,Consumer,2023-09-11,True
+532,CUST-00532,Álvaro Iglesias,alvaro.iglesias@example.com,ES,Valencia,Corporate,2023-12-12,True
+533,CUST-00533,Laura Domínguez,laura.dominguez2@example.com,ES,Madrid,Consumer,2023-08-23,True
+534,CUST-00534,Valeria Gil,valeria.gil@example.com,AR,Rosario,Home Office,2023-11-23,True
+535,CUST-00535,Gonzalo Pérez,gonzalo.perez@example.com,PE,Arequipa,Consumer,2026-10-28,True
+536,CUST-00536,Paula Ramírez,paula.ramirez@example.com,CL,Concepción,Consumer,2024-05-09,True
+537,CUST-00537,Raúl Gutiérrez,raul.gutierrez@example.com,ES,Bilbao,Consumer,2023-12-17,True
+538,CUST-00538,Miguel Serrano,miguel.serrano@example.com,AR,La Plata,Corporate,2026-10-14,True
+539,CUST-00539,Gonzalo Gutiérrez,gonzalo.gutierrez@example.com,MX,Monterrey,Consumer,2024-12-09,True
+540,CUST-00540,Adrián Ortiz,adrian.ortiz@example.com,AR,Buenos Aires,Consumer,2025-11-01,True
+541,CUST-00541,Diego Sánchez,diego.sanchez@example.com,ES,Málaga,Consumer,2024-05-18,True
+542,CUST-00542,Julia Vázquez,julia.vazquez2@example.com,ES,Madrid,Consumer,2023-10-15,True
+543,CUST-00543,Teresa Domínguez,teresa.dominguez@example.com,AR,Buenos Aires,Consumer,2023-12-16,True
+544,CUST-00544,Miguel García,miguel.garcia2@example.com,MX,Guadalajara,Consumer,2023-08-19,True
+545,CUST-00545,Sofía Romero,sofia.romero2@example.com,CO,Cali,Consumer,2023-10-17,True
+546,CUST-00546,Marina Ortiz,marina.ortiz@example.com,CL,Antofagasta,Consumer,2023-10-31,True
+547,CUST-00547,Lucía Muñoz,lucia.munoz2@example.com,MX,Monterrey,Home Office,2023-11-01,True
+548,CUST-00548,Laura López,laura.lopez2@example.com,ES,Bilbao,Consumer,2023-12-23,True
+549,CUST-00549,Carmen Romero,carmen.romero@example.com,MX,Querétaro,Corporate,2024-01-21,True
+550,CUST-00550,Bruno Sánchez,bruno.sanchez4@example.com,AR,Rosario,Consumer,2024-02-19,True
+551,CUST-00551,Clara Rubio,clara.rubio@example.com,PE,Arequipa,Consumer,2024-05-07,True
+552,CUST-00552,Julia Navarro,julia.navarro2@example.com,ES,Bilbao,Consumer,2024-02-09,True
+553,CUST-00553,Elena Delgado,elena.delgado@example.com,MX,Ciudad de México,Corporate,2023-06-04,True
+554,CUST-00554,Andrés Martínez,andres.martinez@example.com,MX,Guadalajara,Consumer,2025-05-12,True
+555,CUST-00555,Valeria Marín,valeria.marin@example.com,AR,Rosario,Corporate,2024-03-17,True
+556,CUST-00556,Elena Ramos,elena.ramos@example.com,AR,Rosario,Consumer,2024-10-17,True
+557,CUST-00557,Clara Castro,clara.castro@example.com,CO,Barranquilla,Consumer,2023-07-08,True
+558,CUST-00558,Marta García,marta.garcia@example.com,CL,Valparaíso,Consumer,2024-01-01,True
+559,CUST-00559,Teresa Castro,teresa.castro@example.com,AR,Córdoba,Corporate,2023-06-06,True
+560,CUST-00560,Óscar Sánchez,oscar.sanchez@example.com,PE,Trujillo,Consumer,2026-07-11,True
+561,CUST-00561,Nadia Delgado,nadia.delgado3@example.com,CO,Cartagena,Home Office,2024-02-19,True
+562,CUST-00562,Javier Muñoz,javier.munoz@example.com,MX,Ciudad de México,Corporate,2023-06-28,True
+563,CUST-00563,Cristina Torres,cristina.torres2@example.com,AR,La Plata,Consumer,2024-02-07,True
+564,CUST-00564,Andrés Navarro,andres.navarro@example.com,ES,Barcelona,Corporate,2023-06-19,True
+565,CUST-00565,Irene López,irene.lopez@example.com,ES,Sevilla,Corporate,2023-12-31,True
+566,CUST-00566,Miguel García,miguel.garcia3@example.com,AR,Mendoza,Home Office,2023-11-18,True
+567,CUST-00567,Rubén Martínez,ruben.martinez@example.com,CL,Santiago,Consumer,2023-11-05,True
+568,CUST-00568,Alba Ramos,alba.ramos@example.com,MX,Puebla,Consumer,2023-12-02,True
+569,CUST-00569,Bruno Ortega,bruno.ortega2@example.com,ES,Bilbao,Consumer,2023-12-24,True
+570,CUST-00570,Marta Navarro,marta.navarro@example.com,CO,Medellín,Corporate,2023-12-15,False
+571,CUST-00571,Daniel Serrano,daniel.serrano@example.com,MX,Ciudad de México,Corporate,2023-11-16,True
+572,CUST-00572,Teresa Muñoz,teresa.munoz@example.com,ES,Zaragoza,Consumer,2023-09-03,True
+573,CUST-00573,Gonzalo Torres,gonzalo.torres@example.com,CO,Medellín,Home Office,2024-10-04,True
+574,CUST-00574,Javier Castro,javier.castro2@example.com,AR,La Plata,Consumer,2024-07-17,True
+575,CUST-00575,Sara López,sara.lopez2@example.com,ES,Valencia,Consumer,2026-10-15,True
+576,CUST-00576,Sofía Fernández,sofia.fernandez2@example.com,AR,Rosario,Consumer,2024-08-01,True
+577,CUST-00577,Raúl Serrano,raul.serrano@example.com,ES,Málaga,Consumer,2023-09-30,True
+578,CUST-00578,Laura Ruiz,laura.ruiz@example.com,ES,Zaragoza,Consumer,2023-07-01,True
+579,CUST-00579,Rubén Gutiérrez,ruben.gutierrez@example.com,MX,Guadalajara,Consumer,2023-10-13,True
+580,CUST-00580,Lucía Pérez,lucia.perez@example.com,MX,Puebla,Consumer,2023-08-11,True
+581,CUST-00581,Teresa Serrano,teresa.serrano2@example.com,CL,Santiago,Corporate,2024-09-24,True
+582,CUST-00582,Alba Molina,alba.molina2@example.com,ES,Málaga,Corporate,2026-05-21,True
+583,CUST-00583,Adrián Navarro,adrian.navarro3@example.com,ES,Sevilla,Consumer,2024-01-23,True
+584,CUST-00584,Javier Sanz,javier.sanz@example.com,ES,Valencia,Consumer,2023-12-27,True
+585,CUST-00585,Carlos Pérez,carlos.perez2@example.com,AR,Mendoza,Corporate,2023-12-27,True
+586,CUST-00586,Óscar Gil,oscar.gil2@example.com,PE,Trujillo,Corporate,2023-11-18,True
+587,CUST-00587,Marina Sánchez,marina.sanchez@example.com,PE,Lima,Consumer,2024-12-29,True
+588,CUST-00588,Elena Sánchez,elena.sanchez@example.com,CO,Cartagena,Consumer,2025-02-13,True
+589,CUST-00589,Ana Álvarez,ana.alvarez@example.com,ES,Madrid,Corporate,2023-07-17,True
+590,CUST-00590,Carlos Sánchez,carlos.sanchez@example.com,ES,Zaragoza,Consumer,2024-12-16,True
+591,CUST-00591,Elena Díaz,elena.diaz@example.com,MX,Ciudad de México,Home Office,2025-07-31,True
+592,CUST-00592,Bruno Ramírez,bruno.ramirez3@example.com,CO,Cartagena,Consumer,2023-10-31,True
+593,CUST-00593,Óscar Ramos,oscar.ramos4@example.com,ES,Valencia,Consumer,2024-04-03,True
+594,CUST-00594,Paula Alonso,paula.alonso2@example.com,PE,Trujillo,Corporate,2023-07-20,True
+595,CUST-00595,Álvaro Navarro,alvaro.navarro@example.com,ES,Barcelona,Consumer,2024-03-30,False
+596,CUST-00596,Paula Marín,paula.marin3@example.com,ES,Valencia,Consumer,2023-10-08,True
+597,CUST-00597,Iván Marín,ivan.marin@example.com,ES,Valencia,Consumer,2025-11-20,True
+598,CUST-00598,Hugo Blanco,hugo.blanco@example.com,CO,Cali,Home Office,2023-09-09,True
+599,CUST-00599,Daniel Morales,daniel.morales@example.com,ES,Málaga,Consumer,2023-07-29,True
+600,CUST-00600,Julia Alonso,julia.alonso2@example.com,PE,Arequipa,Corporate,2023-12-12,True
+601,CUST-00601,Sergio Ruiz,sergio.ruiz2@example.com,PE,Cusco,Corporate,2025-09-01,True
+602,CUST-00602,Mateo Medina,mateo.medina2@example.com,MX,Ciudad de México,Consumer,2023-09-13,True
+603,CUST-00603,Ana Torres,ana.torres2@example.com,ES,Barcelona,Consumer,2023-06-15,True
+604,CUST-00604,Alba Vázquez,alba.vazquez@example.com,ES,Bilbao,Home Office,2024-12-25,True
+605,CUST-00605,Elena Ortiz,elena.ortiz3@example.com,AR,Rosario,Consumer,2025-01-22,True
+606,CUST-00606,Adrián Moreno,adrian.moreno@example.com,ES,Valencia,Consumer,2024-09-19,True
+607,CUST-00607,Carlos Castro,carlos.castro@example.com,MX,Ciudad de México,Corporate,2026-05-09,True
+608,CUST-00608,Rubén Molina,ruben.molina2@example.com,MX,Querétaro,Consumer,2026-07-01,True
+609,CUST-00609,Bruno Sanz,bruno.sanz@example.com,CL,Valparaíso,Consumer,2024-04-18,True
+610,CUST-00610,Raúl Díaz,raul.diaz@example.com,ES,Sevilla,Consumer,2025-12-21,False
+611,CUST-00611,Alba Moreno,alba.moreno2@example.com,ES,Bilbao,Consumer,2024-09-24,True
+612,CUST-00612,Raúl Sanz,raul.sanz@example.com,ES,Barcelona,Consumer,2023-12-22,True
+613,CUST-00613,Martín Rubio,martin.rubio@example.com,CO,Medellín,Home Office,2023-07-02,True
+614,CUST-00614,Gonzalo Castro,gonzalo.castro@example.com,ES,Málaga,Consumer,2026-01-16,True
+615,CUST-00615,Carlos Romero,carlos.romero@example.com,ES,Madrid,Consumer,2023-11-30,True
+616,CUST-00616,Daniel Moreno,daniel.moreno@example.com,ES,Bilbao,Home Office,2023-10-02,True
+617,CUST-00617,Sara Alonso,sara.alonso@example.com,ES,Valencia,Consumer,2023-12-20,True
+618,CUST-00618,Jorge Gómez,jorge.gomez@example.com,MX,Puebla,Consumer,2023-07-03,True
+619,CUST-00619,Javier Marín,javier.marin2@example.com,PE,Lima,Corporate,2023-10-08,True
+620,CUST-00620,Clara Sanz,clara.sanz@example.com,AR,Rosario,Consumer,2024-12-24,True
+621,CUST-00621,Diego Vázquez,diego.vazquez2@example.com,ES,Málaga,Consumer,2023-07-18,True
+622,CUST-00622,Valeria Alonso,valeria.alonso@example.com,ES,Sevilla,Consumer,2023-11-23,True
+623,CUST-00623,Iván López,ivan.lopez2@example.com,MX,Monterrey,Consumer,2023-11-28,True
+624,CUST-00624,Marina Torres,marina.torres@example.com,ES,Barcelona,Consumer,2024-05-28,False
+625,CUST-00625,Gonzalo Molina,gonzalo.molina3@example.com,ES,Zaragoza,Consumer,2026-04-07,True
+626,CUST-00626,Marina Álvarez,marina.alvarez2@example.com,ES,Zaragoza,Consumer,2024-01-09,False
+627,CUST-00627,Rubén Vázquez,ruben.vazquez@example.com,ES,Sevilla,Consumer,2023-12-19,True
+628,CUST-00628,Carmen Domínguez,carmen.dominguez@example.com,CL,Santiago,Consumer,2023-08-17,False
+629,CUST-00629,Javier Delgado,javier.delgado@example.com,ES,Zaragoza,Consumer,2023-09-10,True
+630,CUST-00630,Rubén Sanz,ruben.sanz2@example.com,MX,Querétaro,Consumer,2024-04-07,True
+631,CUST-00631,Bruno Domínguez,bruno.dominguez@example.com,AR,Buenos Aires,Corporate,2023-10-25,True
+632,CUST-00632,Cristina Delgado,cristina.delgado3@example.com,CO,Cartagena,Consumer,2023-11-08,True
+633,CUST-00633,Andrés Alonso,andres.alonso@example.com,CO,Medellín,Consumer,2024-10-22,True
+634,CUST-00634,Irene Ramírez,irene.ramirez@example.com,MX,Guadalajara,Consumer,2023-07-25,True
+635,CUST-00635,Alba Martínez,alba.martinez@example.com,AR,Buenos Aires,Consumer,2024-04-17,False
+636,CUST-00636,Ana Ruiz,ana.ruiz@example.com,CO,Bogotá,Corporate,2025-12-17,True
+637,CUST-00637,Pablo Blanco,pablo.blanco@example.com,CL,Valparaíso,Corporate,2023-12-16,True
+638,CUST-00638,Javier Alonso,javier.alonso@example.com,AR,Córdoba,Consumer,2025-09-13,True
+639,CUST-00639,Marta López,marta.lopez2@example.com,ES,Madrid,Consumer,2024-07-18,True
+640,CUST-00640,Alba Sanz,alba.sanz@example.com,ES,Málaga,Consumer,2023-08-09,True
+641,CUST-00641,Julia Gómez,julia.gomez2@example.com,ES,Madrid,Corporate,2026-02-24,True
+642,CUST-00642,Álvaro Sánchez,alvaro.sanchez2@example.com,PE,Cusco,Consumer,2024-07-07,True
+643,CUST-00643,Ana Vázquez,ana.vazquez2@example.com,ES,Bilbao,Home Office,2023-08-03,True
+644,CUST-00644,Marina Ruiz,marina.ruiz@example.com,PE,Arequipa,Consumer,2024-08-25,True
+645,CUST-00645,Clara Sanz,clara.sanz2@example.com,ES,Barcelona,Consumer,2023-08-29,True
+646,CUST-00646,Valeria Marín,valeria.marin2@example.com,MX,Guadalajara,Corporate,2024-01-21,True
+647,CUST-00647,Rubén Romero,ruben.romero@example.com,AR,Buenos Aires,Consumer,2023-09-24,True
+648,CUST-00648,Álvaro Vázquez,alvaro.vazquez@example.com,ES,Barcelona,Consumer,2023-06-15,True
+649,CUST-00649,Irene López,irene.lopez2@example.com,ES,Valencia,Corporate,2024-02-18,True
+650,CUST-00650,Alba Domínguez,alba.dominguez@example.com,CO,Barranquilla,Corporate,2023-11-07,True
+651,CUST-00651,Teresa Ortiz,teresa.ortiz2@example.com,MX,Puebla,Consumer,2023-10-17,True
+652,CUST-00652,Valeria Morales,valeria.morales@example.com,PE,Arequipa,Corporate,2024-01-11,True
+653,CUST-00653,Jorge Ramírez,jorge.ramirez2@example.com,MX,Querétaro,Consumer,2023-07-15,True
+654,CUST-00654,Irene Marín,irene.marin@example.com,CL,Santiago,Consumer,2025-10-04,True
+655,CUST-00655,Iván Vázquez,ivan.vazquez@example.com,ES,Bilbao,Consumer,2023-12-05,True
+656,CUST-00656,Sara Sánchez,sara.sanchez@example.com,AR,Córdoba,Corporate,2024-03-02,True
+657,CUST-00657,Noa Rubio,noa.rubio2@example.com,ES,Sevilla,Corporate,2023-07-23,False
+658,CUST-00658,Nadia Marín,nadia.marin@example.com,MX,Monterrey,Consumer,2025-12-19,True
+659,CUST-00659,Óscar Gil,oscar.gil3@example.com,ES,Bilbao,Consumer,2026-02-07,True
+660,CUST-00660,Adrián Gutiérrez,adrian.gutierrez@example.com,ES,Madrid,Consumer,2024-08-20,True
+661,CUST-00661,Andrés Rubio,andres.rubio@example.com,AR,Buenos Aires,Corporate,2024-10-10,True
+662,CUST-00662,Nadia Medina,nadia.medina@example.com,ES,Barcelona,Consumer,2024-04-24,True
+663,CUST-00663,Miguel Medina,miguel.medina@example.com,CL,Valparaíso,Corporate,2026-06-26,True
+664,CUST-00664,Carmen García,carmen.garcia@example.com,ES,Sevilla,Consumer,2024-12-17,True
+665,CUST-00665,Nadia Ramírez,nadia.ramirez@example.com,MX,Puebla,Consumer,2023-11-08,True
+666,CUST-00666,Gonzalo Ortiz,gonzalo.ortiz3@example.com,CL,Concepción,Home Office,2023-07-15,True
+667,CUST-00667,Ana Ortiz,ana.ortiz2@example.com,MX,Guadalajara,Consumer,2023-12-23,True
+668,CUST-00668,Sara Delgado,sara.delgado@example.com,MX,Querétaro,Consumer,2023-12-29,True
+669,CUST-00669,Álvaro Ramos,alvaro.ramos2@example.com,ES,Madrid,Consumer,2026-01-08,True
+670,CUST-00670,Diego Romero,diego.romero@example.com,AR,Buenos Aires,Consumer,2026-09-04,True
+671,CUST-00671,Andrés Torres,andres.torres@example.com,CO,Bogotá,Corporate,2023-12-05,True
+672,CUST-00672,Daniel Ruiz,daniel.ruiz@example.com,MX,Monterrey,Consumer,2023-08-30,True
+673,CUST-00673,Daniel Ramírez,daniel.ramirez2@example.com,ES,Zaragoza,Consumer,2023-11-08,True
+674,CUST-00674,Sergio Castro,sergio.castro@example.com,ES,Barcelona,Consumer,2023-08-25,True
+675,CUST-00675,Andrés Serrano,andres.serrano2@example.com,PE,Trujillo,Corporate,2024-06-15,False
+676,CUST-00676,Andrés Blanco,andres.blanco@example.com,PE,Trujillo,Home Office,2024-02-22,True
+677,CUST-00677,Valeria Ortega,valeria.ortega@example.com,ES,Valencia,Consumer,2025-11-05,True
+678,CUST-00678,Camila Ruiz,camila.ruiz@example.com,ES,Bilbao,Consumer,2023-12-18,True
+679,CUST-00679,Clara Martínez,clara.martinez2@example.com,AR,Rosario,Consumer,2025-05-17,True
+680,CUST-00680,Cristina Torres,cristina.torres3@example.com,CO,Medellín,Consumer,2024-09-25,True
+681,CUST-00681,Andrés Navarro,andres.navarro2@example.com,CL,Concepción,Consumer,2024-10-09,True
+682,CUST-00682,Ana Ruiz,ana.ruiz2@example.com,ES,Bilbao,Corporate,2026-05-28,True
+683,CUST-00683,Marta Romero,marta.romero2@example.com,ES,Valencia,Consumer,2023-09-16,True
+684,CUST-00684,Lucía Morales,lucia.morales@example.com,CL,Concepción,Corporate,2025-06-30,True
+685,CUST-00685,Elena Molina,elena.molina2@example.com,CO,Barranquilla,Corporate,2026-09-23,True
+686,CUST-00686,Rubén Vázquez,ruben.vazquez2@example.com,ES,Madrid,Consumer,2023-10-17,True
+687,CUST-00687,Nadia Domínguez,nadia.dominguez@example.com,PE,Arequipa,Consumer,2023-12-08,True
+688,CUST-00688,Irene Iglesias,irene.iglesias@example.com,ES,Zaragoza,Consumer,2023-09-19,True
+689,CUST-00689,Valeria Iglesias,valeria.iglesias@example.com,CO,Cartagena,Consumer,2024-04-06,True
+690,CUST-00690,Óscar Castro,oscar.castro@example.com,CL,Concepción,Consumer,2023-06-20,True
+691,CUST-00691,Irene Romero,irene.romero2@example.com,CO,Medellín,Home Office,2023-11-29,True
+692,CUST-00692,Raúl Rubio,raul.rubio2@example.com,CO,Medellín,Home Office,2025-09-16,True
+693,CUST-00693,Andrés Marín,andres.marin2@example.com,ES,Bilbao,Consumer,2023-12-07,True
+694,CUST-00694,Miguel Ramírez,miguel.ramirez@example.com,ES,Sevilla,Corporate,2023-10-04,True
+695,CUST-00695,Marta Sánchez,marta.sanchez@example.com,ES,Zaragoza,Consumer,2023-07-04,True
+696,CUST-00696,Sergio Ortiz,sergio.ortiz@example.com,MX,Monterrey,Corporate,2024-06-27,True
+697,CUST-00697,Laura Navarro,laura.navarro@example.com,ES,Valencia,Consumer,2023-12-08,False
+698,CUST-00698,Nadia García,nadia.garcia2@example.com,AR,Buenos Aires,Consumer,2024-09-10,True
+699,CUST-00699,Carmen Iglesias,carmen.iglesias@example.com,MX,Ciudad de México,Home Office,2023-11-20,True
+700,CUST-00700,Elena Navarro,elena.navarro@example.com,MX,Monterrey,Home Office,2026-06-17,True
+701,CUST-00701,Miguel Rubio,miguel.rubio@example.com,ES,Sevilla,Corporate,2025-04-10,True
+702,CUST-00702,Noa Díaz,noa.diaz@example.com,CO,Bogotá,Corporate,2026-08-14,True
+703,CUST-00703,Mateo Vázquez,mateo.vazquez2@example.com,MX,Guadalajara,Consumer,2023-06-08,True
+704,CUST-00704,Lucía Rubio,lucia.rubio@example.com,ES,Sevilla,Consumer,2023-08-19,True
+705,CUST-00705,Diego López,diego.lopez@example.com,MX,Guadalajara,Consumer,2025-12-13,True
+706,CUST-00706,Mateo Díaz,mateo.diaz@example.com,ES,Valencia,Consumer,2023-06-03,True
+707,CUST-00707,Bruno Rubio,bruno.rubio2@example.com,MX,Ciudad de México,Consumer,2023-10-26,True
+708,CUST-00708,Hugo Ortega,hugo.ortega@example.com,ES,Málaga,Consumer,2024-09-10,True
+709,CUST-00709,Óscar García,oscar.garcia@example.com,ES,Málaga,Consumer,2023-12-19,True
+710,CUST-00710,Irene Medina,irene.medina@example.com,AR,La Plata,Consumer,2023-11-04,True
+711,CUST-00711,Sara Marín,sara.marin6@example.com,ES,Málaga,Consumer,2023-11-27,True
+712,CUST-00712,Paula Blanco,paula.blanco@example.com,ES,Málaga,Consumer,2024-08-23,True
+713,CUST-00713,Iván Sánchez,ivan.sanchez@example.com,MX,Ciudad de México,Consumer,2026-08-22,True
+714,CUST-00714,Daniel Gil,daniel.gil2@example.com,ES,Madrid,Corporate,2023-08-13,True
+715,CUST-00715,Gonzalo Ramos,gonzalo.ramos@example.com,ES,Málaga,Consumer,2025-02-23,False
+716,CUST-00716,Clara Ortega,clara.ortega@example.com,ES,Madrid,Consumer,2023-09-04,True
+717,CUST-00717,Carlos Díaz,carlos.diaz@example.com,MX,Monterrey,Consumer,2025-02-04,True
+718,CUST-00718,Andrés Castro,andres.castro@example.com,ES,Madrid,Home Office,2025-10-31,True
+719,CUST-00719,Alba Vázquez,alba.vazquez2@example.com,AR,La Plata,Consumer,2023-06-07,True
+720,CUST-00720,Marta Serrano,marta.serrano@example.com,MX,Puebla,Corporate,2026-09-17,True
+721,CUST-00721,Carlos Iglesias,carlos.iglesias@example.com,ES,Valencia,Consumer,2025-06-14,True
+722,CUST-00722,Marta Domínguez,marta.dominguez@example.com,CO,Cartagena,Consumer,2023-09-23,True
+723,CUST-00723,Hugo Gómez,hugo.gomez@example.com,ES,Bilbao,Consumer,2026-05-01,True
+724,CUST-00724,Jorge Gil,jorge.gil2@example.com,ES,Málaga,Home Office,2023-12-29,True
+725,CUST-00725,Nadia Gómez,nadia.gomez@example.com,MX,Monterrey,Consumer,2023-09-22,True
+726,CUST-00726,Óscar Pérez,oscar.perez@example.com,MX,Puebla,Corporate,2023-10-01,False
+727,CUST-00727,Pablo Serrano,pablo.serrano@example.com,ES,Sevilla,Consumer,2023-07-05,True
+728,CUST-00728,Sofía Blanco,sofia.blanco@example.com,MX,Guadalajara,Consumer,2024-07-31,True
+729,CUST-00729,Clara Gutiérrez,clara.gutierrez@example.com,AR,Rosario,Consumer,2026-02-09,True
+730,CUST-00730,Paula Navarro,paula.navarro2@example.com,PE,Lima,Consumer,2026-04-30,False
+731,CUST-00731,Ana Blanco,ana.blanco@example.com,MX,Ciudad de México,Consumer,2025-03-29,True
+732,CUST-00732,Carlos Ramírez,carlos.ramirez2@example.com,CL,Santiago,Consumer,2023-08-05,True
+733,CUST-00733,Adrián Moreno,adrian.moreno2@example.com,MX,Guadalajara,Consumer,2023-10-07,True
+734,CUST-00734,Marina Rubio,marina.rubio@example.com,MX,Ciudad de México,Corporate,2024-05-06,False
+735,CUST-00735,Clara Serrano,clara.serrano@example.com,MX,Querétaro,Home Office,2023-10-23,True
+736,CUST-00736,Hugo Ramírez,hugo.ramirez@example.com,ES,Madrid,Home Office,2023-12-14,True
+737,CUST-00737,Iván Álvarez,ivan.alvarez@example.com,CO,Bogotá,Consumer,2024-12-28,True
+738,CUST-00738,Javier Fernández,javier.fernandez@example.com,ES,Valencia,Consumer,2023-10-08,True
+739,CUST-00739,Marina Sánchez,marina.sanchez2@example.com,CL,Santiago,Consumer,2023-08-19,True
+740,CUST-00740,Carlos Morales,carlos.morales@example.com,PE,Trujillo,Consumer,2023-08-08,True
+741,CUST-00741,Noa López,noa.lopez@example.com,CO,Barranquilla,Home Office,2025-12-23,True
+742,CUST-00742,Raúl Sánchez,raul.sanchez@example.com,ES,Bilbao,Home Office,2023-11-18,True
+743,CUST-00743,Sergio Iglesias,sergio.iglesias2@example.com,MX,Puebla,Consumer,2025-11-27,True
+744,CUST-00744,Elena Pérez,elena.perez@example.com,ES,Sevilla,Consumer,2024-09-09,True
+745,CUST-00745,Elena Ramírez,elena.ramirez@example.com,CO,Medellín,Consumer,2024-12-24,True
+746,CUST-00746,Martín López,martin.lopez2@example.com,ES,Zaragoza,Corporate,2023-12-08,True
+747,CUST-00747,Lucía Ortiz,lucia.ortiz3@example.com,AR,Buenos Aires,Consumer,2023-12-11,True
+748,CUST-00748,Álvaro Martínez,alvaro.martinez2@example.com,PE,Arequipa,Corporate,2025-04-09,True
+749,CUST-00749,Marta Álvarez,marta.alvarez3@example.com,ES,Málaga,Corporate,2025-06-02,False
+750,CUST-00750,Álvaro Medina,alvaro.medina@example.com,ES,Madrid,Consumer,2026-04-20,False
+751,CUST-00751,Julia Domínguez,julia.dominguez2@example.com,ES,Bilbao,Consumer,2024-03-13,True
+752,CUST-00752,Martín Gómez,martin.gomez@example.com,PE,Cusco,Corporate,2023-08-22,True
+753,CUST-00753,Álvaro Marín,alvaro.marin@example.com,ES,Bilbao,Consumer,2023-08-03,True
+754,CUST-00754,Javier Suárez,javier.suarez@example.com,MX,Puebla,Consumer,2023-06-27,True
+755,CUST-00755,Gonzalo Pérez,gonzalo.perez2@example.com,ES,Bilbao,Corporate,2024-09-27,True
+756,CUST-00756,Gonzalo Castro,gonzalo.castro2@example.com,ES,Madrid,Consumer,2025-11-02,True
+757,CUST-00757,Rubén Torres,ruben.torres@example.com,CO,Cali,Corporate,2024-02-11,True
+758,CUST-00758,Cristina Blanco,cristina.blanco@example.com,CO,Bogotá,Home Office,2024-03-10,True
+759,CUST-00759,Iván Alonso,ivan.alonso@example.com,ES,Sevilla,Consumer,2023-06-07,True
+760,CUST-00760,Bruno Muñoz,bruno.munoz@example.com,PE,Arequipa,Home Office,2023-07-27,True
+761,CUST-00761,Carlos Domínguez,carlos.dominguez@example.com,ES,Bilbao,Consumer,2024-04-27,True
+762,CUST-00762,Alba Delgado,alba.delgado2@example.com,MX,Ciudad de México,Consumer,2024-03-24,False
+763,CUST-00763,Carlos Suárez,carlos.suarez@example.com,ES,Valencia,Consumer,2023-08-03,True
+764,CUST-00764,Lucía Ruiz,lucia.ruiz3@example.com,CL,Antofagasta,Consumer,2025-10-06,True
+765,CUST-00765,Miguel López,miguel.lopez@example.com,ES,Valencia,Consumer,2023-11-28,True
+766,CUST-00766,Óscar Ramos,oscar.ramos5@example.com,CO,Medellín,Consumer,2024-11-29,True
+767,CUST-00767,Camila López,camila.lopez@example.com,AR,Buenos Aires,Consumer,2023-09-15,True
+768,CUST-00768,Iván Gutiérrez,ivan.gutierrez@example.com,MX,Puebla,Consumer,2023-08-09,True
+769,CUST-00769,Marta Ortiz,marta.ortiz3@example.com,CL,Concepción,Consumer,2023-10-07,False
+770,CUST-00770,Marina Díaz,marina.diaz2@example.com,CO,Medellín,Home Office,2023-09-23,True
+771,CUST-00771,Valeria Delgado,valeria.delgado@example.com,PE,Trujillo,Consumer,2023-06-20,True
+772,CUST-00772,Laura Iglesias,laura.iglesias2@example.com,CO,Bogotá,Corporate,2026-10-23,True
+773,CUST-00773,Carlos Vázquez,carlos.vazquez2@example.com,CO,Medellín,Consumer,2023-07-04,True
+774,CUST-00774,Alba Iglesias,alba.iglesias2@example.com,AR,Córdoba,Consumer,2023-09-07,True
+775,CUST-00775,Pablo Serrano,pablo.serrano2@example.com,ES,Barcelona,Consumer,2023-06-01,True
+776,CUST-00776,Adrián Torres,adrian.torres@example.com,CO,Barranquilla,Consumer,2024-02-18,True
+777,CUST-00777,Sofía Morales,sofia.morales@example.com,AR,La Plata,Home Office,2023-07-19,True
+778,CUST-00778,Daniel Gil,daniel.gil3@example.com,ES,Barcelona,Consumer,2024-02-29,True
+779,CUST-00779,Álvaro Torres,alvaro.torres@example.com,MX,Monterrey,Corporate,2023-09-16,True
+780,CUST-00780,Sergio Ramírez,sergio.ramirez@example.com,ES,Madrid,Home Office,2025-10-28,True
+781,CUST-00781,Gonzalo Díaz,gonzalo.diaz@example.com,ES,Madrid,Consumer,2023-08-21,True
+782,CUST-00782,Javier Domínguez,javier.dominguez@example.com,AR,Rosario,Consumer,2026-07-11,True
+783,CUST-00783,Mateo Moreno,mateo.moreno2@example.com,ES,Sevilla,Consumer,2024-09-11,True
+784,CUST-00784,Óscar Ramos,oscar.ramos6@example.com,ES,Barcelona,Consumer,2024-10-29,True
+785,CUST-00785,Cristina Alonso,cristina.alonso2@example.com,CO,Barranquilla,Consumer,2024-05-21,True
+786,CUST-00786,Clara Romero,clara.romero2@example.com,PE,Trujillo,Consumer,2023-07-24,True
+787,CUST-00787,Rubén Molina,ruben.molina3@example.com,ES,Bilbao,Corporate,2023-09-06,True
+788,CUST-00788,Sara Muñoz,sara.munoz@example.com,ES,Bilbao,Home Office,2023-12-12,True
+789,CUST-00789,Pablo Muñoz,pablo.munoz@example.com,ES,Barcelona,Consumer,2023-12-25,True
+790,CUST-00790,Alba Sánchez,alba.sanchez2@example.com,CO,Cali,Home Office,2024-06-23,True
+791,CUST-00791,Daniel Iglesias,daniel.iglesias@example.com,ES,Málaga,Home Office,2023-07-01,True
+792,CUST-00792,Irene Vázquez,irene.vazquez3@example.com,CL,Valparaíso,Consumer,2024-12-03,True
+793,CUST-00793,Adrián Morales,adrian.morales@example.com,MX,Monterrey,Home Office,2024-07-15,True
+794,CUST-00794,Hugo Pérez,hugo.perez@example.com,AR,Mendoza,Consumer,2024-09-27,True
+795,CUST-00795,Sofía Morales,sofia.morales2@example.com,MX,Monterrey,Consumer,2023-09-18,True
+796,CUST-00796,Irene Domínguez,irene.dominguez@example.com,CO,Cali,Consumer,2023-08-18,True
+797,CUST-00797,Sofía Vázquez,sofia.vazquez2@example.com,ES,Valencia,Consumer,2026-07-23,True
+798,CUST-00798,Gonzalo Alonso,gonzalo.alonso2@example.com,CO,Cali,Consumer,2023-08-19,True
+799,CUST-00799,Lucía Ramírez,lucia.ramirez2@example.com,MX,Ciudad de México,Consumer,2025-12-08,True
+800,CUST-00800,Miguel Díaz,miguel.diaz@example.com,AR,La Plata,Consumer,2023-06-02,True
+801,CUST-00801,Marta Torres,marta.torres@example.com,ES,Valencia,Consumer,2023-10-16,True
+802,CUST-00802,Diego Gómez,diego.gomez@example.com,PE,Lima,Corporate,2023-12-29,True
+803,CUST-00803,Laura Alonso,laura.alonso2@example.com,CO,Bogotá,Corporate,2023-06-05,False
+804,CUST-00804,Sara Navarro,sara.navarro@example.com,ES,Sevilla,Consumer,2025-10-17,True
+805,CUST-00805,Iván Navarro,ivan.navarro@example.com,CO,Bogotá,Consumer,2026-04-26,True
+806,CUST-00806,Alba Martínez,alba.martinez2@example.com,MX,Querétaro,Consumer,2023-09-02,False
+807,CUST-00807,Martín Vázquez,martin.vazquez@example.com,ES,Zaragoza,Consumer,2024-05-27,True
+808,CUST-00808,Marina Morales,marina.morales@example.com,CO,Bogotá,Consumer,2024-01-17,True
+809,CUST-00809,Sofía García,sofia.garcia@example.com,AR,Córdoba,Consumer,2025-08-25,True
+810,CUST-00810,Diego Rubio,diego.rubio@example.com,MX,Ciudad de México,Consumer,2026-02-10,True
+811,CUST-00811,Julia Gil,julia.gil@example.com,CO,Bogotá,Consumer,2023-07-08,True
+812,CUST-00812,Andrés Marín,andres.marin3@example.com,AR,Buenos Aires,Corporate,2026-06-15,True
+813,CUST-00813,Óscar Sánchez,oscar.sanchez2@example.com,PE,Cusco,Consumer,2024-04-17,True
+814,CUST-00814,Javier Gómez,javier.gomez@example.com,ES,Málaga,Corporate,2025-11-01,True
+815,CUST-00815,Sofía Gil,sofia.gil@example.com,ES,Zaragoza,Consumer,2024-12-28,True
+816,CUST-00816,Camila Ortiz,camila.ortiz2@example.com,AR,Rosario,Consumer,2023-11-16,False
+817,CUST-00817,Clara Gil,clara.gil@example.com,ES,Málaga,Consumer,2023-06-29,True
+818,CUST-00818,Adrián Delgado,adrian.delgado@example.com,AR,Mendoza,Consumer,2023-06-30,True
+819,CUST-00819,Raúl López,raul.lopez@example.com,ES,Zaragoza,Consumer,2024-02-26,True
+820,CUST-00820,Iván Iglesias,ivan.iglesias@example.com,CO,Barranquilla,Corporate,2023-07-27,False
+821,CUST-00821,Óscar Morales,oscar.morales@example.com,CO,Medellín,Consumer,2024-07-09,True
+822,CUST-00822,Javier Vázquez,javier.vazquez@example.com,AR,Buenos Aires,Consumer,2024-10-17,True
+823,CUST-00823,Adrián Ramírez,adrian.ramirez@example.com,MX,Querétaro,Corporate,2024-12-06,True
+824,CUST-00824,Camila Marín,camila.marin@example.com,AR,Mendoza,Consumer,2023-10-28,True
+825,CUST-00825,Javier Blanco,javier.blanco2@example.com,AR,La Plata,Corporate,2025-04-06,True
+826,CUST-00826,Sergio Medina,sergio.medina@example.com,MX,Monterrey,Consumer,2023-12-11,True
+827,CUST-00827,Lucía Díaz,lucia.diaz2@example.com,MX,Guadalajara,Consumer,2023-12-01,True
+828,CUST-00828,Sergio Medina,sergio.medina2@example.com,AR,Buenos Aires,Consumer,2023-09-17,True
+829,CUST-00829,Daniel Alonso,daniel.alonso@example.com,CO,Barranquilla,Consumer,2023-06-19,True
+830,CUST-00830,Martín Vázquez,martin.vazquez2@example.com,CL,Antofagasta,Consumer,2023-09-17,True
+831,CUST-00831,Jorge Iglesias,jorge.iglesias@example.com,CL,Santiago,Consumer,2024-07-30,True
+832,CUST-00832,Iván Ortega,ivan.ortega@example.com,AR,Córdoba,Corporate,2023-11-28,True
+833,CUST-00833,Gonzalo Álvarez,gonzalo.alvarez@example.com,AR,Buenos Aires,Consumer,2023-11-26,True
+834,CUST-00834,Rubén Gutiérrez,ruben.gutierrez2@example.com,PE,Trujillo,Corporate,2023-09-05,True
+835,CUST-00835,Laura Suárez,laura.suarez2@example.com,PE,Cusco,Consumer,2023-08-24,True
+836,CUST-00836,Pablo Moreno,pablo.moreno2@example.com,ES,Valencia,Consumer,2025-11-10,True
+837,CUST-00837,Adrián Navarro,adrian.navarro4@example.com,ES,Bilbao,Consumer,2026-03-11,True
+838,CUST-00838,Carlos Molina,carlos.molina@example.com,AR,Rosario,Home Office,2025-07-23,True
+839,CUST-00839,Clara Molina,clara.molina2@example.com,ES,Málaga,Consumer,2023-08-21,True
+840,CUST-00840,Rubén Serrano,ruben.serrano@example.com,ES,Madrid,Consumer,2023-11-15,True
+841,CUST-00841,Andrés Álvarez,andres.alvarez@example.com,ES,Barcelona,Corporate,2025-12-18,True
+842,CUST-00842,Lucía Martínez,lucia.martinez@example.com,MX,Monterrey,Corporate,2023-12-15,True
+843,CUST-00843,Miguel Moreno,miguel.moreno@example.com,ES,Málaga,Consumer,2023-12-26,True
+844,CUST-00844,Paula Marín,paula.marin4@example.com,ES,Valencia,Consumer,2023-10-08,True
+845,CUST-00845,Carmen Alonso,carmen.alonso@example.com,AR,Rosario,Consumer,2023-12-23,True
+846,CUST-00846,Martín Navarro,martin.navarro@example.com,ES,Zaragoza,Consumer,2024-03-27,True
+847,CUST-00847,Lucía Blanco,lucia.blanco@example.com,ES,Zaragoza,Consumer,2023-12-28,True
+848,CUST-00848,Rubén Medina,ruben.medina2@example.com,ES,Sevilla,Corporate,2023-06-16,True
+849,CUST-00849,Pablo Fernández,pablo.fernandez@example.com,MX,Guadalajara,Corporate,2023-11-20,True
+850,CUST-00850,Andrés Ruiz,andres.ruiz@example.com,ES,Málaga,Consumer,2023-06-15,True
+851,CUST-00851,Rubén Romero,ruben.romero2@example.com,ES,Sevilla,Corporate,2023-06-10,False
+852,CUST-00852,Iván Fernández,ivan.fernandez@example.com,CO,Cali,Consumer,2023-08-31,True
+853,CUST-00853,Martín Martínez,martin.martinez@example.com,ES,Madrid,Corporate,2024-07-21,True
+854,CUST-00854,Mateo Morales,mateo.morales@example.com,ES,Zaragoza,Consumer,2023-06-07,True
+855,CUST-00855,Javier Castro,javier.castro3@example.com,ES,Bilbao,Home Office,2026-05-17,True
+856,CUST-00856,Teresa Sanz,teresa.sanz3@example.com,AR,Buenos Aires,Consumer,2026-04-22,True
+857,CUST-00857,Diego Ramírez,diego.ramirez@example.com,ES,Valencia,Consumer,2026-07-06,True
+858,CUST-00858,Gonzalo Moreno,gonzalo.moreno2@example.com,CL,Concepción,Consumer,2023-10-03,True
+859,CUST-00859,Martín Ramírez,martin.ramirez@example.com,AR,La Plata,Consumer,2024-10-31,True
+860,CUST-00860,Rubén Martínez,ruben.martinez2@example.com,ES,Valencia,Consumer,2024-04-04,True
+861,CUST-00861,Óscar Alonso,oscar.alonso@example.com,PE,Trujillo,Consumer,2025-07-25,True
+862,CUST-00862,Valeria Delgado,valeria.delgado2@example.com,MX,Querétaro,Home Office,2023-11-13,True
+863,CUST-00863,Óscar Romero,oscar.romero@example.com,ES,Madrid,Home Office,2023-11-13,True
+864,CUST-00864,Adrián Castro,adrian.castro@example.com,ES,Málaga,Consumer,2025-05-03,True
+865,CUST-00865,Cristina López,cristina.lopez@example.com,ES,Málaga,Consumer,2023-11-22,True
+866,CUST-00866,Sofía Serrano,sofia.serrano@example.com,ES,Bilbao,Corporate,2023-10-21,True
+867,CUST-00867,Marina Ortiz,marina.ortiz2@example.com,ES,Barcelona,Home Office,2023-09-22,True
+868,CUST-00868,Lucía Delgado,lucia.delgado2@example.com,CO,Bogotá,Consumer,2023-11-28,True
+869,CUST-00869,Raúl Pérez,raul.perez@example.com,MX,Querétaro,Consumer,2024-09-08,True
+870,CUST-00870,Alba Medina,alba.medina@example.com,CL,Valparaíso,Consumer,2026-01-09,True
+871,CUST-00871,Camila Delgado,camila.delgado@example.com,ES,Valencia,Consumer,2023-06-07,True
+872,CUST-00872,Noa Domínguez,noa.dominguez@example.com,AR,Buenos Aires,Corporate,2024-12-13,True
+873,CUST-00873,Valeria García,valeria.garcia2@example.com,ES,Bilbao,Consumer,2023-09-15,True
+874,CUST-00874,Hugo Sanz,hugo.sanz2@example.com,PE,Arequipa,Corporate,2024-10-14,True
+875,CUST-00875,Raúl Iglesias,raul.iglesias@example.com,AR,Rosario,Home Office,2024-11-05,True
+876,CUST-00876,Pablo Suárez,pablo.suarez@example.com,AR,Rosario,Consumer,2024-06-23,True
+877,CUST-00877,Valeria Delgado,valeria.delgado3@example.com,CL,Concepción,Consumer,2026-02-22,True
+878,CUST-00878,Nadia Molina,nadia.molina@example.com,MX,Puebla,Corporate,2023-10-10,True
+879,CUST-00879,Carlos Ramos,carlos.ramos@example.com,AR,Córdoba,Consumer,2024-05-05,True
+880,CUST-00880,Javier Delgado,javier.delgado2@example.com,ES,Málaga,Corporate,2023-12-27,True
+881,CUST-00881,Lucía Gil,lucia.gil@example.com,ES,Madrid,Home Office,2023-09-26,True
+882,CUST-00882,Rubén Navarro,ruben.navarro2@example.com,MX,Guadalajara,Consumer,2023-09-14,False
+883,CUST-00883,Diego Delgado,diego.delgado@example.com,AR,Buenos Aires,Consumer,2023-09-29,True
+884,CUST-00884,Marta Delgado,marta.delgado2@example.com,MX,Guadalajara,Consumer,2023-12-11,True
+885,CUST-00885,Noa Martínez,noa.martinez@example.com,CO,Medellín,Consumer,2024-04-23,True
+886,CUST-00886,Marta Blanco,marta.blanco3@example.com,ES,Sevilla,Corporate,2023-06-24,True
+887,CUST-00887,Óscar Sánchez,oscar.sanchez3@example.com,CO,Cali,Consumer,2023-08-12,False
+888,CUST-00888,Pablo Serrano,pablo.serrano3@example.com,CO,Barranquilla,Consumer,2024-05-11,True
+889,CUST-00889,Óscar Suárez,oscar.suarez@example.com,ES,Málaga,Home Office,2023-11-04,True
+890,CUST-00890,Valeria Sanz,valeria.sanz2@example.com,PE,Arequipa,Corporate,2024-02-29,True
+891,CUST-00891,Pablo Navarro,pablo.navarro@example.com,AR,Buenos Aires,Consumer,2026-06-22,True
+892,CUST-00892,Sara Gómez,sara.gomez@example.com,ES,Valencia,Consumer,2023-07-17,True
+893,CUST-00893,Mateo Alonso,mateo.alonso@example.com,ES,Bilbao,Consumer,2025-03-10,True
+894,CUST-00894,Óscar Álvarez,oscar.alvarez@example.com,ES,Barcelona,Corporate,2023-10-24,True
+895,CUST-00895,Noa Rubio,noa.rubio3@example.com,AR,Buenos Aires,Consumer,2023-08-05,True
+896,CUST-00896,Marina Castro,marina.castro@example.com,MX,Querétaro,Consumer,2024-11-11,True
+897,CUST-00897,Elena Iglesias,elena.iglesias@example.com,PE,Cusco,Consumer,2023-07-31,True
+898,CUST-00898,Pablo Moreno,pablo.moreno3@example.com,ES,Valencia,Consumer,2023-08-27,True
+899,CUST-00899,Andrés Castro,andres.castro2@example.com,AR,Buenos Aires,Consumer,2023-10-26,True
+900,CUST-00900,Marta Ramos,marta.ramos@example.com,MX,Guadalajara,Corporate,2025-10-03,True
+901,CUST-00901,Paula Gil,paula.gil@example.com,ES,Barcelona,Consumer,2023-12-18,True
+902,CUST-00902,Elena Castro,elena.castro2@example.com,ES,Barcelona,Consumer,2024-06-15,True
+903,CUST-00903,Alba Blanco,alba.blanco@example.com,CO,Bogotá,Corporate,2023-06-05,True
+904,CUST-00904,Miguel Fernández,miguel.fernandez2@example.com,MX,Querétaro,Consumer,2025-07-25,True
+905,CUST-00905,Cristina Ramírez,cristina.ramirez2@example.com,ES,Madrid,Consumer,2024-05-10,True
+906,CUST-00906,Bruno Medina,bruno.medina@example.com,AR,Buenos Aires,Consumer,2024-02-03,True
+907,CUST-00907,Ana Gómez,ana.gomez@example.com,AR,La Plata,Corporate,2024-09-24,True
+908,CUST-00908,Gonzalo López,gonzalo.lopez@example.com,ES,Sevilla,Corporate,2024-08-17,True
+909,CUST-00909,Rubén Gómez,ruben.gomez@example.com,ES,Bilbao,Home Office,2023-12-05,True
+910,CUST-00910,Clara Gil,clara.gil2@example.com,MX,Ciudad de México,Consumer,2024-03-24,False
+911,CUST-00911,Martín Fernández,martin.fernandez2@example.com,AR,Mendoza,Consumer,2023-06-25,True
+912,CUST-00912,Ana Romero,ana.romero2@example.com,PE,Lima,Corporate,2024-01-27,False
+913,CUST-00913,Laura Castro,laura.castro@example.com,ES,Zaragoza,Consumer,2023-07-21,True
+914,CUST-00914,Cristina Muñoz,cristina.munoz2@example.com,AR,Córdoba,Consumer,2025-07-21,True
+915,CUST-00915,Noa Martínez,noa.martinez2@example.com,AR,La Plata,Corporate,2026-06-26,True
+916,CUST-00916,Carlos Ortiz,carlos.ortiz@example.com,CO,Medellín,Corporate,2023-10-09,True
+917,CUST-00917,Marta Fernández,marta.fernandez@example.com,ES,Valencia,Consumer,2024-11-12,True
+918,CUST-00918,Camila García,camila.garcia@example.com,ES,Valencia,Consumer,2023-06-05,True
+919,CUST-00919,Ana Delgado,ana.delgado@example.com,MX,Guadalajara,Home Office,2023-08-19,True
+920,CUST-00920,Nadia Ramos,nadia.ramos@example.com,PE,Trujillo,Consumer,2023-08-19,True
+921,CUST-00921,Noa Martínez,noa.martinez3@example.com,MX,Guadalajara,Consumer,2025-12-31,True
+922,CUST-00922,Jorge Pérez,jorge.perez@example.com,AR,Rosario,Consumer,2023-06-28,True
+923,CUST-00923,Bruno Martínez,bruno.martinez@example.com,ES,Madrid,Consumer,2023-11-10,True
+924,CUST-00924,Valeria Martínez,valeria.martinez2@example.com,CO,Barranquilla,Consumer,2024-07-06,True
+925,CUST-00925,Sergio Moreno,sergio.moreno@example.com,ES,Málaga,Corporate,2024-07-29,True
+926,CUST-00926,Teresa Domínguez,teresa.dominguez2@example.com,PE,Trujillo,Consumer,2023-11-07,True
+927,CUST-00927,Camila Serrano,camila.serrano@example.com,ES,Madrid,Consumer,2023-09-07,True
+928,CUST-00928,Valeria Ramos,valeria.ramos2@example.com,ES,Málaga,Consumer,2023-10-18,True
+929,CUST-00929,Sara Gómez,sara.gomez2@example.com,MX,Guadalajara,Consumer,2024-02-08,True
+930,CUST-00930,Clara Martínez,clara.martinez3@example.com,CO,Barranquilla,Consumer,2023-09-17,True
+931,CUST-00931,Javier Romero,javier.romero@example.com,CL,Santiago,Consumer,2025-08-30,True
+932,CUST-00932,Ana Navarro,ana.navarro@example.com,CL,Santiago,Home Office,2024-11-02,True
+933,CUST-00933,Sara Castro,sara.castro@example.com,MX,Monterrey,Consumer,2023-07-26,True
+934,CUST-00934,Pablo Blanco,pablo.blanco2@example.com,PE,Lima,Consumer,2023-11-07,True
+935,CUST-00935,Iván Navarro,ivan.navarro2@example.com,AR,Mendoza,Consumer,2023-07-19,True
+936,CUST-00936,Iván Ortega,ivan.ortega2@example.com,ES,Sevilla,Consumer,2024-03-21,True
+937,CUST-00937,Sofía Ortega,sofia.ortega@example.com,CO,Medellín,Consumer,2023-09-20,True
+938,CUST-00938,Pablo Iglesias,pablo.iglesias@example.com,ES,Barcelona,Consumer,2023-08-14,True
+939,CUST-00939,Marina Suárez,marina.suarez@example.com,PE,Cusco,Consumer,2024-05-08,True
+940,CUST-00940,Diego Sánchez,diego.sanchez2@example.com,CO,Cartagena,Consumer,2023-07-13,True
+941,CUST-00941,Teresa Gil,teresa.gil3@example.com,AR,La Plata,Home Office,2023-10-04,False
+942,CUST-00942,Raúl Rubio,raul.rubio3@example.com,CO,Barranquilla,Consumer,2023-11-07,True
+943,CUST-00943,Teresa Alonso,teresa.alonso@example.com,CO,Cali,Corporate,2023-11-23,True
+944,CUST-00944,Miguel Medina,miguel.medina2@example.com,ES,Valencia,Consumer,2023-08-20,True
+945,CUST-00945,Noa Moreno,noa.moreno@example.com,ES,Zaragoza,Consumer,2023-10-03,True
+946,CUST-00946,Rubén Gil,ruben.gil2@example.com,ES,Málaga,Home Office,2023-11-06,True
+947,CUST-00947,Valeria Ramos,valeria.ramos3@example.com,ES,Madrid,Consumer,2023-09-12,True
+948,CUST-00948,Raúl Gil,raul.gil@example.com,ES,Valencia,Consumer,2023-10-12,True
+949,CUST-00949,Ana Fernández,ana.fernandez@example.com,PE,Cusco,Corporate,2023-11-21,True
+950,CUST-00950,Mateo Díaz,mateo.diaz2@example.com,PE,Cusco,Home Office,2024-01-01,True
+951,CUST-00951,Paula Ruiz,paula.ruiz2@example.com,ES,Barcelona,Consumer,2026-03-09,True
+952,CUST-00952,Raúl Sanz,raul.sanz2@example.com,ES,Madrid,Corporate,2023-12-01,True
+953,CUST-00953,Ana Álvarez,ana.alvarez2@example.com,CL,Concepción,Consumer,2023-10-25,True
+954,CUST-00954,Nadia Sanz,nadia.sanz2@example.com,CO,Bogotá,Home Office,2023-12-20,True
+955,CUST-00955,Andrés Molina,andres.molina@example.com,MX,Monterrey,Consumer,2023-07-04,True
+956,CUST-00956,Carmen Castro,carmen.castro@example.com,ES,Barcelona,Consumer,2023-07-21,False
+957,CUST-00957,Óscar Molina,oscar.molina2@example.com,AR,Córdoba,Consumer,2024-02-10,False
+958,CUST-00958,Marta Vázquez,marta.vazquez2@example.com,ES,Bilbao,Consumer,2025-12-17,True
+959,CUST-00959,Cristina Ortega,cristina.ortega@example.com,ES,Valencia,Consumer,2025-08-24,True
+960,CUST-00960,Sofía Sanz,sofia.sanz@example.com,ES,Sevilla,Consumer,2024-05-08,True
+961,CUST-00961,Paula Serrano,paula.serrano@example.com,ES,Madrid,Consumer,2024-04-30,True
+962,CUST-00962,Carlos Torres,carlos.torres@example.com,CL,Antofagasta,Corporate,2024-06-30,True
+963,CUST-00963,Cristina Vázquez,cristina.vazquez@example.com,ES,Madrid,Home Office,2023-10-17,True
+964,CUST-00964,Sara Blanco,sara.blanco2@example.com,ES,Bilbao,Consumer,2024-07-30,True
+965,CUST-00965,Irene Pérez,irene.perez@example.com,CO,Bogotá,Consumer,2023-10-21,False
+966,CUST-00966,Cristina Romero,cristina.romero2@example.com,CL,Valparaíso,Home Office,2024-08-22,True
+967,CUST-00967,Adrián García,adrian.garcia2@example.com,ES,Málaga,Consumer,2023-08-15,True
+968,CUST-00968,Nadia Suárez,nadia.suarez3@example.com,AR,Rosario,Consumer,2024-07-21,True
+969,CUST-00969,Sara Suárez,sara.suarez@example.com,PE,Trujillo,Consumer,2023-09-24,True
+970,CUST-00970,Irene Molina,irene.molina@example.com,ES,Bilbao,Corporate,2025-02-10,True
+971,CUST-00971,Noa Ruiz,noa.ruiz@example.com,ES,Bilbao,Consumer,2025-05-21,True
+972,CUST-00972,Bruno Sanz,bruno.sanz2@example.com,ES,Barcelona,Consumer,2023-11-18,True
+973,CUST-00973,Miguel Gutiérrez,miguel.gutierrez@example.com,ES,Sevilla,Corporate,2024-12-28,True
+974,CUST-00974,Nadia Gutiérrez,nadia.gutierrez@example.com,ES,Zaragoza,Consumer,2023-06-23,True
+975,CUST-00975,Marta Medina,marta.medina@example.com,ES,Madrid,Consumer,2024-11-20,True
+976,CUST-00976,Nadia Pérez,nadia.perez@example.com,MX,Ciudad de México,Consumer,2023-11-16,True
+977,CUST-00977,Miguel Muñoz,miguel.munoz2@example.com,ES,Valencia,Corporate,2025-06-17,True
+978,CUST-00978,Cristina Gómez,cristina.gomez@example.com,ES,Madrid,Corporate,2024-05-10,True
+979,CUST-00979,Daniel Ruiz,daniel.ruiz2@example.com,MX,Monterrey,Consumer,2025-07-25,True
+980,CUST-00980,Teresa Navarro,teresa.navarro2@example.com,ES,Madrid,Consumer,2023-11-29,True
+981,CUST-00981,Gonzalo Gutiérrez,gonzalo.gutierrez2@example.com,MX,Ciudad de México,Consumer,2023-11-01,True
+982,CUST-00982,Laura Díaz,laura.diaz@example.com,CO,Cartagena,Home Office,2023-11-22,True
+983,CUST-00983,Sofía Ortiz,sofia.ortiz@example.com,MX,Querétaro,Consumer,2026-06-09,True
+984,CUST-00984,Gonzalo Navarro,gonzalo.navarro2@example.com,CL,Valparaíso,Consumer,2023-07-28,True
+985,CUST-00985,Sergio Castro,sergio.castro2@example.com,MX,Ciudad de México,Corporate,2023-12-14,True
+986,CUST-00986,Carlos Gómez,carlos.gomez@example.com,ES,Zaragoza,Corporate,2025-09-06,True
+987,CUST-00987,Pablo Pérez,pablo.perez@example.com,PE,Cusco,Consumer,2023-09-04,True
+988,CUST-00988,Alba Romero,alba.romero2@example.com,PE,Trujillo,Corporate,2023-12-03,True
+989,CUST-00989,Camila López,camila.lopez2@example.com,AR,Córdoba,Consumer,2024-07-27,True
+990,CUST-00990,Pablo Ortiz,pablo.ortiz2@example.com,ES,Málaga,Home Office,2023-08-17,False
+991,CUST-00991,Óscar Vázquez,oscar.vazquez@example.com,AR,La Plata,Corporate,2023-09-08,True
+992,CUST-00992,Clara Ortega,clara.ortega2@example.com,ES,Madrid,Consumer,2023-10-25,True
+993,CUST-00993,Irene Alonso,irene.alonso2@example.com,ES,Barcelona,Consumer,2023-10-01,True
+994,CUST-00994,Marina Gil,marina.gil@example.com,ES,Valencia,Consumer,2023-11-24,True
+995,CUST-00995,Javier Domínguez,javier.dominguez2@example.com,ES,Bilbao,Consumer,2023-09-10,True
+996,CUST-00996,Noa Díaz,noa.diaz2@example.com,PE,Lima,Consumer,2024-01-24,True
+997,CUST-00997,Raúl Vázquez,raul.vazquez2@example.com,ES,Sevilla,Consumer,2023-06-17,True
+998,CUST-00998,Raúl Álvarez,raul.alvarez2@example.com,AR,Córdoba,Consumer,2023-07-04,True
+999,CUST-00999,Hugo Blanco,hugo.blanco2@example.com,CO,Bogotá,Corporate,2023-11-16,False
+1000,CUST-01000,Irene Martínez,irene.martinez3@example.com,AR,Mendoza,Consumer,2023-06-24,True

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# dbt runtime
+odyssey/target/
+odyssey/logs/
+odyssey/dbt_packages/
+odyssey/.user.yml
+*.duckdb
+*.duckdb.wal
+
+# OS
+.DS_Store

@@ -1,0 +1,125 @@
+name: chronos-observability
+
+services:
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+      - --storage.tsdb.retention.time=${PROMETHEUS_RETENTION:-7d}
+      - --web.listen-address=:9090
+      - --web.external-url=http://localhost:19090
+      - --web.enable-lifecycle
+    ports:
+      - "${CHRONOS_BIND_ADDRESS:-127.0.0.1}:19090:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./prometheus/rules:/etc/prometheus/rules:ro
+      - prometheus-data:/prometheus
+    depends_on:
+      - alertmanager
+      - exporter
+    networks:
+      - chronos
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/alertmanager/alertmanager.yml
+      - --storage.path=/alertmanager
+      - --web.listen-address=:9093
+      - --web.external-url=http://localhost:19093
+    ports:
+      - "${CHRONOS_BIND_ADDRESS:-127.0.0.1}:19093:9093"
+    volumes:
+      - ./alertmanager/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
+      - alertmanager-data:/alertmanager
+    networks:
+      - chronos
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  grafana:
+    image: grafana/grafana:11.4.0
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Define GRAFANA_ADMIN_PASSWORD en .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+      GF_SERVER_ROOT_URL: http://localhost:13000
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_NEWS_NEWS_FEED_ENABLED: "false"
+    ports:
+      - "${CHRONOS_BIND_ADDRESS:-127.0.0.1}:13000:3000"
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - prometheus
+    networks:
+      - chronos
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  exporter:
+    build:
+      context: ./exporter
+    image: chronos-exporter:local
+    restart: unless-stopped
+    environment:
+      CHRONOS_PORT: "19100"
+      CHRONOS_STATE_FILE: /var/lib/chronos/etl_state.json
+      CHRONOS_STATE_MAX_AGE_SECONDS: "300"
+      CHRONOS_DISK_PATH: /host/root
+      CHRONOS_PROC_PATH: /host/proc
+      CHRONOS_HOSTNAME: ${CHRONOS_HOSTNAME:-chronos-local}
+    ports:
+      - "${CHRONOS_BIND_ADDRESS:-127.0.0.1}:19100:19100"
+    volumes:
+      - ./runtime:/var/lib/chronos:ro
+      - /proc:/host/proc:ro
+      # Solo lectura. Ajustar CHRONOS_HOST_ROOT si se quiere reducir el alcance.
+      - ${CHRONOS_HOST_ROOT:-/}:/host/root:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    networks:
+      - chronos
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  prometheus-data:
+  grafana-data:
+  alertmanager-data:
+
+networks:
+  chronos:
+    driver: bridge

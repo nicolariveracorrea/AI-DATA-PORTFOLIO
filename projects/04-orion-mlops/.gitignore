@@ -1,0 +1,22 @@
+# Artefactos generados por entrenamiento y serving
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Datos y modelos regenerables
+data/*.csv
+models/
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+train_summary.json
+
+# Secretos locales
+.env
+!.env.example
+k8s/base/secret.yaml

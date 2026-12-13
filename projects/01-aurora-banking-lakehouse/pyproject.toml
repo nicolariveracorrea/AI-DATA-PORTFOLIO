@@ -1,0 +1,22 @@
+[project]
+name = "aurora-banking-lakehouse"
+version = "1.0.0"
+description = "Synthetic banking lakehouse with PySpark, Parquet and AWS Glue artifacts"
+requires-python = ">=3.10"
+dependencies = ["pyspark==3.5.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "spark: tests that start a local Spark session",
+]
+
+[tool.ruff]
+# Glue 4.0 runs Python 3.10 even though the local Docker image uses 3.11.
+target-version = "py310"
+line-length = 100
+extend-exclude = ["data", ".venv", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,33 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = [
+  "integration: requiere PostgreSQL/pgvector real (TEST_DATABASE_URL)",
+]
+filterwarnings = [
+  "error::DeprecationWarning:app.*",
+]
+
+[tool.coverage.run]
+source = ["app"]
+omit = ["app/evaluate.py"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv", "web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = [
+  "E501",  # el formateador no es obligatorio; README y mensajes largos
+  "SIM105",  # contextlib.suppress no siempre es más claro
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "description": "Conjunto sintético de evaluación de recuperación y abstención. Las preguntas sin respuesta usan expected_doc_id=null.",
+  "questions": [
+    {
+      "id": "vacaciones-antiguedad",
+      "question": "¿Cuántos días hábiles de vacaciones corresponden después de tres años de antigüedad?",
+      "expected_doc_id": "01-vacaciones-y-permisos",
+      "expect_refusal": false
+    },
+    {
+      "id": "vacaciones-anticipacion",
+      "question": "¿Con cuánta anticipación debo solicitar vacaciones de más de cinco días?",
+      "expected_doc_id": "01-vacaciones-y-permisos",
+      "expect_refusal": false
+    },
+    {
+      "id": "remoto-dias",
+      "question": "¿Cuántos días por semana puedo trabajar de forma remota?",
+      "expected_doc_id": "02-trabajo-remoto",
+      "expect_refusal": false
+    },
+    {
+      "id": "remoto-extranjero",
+      "question": "¿Quién debe aprobar el trabajo remoto desde el extranjero?",
+      "expected_doc_id": "02-trabajo-remoto",
+      "expect_refusal": false
+    },
+    {
+      "id": "hotel-nacional",
+      "question": "¿Cuál es el límite de gasto de hotel por noche en viajes nacionales?",
+      "expected_doc_id": "03-gastos-y-viajes",
+      "expect_refusal": false
+    },
+    {
+      "id": "incidente-seguridad",
+      "question": "¿En cuánto tiempo debo reportar un incidente de seguridad?",
+      "expected_doc_id": "04-seguridad-informacion",
+      "expect_refusal": false
+    },
+    {
+      "id": "retencion-transacciones",
+      "question": "¿Cuánto tiempo se conservan los registros de transacciones de clientes?",
+      "expected_doc_id": "05-privacidad-datos",
+      "expect_refusal": false
+    },
+    {
+      "id": "compra-treinta-mil",
+      "question": "¿Qué cotizaciones y aprobaciones se necesitan para una compra de 30.000 dólares?",
+      "expected_doc_id": "06-compras-proveedores",
+      "expect_refusal": false
+    },
+    {
+      "id": "regalo-proveedor",
+      "question": "¿Puedo aceptar un regalo de un proveedor por 150 dólares?",
+      "expected_doc_id": "07-codigo-conducta",
+      "expect_refusal": false
+    },
+    {
+      "id": "onboarding-treinta-dias",
+      "question": "¿Qué capacitación obligatoria debo completar en los primeros 30 días?",
+      "expected_doc_id": "08-onboarding-capacitacion",
+      "expect_refusal": false
+    },
+    {
+      "id": "sin-respuesta-estacionamiento",
+      "question": "¿Cuál es la política de estacionamiento para bicicletas eléctricas en la oficina?",
+      "expected_doc_id": null,
+      "expect_refusal": true
+    },
+    {
+      "id": "sin-respuesta-lisboa",
+      "question": "¿Cuántos empleados trabajan en la oficina de Lisboa?",
+      "expected_doc_id": null,
+      "expect_refusal": true
+    }
+  ]
+}

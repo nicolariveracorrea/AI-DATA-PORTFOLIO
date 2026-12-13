@@ -1,0 +1,15 @@
+{
+  "customer_id": "CUST-000042",
+  "tenure_months": 8,
+  "monthly_spend": 149.9,
+  "support_tickets_90d": 4,
+  "late_payments_12m": 2,
+  "credit_score": 540,
+  "utilization_ratio": 0.86,
+  "age": 29,
+  "contract_type": "month_to_month",
+  "payment_method": "manual",
+  "region": "south",
+  "has_discount": false,
+  "app_logins_30d": 3
+}

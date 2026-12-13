@@ -1,0 +1,28 @@
+[project]
+name = "helios-energy-forecast"
+version = "0.1.0"
+description = "Pronóstico de consumo energético horario con TensorFlow, FastAPI y Power BI"
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "AI & Data Portfolio" }]
+dependencies = [
+  "tensorflow-cpu==2.22.0",
+  "numpy==2.3.5",
+  "pandas==3.1.2",
+  "fastapi==0.168.0",
+  "uvicorn==0.56.0",
+  "pydantic==2.14.4",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "tensorflow: requiere TensorFlow/Keras instalado",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

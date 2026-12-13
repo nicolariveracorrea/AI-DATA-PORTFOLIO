@@ -1,0 +1,104 @@
+rule_files:
+  - ../rules/recording.yml
+  - ../rules/alerts.yml
+
+evaluation_interval: 1m
+
+tests:
+  - name: disco alto dispara warning
+    interval: 1m
+    input_series:
+      - series: 'chronos_host_disk_usage_percent{path="/host/root"}'
+        values: '90x20'
+    alert_rule_test:
+      - eval_time: 11m
+        alertname: ChronosHostDiskHigh
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+              team: platform
+              component: host
+              runbook: docs/RUNBOOK.md#disco
+              path: /host/root
+            exp_annotations:
+              summary: "Disco alto en /host/root"
+              description: "Uso de disco 90.0% (>85%)."
+
+  - name: disco crítico dispara
+    interval: 1m
+    input_series:
+      - series: 'chronos_host_disk_usage_percent{path="/host/root"}'
+        values: '95x10'
+    alert_rule_test:
+      - eval_time: 6m
+        alertname: ChronosHostDiskCritical
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              team: platform
+              component: host
+              runbook: docs/RUNBOOK.md#disco
+              path: /host/root
+            exp_annotations:
+              summary: "Disco crítico en /host/root"
+              description: "Uso de disco 95.0% (>93%)."
+
+  - name: memoria alta dispara
+    interval: 1m
+    input_series:
+      - series: 'chronos_host_memory_usage_percent'
+        values: '92x20'
+    alert_rule_test:
+      - eval_time: 11m
+        alertname: ChronosHostMemoryHigh
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+              team: platform
+              component: host
+              runbook: docs/RUNBOOK.md#memoria
+            exp_annotations:
+              summary: "Memoria alta en el host"
+              description: "Uso de memoria 92.0% (>90%)."
+
+  - name: target caído dispara
+    interval: 1m
+    input_series:
+      - series: 'up{job="chronos-exporter", instance="exporter:19100"}'
+        values: '0x6'
+    alert_rule_test:
+      - eval_time: 3m
+        alertname: ChronosTargetDown
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              team: platform
+              component: observability
+              runbook: docs/RUNBOOK.md#target-down
+              job: chronos-exporter
+              instance: exporter:19100
+            exp_annotations:
+              summary: "Target caído: chronos-exporter"
+              description: "Prometheus no puede scrapear exporter:19100 (job chronos-exporter). Revisar el contenedor y el puerto."
+
+  - name: target arriba no dispara
+    interval: 1m
+    input_series:
+      - series: 'up{job="chronos-exporter", instance="exporter:19100"}'
+        values: '1x10'
+    alert_rule_test:
+      - eval_time: 5m
+        alertname: ChronosTargetDown
+        exp_alerts: []
+
+  - name: recording de disponibilidad
+    interval: 1m
+    input_series:
+      - series: 'up{job="chronos-exporter", instance="exporter:19100"}'
+        values: '1x10'
+    promql_expr_test:
+      - expr: slo:chronos_exporter_up:ratio_5m
+        eval_time: 5m
+        exp_samples:
+          - labels: '{__name__="slo:chronos_exporter_up:ratio_5m", component="availability"}'
+            value: 1

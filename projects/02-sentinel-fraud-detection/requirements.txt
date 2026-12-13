@@ -1,0 +1,9 @@
+fastapi==0.168.0
+kafka-python==3.0.13
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+pydantic==2.14.4
+scikit-learn==1.9.1
+uvicorn==0.56.0
+xgboost==2.0.3

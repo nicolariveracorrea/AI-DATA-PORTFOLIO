@@ -1,0 +1,2 @@
+# Opcional para `make spark-demo`. Requiere Java 17 y Python 3.10-3.12.
+pyspark==3.5.3

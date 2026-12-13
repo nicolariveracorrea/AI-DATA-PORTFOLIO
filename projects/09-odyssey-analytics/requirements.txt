@@ -1,0 +1,4 @@
+# Entorno local reproducible para la demo ODYSSEY.
+# dbt-core y dbt-duckdb se fijan a versiones verificadas en este repo.
+dbt-core==1.12.8
+dbt-duckdb==1.11.1

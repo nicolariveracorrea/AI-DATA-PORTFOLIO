@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>VECTOR · Asistente documental</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <div>
+            <h1>VECTOR</h1>
+            <p>Asistente RAG sobre políticas internas</p>
+          </div>
+        </div>
+        <div class="status" id="health" role="status" aria-live="polite">
+          <span class="dot"></span>
+          <span id="health-text">Comprobando servicio…</span>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="workspace" aria-labelledby="ask-title">
+          <div class="card hero">
+            <div class="eyebrow">Recuperación con citas · PostgreSQL + pgvector</div>
+            <h2 id="ask-title">Pregunta a la documentación</h2>
+            <p class="muted">
+              Respuestas extractivas basadas en los fragmentos recuperados. Si no hay
+              evidencia suficiente, el asistente se abstiene.
+            </p>
+
+            <form id="query-form" class="query-form">
+              <label for="question">Pregunta</label>
+              <textarea
+                id="question"
+                name="question"
+                rows="3"
+                maxlength="1000"
+                minlength="3"
+                placeholder="Ej.: ¿Cuántos días de vacaciones corresponden después de tres años?"
+                required
+              ></textarea>
+              <div class="form-row">
+                <div class="field">
+                  <label for="top-k">Fragmentos (top-k)</label>
+                  <select id="top-k" name="top_k">
+                    <option value="2">2</option>
+                    <option value="4" selected>4</option>
+                    <option value="6">6</option>
+                    <option value="8">8</option>
+                  </select>
+                </div>
+                <div class="field grow">
+                  <label for="api-key">API key <span class="muted">(si está configurada)</span></label>
+                  <input
+                    id="api-key"
+                    name="api_key"
+                    type="password"
+                    autocomplete="off"
+                    placeholder="X-API-Key"
+                  />
+                </div>
+                <button type="submit" id="submit" class="primary">Consultar</button>
+              </div>
+            </form>
+
+            <div class="samples" aria-label="Preguntas de ejemplo">
+              <button type="button" data-question="¿Cuántos días hábiles de vacaciones corresponden después de tres años de antigüedad?">
+                Vacaciones y antigüedad
+              </button>
+              <button type="button" data-question="¿En cuánto tiempo debo reportar un incidente de seguridad?">
+                Incidentes de seguridad
+              </button>
+              <button type="button" data-question="¿Quién debe aprobar el trabajo remoto desde el extranjero?">
+                Trabajo desde el exterior
+              </button>
+            </div>
+          </div>
+
+          <div id="error" class="error hidden" role="alert"></div>
+
+          <article id="result" class="card result hidden" aria-live="polite">
+            <div class="result-head">
+              <span class="pill" id="result-mode">respuesta</span>
+              <span class="muted" id="latency"></span>
+            </div>
+            <p id="answer" class="answer"></p>
+            <div id="citations" class="citations"></div>
+          </article>
+
+          <div id="empty" class="card empty">
+            <p>Formula una pregunta para ver la respuesta y sus fuentes.</p>
+          </div>
+        </section>
+
+        <aside class="sidebar" aria-labelledby="docs-title">
+          <div class="card docs-card">
+            <h2 id="docs-title">Documentos indexados</h2>
+            <p class="muted small">Políticas internas ficticias de Nexo Andino S.A.</p>
+            <ul id="documents" class="documents">
+              <li class="muted">Cargando…</li>
+            </ul>
+          </div>
+          <div class="card note">
+            <h3>Límites</h3>
+            <p class="small">
+              Respuesta extractiva local, sin LLM de pago. Revisa siempre la fuente;
+              las citas muestran documento, sección y chunk.
+            </p>
+          </div>
+        </aside>
+      </main>
+
+      <footer>
+        VECTOR · demo de portafolio · datos sintéticos, sin PII real.
+      </footer>
+    </div>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

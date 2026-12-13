@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "description": "Jobs ETL y colas monitoreadas por CHRONOS. Las rutas son relativas a la raíz del proyecto.",
+  "jobs": [
+    {
+      "name": "orders_cdc",
+      "description": "CDC de pedidos MySQL -> staging",
+      "critical": true,
+      "state_file": "runtime/jobs/orders_cdc.json",
+      "source_file": "runtime/sources/orders_cdc.csv",
+      "freshness_sla_seconds": 1800,
+      "expected_interval_seconds": 900,
+      "source_max_age_seconds": 1800
+    },
+    {
+      "name": "inventory_snapshot",
+      "description": "Snapshot de inventario ERP -> DWH",
+      "critical": true,
+      "state_file": "runtime/jobs/inventory_snapshot.json",
+      "source_file": "runtime/sources/inventory_snapshot.csv",
+      "freshness_sla_seconds": 21600,
+      "expected_interval_seconds": 7200,
+      "source_max_age_seconds": 21600
+    },
+    {
+      "name": "billing_reconcile",
+      "description": "Conciliación de facturación",
+      "critical": true,
+      "state_file": "runtime/jobs/billing_reconcile.json",
+      "source_file": "runtime/sources/billing_reconcile.csv",
+      "freshness_sla_seconds": 3600,
+      "expected_interval_seconds": 1800,
+      "source_max_age_seconds": 7200
+    },
+    {
+      "name": "marketing_export",
+      "description": "Export nocturno para marketing",
+      "critical": false,
+      "state_file": "runtime/jobs/marketing_export.json",
+      "freshness_sla_seconds": 14400,
+      "expected_interval_seconds": 7200,
+      "source_max_age_seconds": 0
+    }
+  ],
+  "queues": [
+    {
+      "name": "orders_pending",
+      "path": "runtime/queue/orders_pending",
+      "max_age_seconds": 1800,
+      "critical": true
+    },
+    {
+      "name": "billing_pending",
+      "path": "runtime/queue/billing_pending",
+      "max_age_seconds": 3600,
+      "critical": false
+    }
+  ]
+}

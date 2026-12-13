@@ -1,0 +1,218 @@
+groups:
+  - name: chronos-alerts-etl
+    interval: 30s
+    rules:
+      - alert: ChronosETLCriticalJobStale
+        expr: |
+          (chronos_etl_freshness_seconds > on(etl_job) chronos_etl_freshness_sla_seconds)
+          and on(etl_job) (chronos_etl_job_critical == 1)
+        for: 5m
+        labels:
+          severity: critical
+          team: data-platform
+          component: etl
+          runbook: docs/RUNBOOK.md#etl-stale
+        annotations:
+          summary: "Job ETL crítico stale: {{ $labels.etl_job }}"
+          description: >-
+            La frescura de {{ $labels.etl_job }} lleva {{ $value | humanizeDuration }}
+            superando su SLA. Revisar el último run, la fuente y el pipeline.
+
+      - alert: ChronosETLJobStale
+        expr: |
+          (chronos_etl_freshness_seconds > on(etl_job) chronos_etl_freshness_sla_seconds)
+          and on(etl_job) (chronos_etl_job_critical == 0)
+        for: 10m
+        labels:
+          severity: warning
+          team: data-platform
+          component: etl
+          runbook: docs/RUNBOOK.md#etl-stale
+        annotations:
+          summary: "Job ETL no crítico stale: {{ $labels.etl_job }}"
+          description: >-
+            {{ $labels.etl_job }} supera su SLA de frescura. No es crítico,
+            pero puede degradar reportes aguas abajo.
+
+      - alert: ChronosETLJobFailed
+        expr: chronos_etl_job_success == 0
+        for: 5m
+        labels:
+          severity: warning
+          team: data-platform
+          component: etl
+          runbook: docs/RUNBOOK.md#etl-failed
+        annotations:
+          summary: "Job ETL sin último run exitoso: {{ $labels.etl_job }}"
+          description: >-
+            El estado del job {{ $labels.etl_job }} no es success. Si es un job
+            crítico, el healthcheck también devuelve exit 2.
+
+      - alert: ChronosETLJobNeverSucceeded
+        expr: |
+          (chronos_etl_job_state_valid == 1)
+          and on(etl_job) (chronos_etl_last_success_timestamp_seconds == 0)
+        for: 15m
+        labels:
+          severity: warning
+          team: data-platform
+          component: etl
+          runbook: docs/RUNBOOK.md#etl-never-succeeded
+        annotations:
+          summary: "Job ETL sin éxito registrado: {{ $labels.etl_job }}"
+          description: "El exporter no tiene timestamp de último éxito para {{ $labels.etl_job }}."
+
+      - alert: ChronosETLHighFailureRate
+        expr: sum by (etl_job) (increase(chronos_etl_failures_total[1h])) >= 3
+        for: 5m
+        labels:
+          severity: warning
+          team: data-platform
+          component: etl
+          runbook: docs/RUNBOOK.md#etl-high-failure-rate
+        annotations:
+          summary: "Alta tasa de fallos ETL: {{ $labels.etl_job }}"
+          description: >-
+            {{ $labels.etl_job }} acumuló al menos 3 fallos nuevos en la última
+            hora. Revisar logs del job y dependencias.
+
+      - alert: ChronosETLStateInvalid
+        expr: chronos_etl_state_valid == 0
+        for: 5m
+        labels:
+          severity: critical
+          team: data-platform
+          component: observability
+          runbook: docs/RUNBOOK.md#estado-invalido
+        annotations:
+          summary: "Estado ETL inválido o ausente en el exporter"
+          description: >-
+            El exporter no puede leer/validar el JSON generado por el
+            healthcheck. Los paneles ETL no son confiables.
+
+      - alert: ChronosETLStateStale
+        expr: time() - chronos_healthcheck_last_run_timestamp_seconds > 300
+        for: 5m
+        labels:
+          severity: warning
+          team: data-platform
+          component: observability
+          runbook: docs/RUNBOOK.md#healthcheck-stale
+        annotations:
+          summary: "Healthcheck ETL sin ejecutar hace más de 5 minutos"
+          description: >-
+            El estado ETL tiene más de 5 minutos. Revisar cron, permisos de
+            escritura y los logs de etl_healthcheck.sh.
+
+      - alert: ChronosETLFreshnessSLOBreach
+        expr: etl_job:chronos_etl_fresh_ratio_1h < 0.95
+        for: 15m
+        labels:
+          severity: warning
+          team: data-platform
+          component: slo
+          runbook: docs/RUNBOOK.md#slo-frescura
+        annotations:
+          summary: "SLO de frescura en riesgo: {{ $labels.etl_job }}"
+          description: >-
+            Menos del 95% de las muestras de la última hora estuvieron dentro
+            del SLA para {{ $labels.etl_job }}. Revisar docs/SLO.md.
+
+  - name: chronos-alerts-queues
+    interval: 30s
+    rules:
+      - alert: ChronosQueueBacklog
+        expr: chronos_queue_lagging == 1
+        for: 10m
+        labels:
+          severity: warning
+          team: data-platform
+          component: queues
+          runbook: docs/RUNBOOK.md#queue-backlog
+        annotations:
+          summary: "Backlog de cola: {{ $labels.queue }}"
+          description: >-
+            La cola {{ $labels.queue }} tiene elementos más antiguos que su
+            umbral configurado.
+
+  - name: chronos-alerts-host
+    interval: 30s
+    rules:
+      - alert: ChronosHostDiskHigh
+        expr: chronos_host_disk_usage_percent > 85
+        for: 10m
+        labels:
+          severity: warning
+          team: platform
+          component: host
+          runbook: docs/RUNBOOK.md#disco
+        annotations:
+          summary: "Disco alto en {{ $labels.path }}"
+          description: "Uso de disco {{ $value | printf \"%.1f\" }}% (>85%)."
+
+      - alert: ChronosHostDiskCritical
+        expr: chronos_host_disk_usage_percent > 93
+        for: 5m
+        labels:
+          severity: critical
+          team: platform
+          component: host
+          runbook: docs/RUNBOOK.md#disco
+        annotations:
+          summary: "Disco crítico en {{ $labels.path }}"
+          description: "Uso de disco {{ $value | printf \"%.1f\" }}% (>93%)."
+
+      - alert: ChronosHostMemoryHigh
+        expr: chronos_host_memory_usage_percent > 90
+        for: 10m
+        labels:
+          severity: warning
+          team: platform
+          component: host
+          runbook: docs/RUNBOOK.md#memoria
+        annotations:
+          summary: "Memoria alta en el host"
+          description: "Uso de memoria {{ $value | printf \"%.1f\" }}% (>90%)."
+
+      - alert: ChronosHostCPUHigh
+        expr: chronos_host_cpu_usage_percent > 90
+        for: 15m
+        labels:
+          severity: warning
+          team: platform
+          component: host
+          runbook: docs/RUNBOOK.md#cpu
+        annotations:
+          summary: "CPU alta en el host"
+          description: "Uso de CPU {{ $value | printf \"%.1f\" }}% (>90%) durante 15m."
+
+  - name: chronos-alerts-availability
+    interval: 30s
+    rules:
+      - alert: ChronosTargetDown
+        expr: up{job=~"chronos-exporter|prometheus|alertmanager"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          team: platform
+          component: observability
+          runbook: docs/RUNBOOK.md#target-down
+        annotations:
+          summary: "Target caído: {{ $labels.job }}"
+          description: >-
+            Prometheus no puede scrapear {{ $labels.instance }} (job
+            {{ $labels.job }}). Revisar el contenedor y el puerto.
+
+      - alert: ChronosExporterMetricsMissing
+        expr: absent(chronos_etl_state_valid)
+        for: 10m
+        labels:
+          severity: critical
+          team: platform
+          component: observability
+          runbook: docs/RUNBOOK.md#target-down
+        annotations:
+          summary: "El exporter no expone chronos_etl_state_valid"
+          description: >-
+            El target responde o no, pero falta la métrica principal del
+            exporter. Revisar versión y logs del contenedor.

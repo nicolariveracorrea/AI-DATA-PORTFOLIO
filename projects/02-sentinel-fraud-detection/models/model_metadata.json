@@ -1,0 +1,300 @@
+{
+  "artifact_schema_version": 1,
+  "class_balance": {
+    "scale_pos_weight": 53.123711,
+    "train_negatives": 20612,
+    "train_positives": 388
+  },
+  "cost_model": {
+    "amount_cap_usd": 5000.0,
+    "false_negative": "capped_transaction_amount",
+    "false_positive_usd": 15.0,
+    "tuning_split": "validation"
+  },
+  "dataset": {
+    "end": "2025-12-31T23:51:54+00:00",
+    "fraud_count": 543,
+    "fraud_rate": 0.0181,
+    "name": "transactions.csv",
+    "rows": 30000,
+    "sha256": "7214d8632fc210d322cf3fbcc147a4cf4cb93e3cb96f7c6887b4866e1b9c2e4b",
+    "start": "2025-01-01T00:03:59+00:00"
+  },
+  "feature_importance_gain": [
+    {
+      "feature": "channel__pos",
+      "gain": 253.5963
+    },
+    {
+      "feature": "is_night",
+      "gain": 223.9566
+    },
+    {
+      "feature": "log_amount",
+      "gain": 196.7923
+    },
+    {
+      "feature": "amount",
+      "gain": 194.9045
+    },
+    {
+      "feature": "merchant_category__gift_cards",
+      "gain": 133.3559
+    },
+    {
+      "feature": "merchant_category__grocery",
+      "gain": 126.6485
+    },
+    {
+      "feature": "is_cross_border",
+      "gain": 108.1309
+    },
+    {
+      "feature": "merchant_category__healthcare",
+      "gain": 108.1097
+    },
+    {
+      "feature": "merchant_category__crypto",
+      "gain": 100.5597
+    },
+    {
+      "feature": "channel__web",
+      "gain": 86.4136
+    }
+  ],
+  "features": {
+    "categorical_features": [
+      "channel",
+      "country",
+      "merchant_category"
+    ],
+    "categories": {
+      "channel": [
+        "api",
+        "atm",
+        "mobile",
+        "pos",
+        "web"
+      ],
+      "country": [
+        "AU",
+        "BR",
+        "CA",
+        "DE",
+        "ES",
+        "FR",
+        "GB",
+        "IN",
+        "MX",
+        "US"
+      ],
+      "merchant_category": [
+        "crypto",
+        "electronics",
+        "fashion",
+        "fuel",
+        "gift_cards",
+        "grocery",
+        "healthcare",
+        "restaurant",
+        "subscriptions",
+        "travel"
+      ]
+    },
+    "feature_names": [
+      "amount",
+      "hour",
+      "day_of_week",
+      "velocity_24h",
+      "device_risk",
+      "is_cross_border",
+      "log_amount",
+      "amount_per_velocity",
+      "is_night",
+      "channel__api",
+      "channel__atm",
+      "channel__mobile",
+      "channel__pos",
+      "channel__web",
+      "country__AU",
+      "country__BR",
+      "country__CA",
+      "country__DE",
+      "country__ES",
+      "country__FR",
+      "country__GB",
+      "country__IN",
+      "country__MX",
+      "country__US",
+      "merchant_category__crypto",
+      "merchant_category__electronics",
+      "merchant_category__fashion",
+      "merchant_category__fuel",
+      "merchant_category__gift_cards",
+      "merchant_category__grocery",
+      "merchant_category__healthcare",
+      "merchant_category__restaurant",
+      "merchant_category__subscriptions",
+      "merchant_category__travel"
+    ],
+    "numeric_features": [
+      "amount",
+      "hour",
+      "day_of_week",
+      "velocity_24h",
+      "device_risk",
+      "is_cross_border",
+      "log_amount",
+      "amount_per_velocity",
+      "is_night"
+    ]
+  },
+  "metrics": {
+    "test": {
+      "alert_count": 288,
+      "alert_rate": 0.064,
+      "brier": 0.055342,
+      "confusion": {
+        "fn": 26,
+        "fp": 230,
+        "tn": 4186,
+        "tp": 58
+      },
+      "cost_per_transaction_usd": 2.183013,
+      "expected_cost_usd": 9823.56,
+      "f1": 0.311828,
+      "fraud_count": 84,
+      "pr_auc": 0.383009,
+      "precision": 0.201389,
+      "precision_lift": 10.7887,
+      "prevalence": 0.018667,
+      "recall": 0.690476,
+      "roc_auc": 0.932459,
+      "threshold": 0.634112,
+      "transaction_count": 4500
+    },
+    "test_at_default_threshold": {
+      "alert_count": 379,
+      "alert_rate": 0.084222,
+      "brier": 0.055342,
+      "confusion": {
+        "fn": 23,
+        "fp": 318,
+        "tn": 4098,
+        "tp": 61
+      },
+      "cost_per_transaction_usd": 2.255369,
+      "expected_cost_usd": 10149.16,
+      "f1": 0.263499,
+      "fraud_count": 84,
+      "pr_auc": 0.383009,
+      "precision": 0.16095,
+      "precision_lift": 8.6223,
+      "prevalence": 0.018667,
+      "recall": 0.72619,
+      "roc_auc": 0.932459,
+      "threshold": 0.5,
+      "transaction_count": 4500
+    },
+    "validation": {
+      "alert_count": 296,
+      "alert_rate": 0.065778,
+      "brier": 0.062326,
+      "confusion": {
+        "fn": 32,
+        "fp": 257,
+        "tn": 4172,
+        "tp": 39
+      },
+      "cost_per_transaction_usd": 2.275784,
+      "expected_cost_usd": 10241.03,
+      "f1": 0.212534,
+      "fraud_count": 71,
+      "pr_auc": 0.256888,
+      "precision": 0.131757,
+      "precision_lift": 8.3508,
+      "prevalence": 0.015778,
+      "recall": 0.549296,
+      "roc_auc": 0.886364,
+      "threshold": 0.634112,
+      "transaction_count": 4500
+    }
+  },
+  "model_file": "sentinel_fraud.json",
+  "model_file_sha256": "a601f1ea4b85912832d09aa24020e0faaee84029e5f30d6ef3d55f46bbfedf5b",
+  "model_version": "sentinel-xgb-a601f1ea4b85",
+  "package_version": "1.0.0",
+  "probability_calibration": "none; scores are ranking inputs and the decision threshold is tuned separately",
+  "seed": 42,
+  "split": {
+    "strategy": "chronological_70_15_15",
+    "test": {
+      "end": "2025-12-31T23:51:54+00:00",
+      "fraud_count": 84,
+      "fraud_rate": 0.018667,
+      "rows": 4500,
+      "start": "2025-11-06T21:25:30+00:00"
+    },
+    "train": {
+      "end": "2025-09-13T09:27:08+00:00",
+      "fraud_count": 388,
+      "fraud_rate": 0.018476,
+      "rows": 21000,
+      "start": "2025-01-01T00:03:59+00:00"
+    },
+    "validation": {
+      "end": "2025-11-06T21:19:20+00:00",
+      "fraud_count": 71,
+      "fraud_rate": 0.015778,
+      "rows": 4500,
+      "start": "2025-09-13T09:27:25+00:00"
+    }
+  },
+  "threshold_impact": {
+    "test_cost_saved_pct_vs_0.5": 0.032081,
+    "test_cost_saved_usd_vs_0.5": 325.6,
+    "test_extra_alerts_vs_0.5": -91
+  },
+  "threshold_tuning": {
+    "alerts_at_cost_threshold": 296,
+    "amount_cap": 5000.0,
+    "cost": 10241.03,
+    "cost_threshold": 0.6341115236282349,
+    "f1": 0.290909,
+    "f1_threshold": 0.8861532211303711,
+    "fraud_count": 71,
+    "prevalence": 0.015778,
+    "review_cost": 15.0,
+    "transaction_count": 4500
+  },
+  "thresholds": {
+    "cost_optimal": 0.6341115236282349,
+    "default": 0.5,
+    "f1_optimal": 0.8861532211303711,
+    "selected": 0.6341115236282349,
+    "strategy": "minimum_expected_cost_on_validation"
+  },
+  "trained_at": "2026-12-12T23:48:25+00:00",
+  "training": {
+    "nthread": 4,
+    "num_boost_round": 350,
+    "numpy_version": "2.4.6",
+    "pandas_version": "3.1.2",
+    "params": {
+      "colsample_bytree": 0.8,
+      "eta": 0.05,
+      "eval_metric": "aucpr",
+      "max_depth": 4,
+      "min_child_weight": 2.0,
+      "nthread": 4,
+      "objective": "binary:logistic",
+      "scale_pos_weight": 53.123711340206185,
+      "seed": 42,
+      "subsample": 0.8,
+      "tree_method": "hist"
+    },
+    "python_version": "3.11.18",
+    "scikit_learn_version": "1.9.1",
+    "xgboost_version": "2.0.3"
+  }
+}

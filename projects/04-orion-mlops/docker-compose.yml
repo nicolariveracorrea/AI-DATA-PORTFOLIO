@@ -1,0 +1,102 @@
+name: orion-mlops
+
+services:
+  mlflow:
+    build:
+      context: .
+      dockerfile: docker/mlflow.Dockerfile
+    ports:
+      - "5500:5500"
+    volumes:
+      - mlflow-data:/mlflow
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5500/health', timeout=4)"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8100:8100"
+    environment:
+      API_HOST: "0.0.0.0"
+      API_PORT: "8100"
+      MLFLOW_TRACKING_URI: "http://mlflow:5500"
+      MODEL_URI: "${MODEL_URI:-/app/models/model}"
+      FALLBACK_MODEL_URI: "/app/models/model"
+      MODEL_REGISTRY_NAME: "orion-churn"
+      MODEL_REGISTRY_ALIAS: "champion"
+      ORION_API_TOKEN: "${ORION_API_TOKEN:-}"
+      LOG_LEVEL: "INFO"
+    volumes:
+      - model-store:/app/models:ro
+    depends_on:
+      mlflow:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8100/ready', timeout=4)"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+  trainer:
+    profiles: ["train"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      MLFLOW_TRACKING_URI: "http://mlflow:5500"
+      MLFLOW_EXPERIMENT: "orion-churn"
+      MODEL_REGISTRY_NAME: "orion-churn"
+      MODEL_REGISTRY_ALIAS: "champion"
+      HOME: "/tmp"
+    volumes:
+      - model-store:/app/models
+    command:
+      - python
+      - -m
+      - orion.train
+      - --rows
+      - "6000"
+      - --seed
+      - "42"
+      - --model-kind
+      - hist-gradient
+      - --register
+      - --output-dir
+      - /app/models/model
+      - --no-write-data
+    depends_on:
+      mlflow:
+        condition: service_healthy
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  mlflow-data:
+  model-store:

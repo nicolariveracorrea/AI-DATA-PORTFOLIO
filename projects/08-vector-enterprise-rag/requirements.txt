@@ -1,0 +1,12 @@
+# Runtime base de VECTOR (sin modelos pesados).
+# Para el backend de embeddings por defecto instala también
+# requirements-embeddings.txt. Los tests usan EMBEDDING_BACKEND=hash.
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+psycopg[binary]==3.3.10
+numpy==2.3.5
+langchain-core==1.9.4
+langchain-text-splitters==1.2.0
+python-dotenv==1.2.4
+httpx==0.29.0

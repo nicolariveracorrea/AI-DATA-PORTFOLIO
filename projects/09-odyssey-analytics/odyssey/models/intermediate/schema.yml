@@ -1,0 +1,101 @@
+version: 2
+
+models:
+  - name: int_orders_enriched
+    description: >
+      Pedidos enriquecidos con atributos de cliente y calendario. Conserva todos
+      los estados (completed, pending, cancelled, refunded); no filtra ventas.
+      Granularidad: una fila por pedido.
+    meta:
+      grain: order
+      owner: analytics-engineering
+    columns:
+      - name: order_id
+        description: "Clave natural del pedido."
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: "Cliente del pedido."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: date_key
+        description: "Clave del calendario; debe existir en stg_dates."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_dates')
+                field: date_key
+      - name: order_status
+        description: "Estado del pedido."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["completed", "pending", "cancelled", "refunded"]
+      - name: is_completed
+        description: "Bandera de pedido completado; única condición que genera ingresos."
+        data_tests:
+          - not_null
+
+  - name: int_order_lines_enriched
+    description: >
+      Líneas de pedido con producto, cliente, calendario y métricas de importe.
+      Conserva todos los estados. Los importes se redondean a 2 decimales antes
+      de agregar para que dbt y BI reconcilien al céntimo.
+      Granularidad: una fila por línea de pedido.
+    meta:
+      grain: order_line
+      owner: analytics-engineering
+    columns:
+      - name: order_line_id
+        description: "Clave natural de la línea."
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: "Pedido de la línea."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('int_orders_enriched')
+                field: order_id
+      - name: product_id
+        description: "Producto de la línea."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+      - name: quantity
+        description: "Unidades de la línea."
+        data_tests:
+          - not_null
+      - name: gross_amount
+        description: "Importe bruto antes de descuento (cantidad × precio)."
+        data_tests:
+          - not_null
+      - name: net_amount
+        description: "Importe neto después de descuento, antes de impuestos."
+        data_tests:
+          - not_null
+      - name: tax_amount
+        description: "IVA calculado sobre el importe neto."
+        data_tests:
+          - not_null
+      - name: cost_amount
+        description: "COGS con coste estándar actual del producto."
+        data_tests:
+          - not_null
+      - name: gross_margin
+        description: "Margen bruto = net_amount - cost_amount."
+        data_tests:
+          - not_null
+      - name: margin_pct
+        description: "Margen bruto sobre ingresos netos, como fracción."
