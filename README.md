@@ -2,7 +2,6 @@
 
 Portafolio técnico con **9 proyectos independientes** de datos, IA, plataforma y observabilidad. Cada carpeta incluye código, datos sintéticos, tests, Docker/Makefile y documentación de arquitectura.
 
-> **Alcance honesto:** todo lo que dice "local" se puede ejecutar sin cuentas cloud. Los proyectos AWS/GCP/Power BI incluyen Terraform, SQL, modelos dbt o artefactos de BI reales, pero **no se ejecutaron contra la nube** porque este entorno no tiene credenciales. No hay simulaciones presentadas como ejecuciones reales.
 
 ## Proyectos
 
